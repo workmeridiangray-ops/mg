@@ -15,6 +15,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Contact](https://www.meridiangray.in/where-to-find-us): Tell us what is slowing your business down. Email, call or WhatsApp Meridian Gray, send a 2-minute brief, or visit us at Center Point, B.B.D. Bagh, Kolkata.
 
 ## Insights — English
+- [Business Process Automation for Indian SMEs: Where to Start (2026)](https://www.meridiangray.in/blog-business-process-automation-for-indian-smes-where-to-start)
 - [Construction Management Software for Indian Builders: What to Look For (2026)](https://www.meridiangray.in/blog-construction-management-software-for-indian-builders)
 - [WordPress vs Shopify for Indian Businesses (2026)](https://www.meridiangray.in/blog-wordpress-vs-shopify-for-indian-businesses)
 - [WhatsApp Automation for Business: What to Automate First (2026)](https://www.meridiangray.in/blog-whatsapp-automation-for-business-what-to-automate-first)
@@ -151,7 +152,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Who owns the code? A software ownership and handover checklist](https://www.meridiangray.in/blog-who-owns-the-code-software-ownership-and-handover-checkli)
 - [No-code, low-code or custom software: when each one fits](https://www.meridiangray.in/blog-no-code-low-code-or-custom-software-when-each-fits)
 - [SEO for small businesses in India: where to start, in the right order](https://www.meridiangray.in/blog-seo-for-small-businesses-in-india-where-to-start)
-- [Local SEO and Google Business Profile: a complete guide for Indian businesses](https://www.meridiangray.in/blog-local-seo-and-google-business-profile-for-indian-businesses)
+- [Local SEO and Google Business Profile: A Complete Guide for Indian Businesses (2026)](https://www.meridiangray.in/blog-local-seo-and-google-business-profile-for-indian-businesses)
 - [Technical SEO checklist for business websites: 25 checks in plain language](https://www.meridiangray.in/blog-technical-seo-checklist-for-business-websites)
 - [Keyword research for B2B and service companies: finding searches that bring buyers](https://www.meridiangray.in/blog-keyword-research-for-b2b-services-companies)
 - [SEO Cost in India (2026): Prices, Packages and What to Pay For](https://www.meridiangray.in/blog-how-much-does-seo-cost-in-india-what-to-pay-for)
@@ -245,7 +246,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Proof of delivery and billing disputes — closing the gap](https://www.meridiangray.in/blog-proof-of-delivery-and-billing-disputes-closing-the-gap)
 - [Purchasing and production planning — closing the information gap](https://www.meridiangray.in/blog-purchasing-and-production-planning-closing-the-information-g)
 - [Quality control and rejection tracking at scale](https://www.meridiangray.in/blog-quality-control-and-rejection-tracking-at-scale)
-- [Retailer order management without the WhatsApp backlog](https://www.meridiangray.in/blog-retailer-order-management-without-the-whatsapp-backlog)
+- [Order Management Software for Indian Businesses: What It Does and How to Choose (2026)](https://www.meridiangray.in/blog-retailer-order-management-without-the-whatsapp-backlog)
 - [Return and refund processing at scale](https://www.meridiangray.in/blog-return-and-refund-processing-at-scale)
 - [Safety stock vs real demand — getting the buffer right](https://www.meridiangray.in/blog-safety-stock-vs-real-demand-getting-the-buffer-right)
 - [Secondary sales visibility — what retailers actually sell, not just what they ordered](https://www.meridiangray.in/blog-secondary-sales-visibility-what-retailers-actually-sell-not-)
