@@ -212,7 +212,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [API integrations — the quiet fix behind "connected" businesses](https://www.meridiangray.in/blog-api-integrations-the-quiet-fix-behind-connected-businesses)
 - [Approval workflows that don't slow your team down](https://www.meridiangray.in/blog-approval-workflows-that-don-t-slow-your-team-down)
 - [Approvals and documentation — the real bottleneck in construction](https://www.meridiangray.in/blog-approvals-and-documentation-the-real-bottleneck-in-construct)
-- [Automating tax invoices and compliance without losing control](https://www.meridiangray.in/blog-automating-tax-invoices-and-compliance-without-losing-contro)
+- [GST Billing & Invoice Software in India: How to Choose (2026)](https://www.meridiangray.in/blog-automating-tax-invoices-and-compliance-without-losing-contro)
 - [Building a customer portal for distributors and dealers](https://www.meridiangray.in/blog-building-a-customer-portal-for-distributors-and-dealers)
 - [Building a lead generation engine instead of running one campaign](https://www.meridiangray.in/blog-building-a-lead-generation-engine-instead-of-running-one-cam)
 - [Buyer communication after booking — possession updates that build trust](https://www.meridiangray.in/blog-buyer-communication-after-booking-possession-updates-that-bu)
