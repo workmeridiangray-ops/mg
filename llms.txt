@@ -15,6 +15,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Contact](https://www.meridiangray.in/where-to-find-us): Tell us what is slowing your business down. Email, call or WhatsApp Meridian Gray, send a 2-minute brief, or visit us at Center Point, B.B.D. Bagh, Kolkata.
 
 ## Insights — English
+- [Construction Management Software for Indian Builders: What to Look For (2026)](https://www.meridiangray.in/blog-construction-management-software-for-indian-builders)
 - [WordPress vs Shopify for Indian Businesses (2026)](https://www.meridiangray.in/blog-wordpress-vs-shopify-for-indian-businesses)
 - [WhatsApp Automation for Business: What to Automate First (2026)](https://www.meridiangray.in/blog-whatsapp-automation-for-business-what-to-automate-first)
 
@@ -176,7 +177,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Retargeting done right: reminding people without annoying them](https://www.meridiangray.in/blog-retargeting-done-right-for-indian-businesses)
 - [Zoho vs HubSpot vs Salesforce: choosing a CRM as an Indian small or mid-sized business](https://www.meridiangray.in/blog-zoho-vs-hubspot-vs-salesforce-for-indian-small-businesses)
 - [CRM implementation cost in India: licences, setup, migration and the hidden costs](https://www.meridiangray.in/blog-crm-implementation-cost-in-india-what-to-budget)
-- [ERP for small manufacturers in India: when Tally is enough, and when you need more](https://www.meridiangray.in/blog-erp-for-small-manufacturers-in-india-tally-or-erp)
+- [Manufacturing ERP Software for Small Indian Manufacturers: Tally or ERP? (2026)](https://www.meridiangray.in/blog-erp-for-small-manufacturers-in-india-tally-or-erp)
 - [Tally integration with CRM, ecommerce and other systems: what is possible](https://www.meridiangray.in/blog-tally-integration-with-crm-and-ecommerce-what-is-possible)
 - [Zapier vs Make vs n8n vs custom code: choosing how to automate your business](https://www.meridiangray.in/blog-zapier-vs-make-vs-n8n-vs-custom-integrations)
 - [WhatsApp Business API for Indian businesses: how it works, what it costs, and how to use it well](https://www.meridiangray.in/blog-whatsapp-business-api-for-indian-businesses-explained)
