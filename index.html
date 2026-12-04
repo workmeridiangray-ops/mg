@@ -1850,7 +1850,7 @@ html body .logo .tag,html body .lmark .tag{text-transform:uppercase!important}
 html body .sx-num{color:#fff!important;-webkit-text-stroke:3px var(--aub)!important;paint-order:stroke fill}
 :root{--fs-h1:clamp(36px,3.9vw,56px);--fs-h2:clamp(28px,2.75vw,40px);--fs-h3:clamp(20px,1.65vw,24px);--fs-h4:clamp(18px,1.35vw,20px);--fs-h5:17px;--fs-h6:15px;--fs-lead:clamp(17px,1.25vw,19px);--fs-body:16px}
 html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,html body button,html body a:not([aria-label*="home"]),html body .eyebrow,html body [class*="tag"],html body [class*="kick"],html body .cl-more,html body .cl-open{text-transform:none!important}</style>
-</head>
+<style id="mg-a11y">.xp .n,.xp .k,.xp .dl li i{color:#7D97FF}</style></head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"></div><script>document.getElementById("loader").innerHTML="<div class=\"lrow lmono\"><span>// system.loading<\/span><span>Manual v1.0 · 2026<\/span><\/div><div class=\"lmark\"><span class=\"lmg\"><b>Meridian <em>Gray<\/em><i>.<\/i><\/b><small>Connecting Systems....<\/small><\/span><\/div><div class=\"lrow\"><div class=\"num\"><span id=\"ld\">0<\/span><small>%<\/small><\/div><div class=\"lmono stages\" style=\"text-align:right\"><span>[ design ]<\/span><span>[ develop ]<\/span><span>[ deliver ]<\/span><\/div><\/div><i class=\"lbar\"><\/i>"</script>
 
@@ -1864,7 +1864,7 @@ html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,ht
       <span class="tag">Connecting systems....</span>
     </a>
     <span class="bar-mid" aria-hidden="true"></span>
-    <div class="bar-r"><a class="nav-contact" href="#contact" title="Contact">Where to Find Us <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><button class="burger" id="burger" aria-expanded="false" aria-controls="drawer"><span id="burgerLbl">Explore</span><span class="lines" aria-hidden="true"></span></button></div>
+    <div class="bar-r"><a class="nav-contact" href="#contact" title="Contact">Where to Find Us <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span id="burgerLbl">Explore</span><span class="lines" aria-hidden="true"></span></button></div>
   </div>
   </header>
 
@@ -2463,7 +2463,7 @@ const st=t=>{const k=Math.min(1,(t-t0)/D);n.textContent=Math.round(to*(1-Math.po
     </div>
   </div>
   <i class="nf-rule" aria-hidden="true"></i>
-  <div class="nf-word" aria-label="Meridian Gray. Drag a letter."><div class="nf-word-t" id="nf-word" aria-hidden="true">Meridian Gray.</div></div>
+  <div class="nf-word" role="group" aria-label="Meridian Gray. Drag a letter."><div class="nf-word-t" id="nf-word" aria-hidden="true">Meridian Gray.</div></div>
   <span class="nf-thought" id="nf-thought" aria-live="polite"></span>
   <div class="nf-colo wrap">
     <span>© <span id="nf-yr">2026</span> Meridian Gray — D³ Design. Develop. Deliver.</span> <span class="nf-legal"><a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/markets">Markets</a></span>
@@ -3125,7 +3125,7 @@ const ARW='<svg viewBox="0 0 10 9" aria-hidden="true"><path d="M5.47372 8.652V6.
 function wbtnHTML(label){return`<span class="ul" aria-hidden="true"></span><span class="ar l" aria-hidden="true">${ARW}</span><span class="wd" aria-hidden="true">${[...label].map((c,i)=>`<span style="--i:${i}">${c===' '?' ':c}</span>`).join('')}</span><span class="ar r" aria-hidden="true">${ARW}</span>`}
 const W_AC=['#244BDB','#0E9F6E','#E8590C','#7C3AED','#0891B2','#DB2777','#B45309','#DC2626'];
 function wFrame(c,i){const a=W_AC[i%W_AC.length],u=(c.title||'').toLowerCase().replace(/[^a-z0-9]+/g,'')+'.app';
-  const body=c.img?`<img class="wcover" src="${c.img}" alt="" loading="lazy">`:`<div class="mk" style="--a:${a}"><div class="sd"><i></i><i></i><i></i><i></i><i></i></div><div class="mn"><div class="kp"><i></i><i></i><i></i></div><div class="ch">${[45,70,52,86,64,92,74].map(h=>`<i style="height:${h}%"></i>`).join('')}</div></div></div>`;
+  const body=c.img?`<img class="wcover" src="${c.img}" alt="" width="1600" height="840" loading="lazy" decoding="async">`:`<div class="mk" style="--a:${a}"><div class="sd"><i></i><i></i><i></i><i></i><i></i></div><div class="mn"><div class="kp"><i></i><i></i><i></i></div><div class="ch">${[45,70,52,86,64,92,74].map(h=>`<i style="height:${h}%"></i>`).join('')}</div></div></div>`;
   return`<div class="wfr" aria-hidden="true"><div class="wtb"><em></em><em></em><em></em><b>${u}</b></div>${body}</div>`}
 function chainSvg(ch,seed){
   const w=670,h=460,n=ch.length,pts=ch.map((c,i)=>[120+i*(w-240)/(n-1),210+Math.sin(i*1.7+seed)*58]);
