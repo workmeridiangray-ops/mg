@@ -15,6 +15,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Contact](https://www.meridiangray.in/where-to-find-us): Tell us what is slowing your business down. Email, call or WhatsApp Meridian Gray, send a 2-minute brief, or visit us at Center Point, B.B.D. Bagh, Kolkata.
 
 ## Insights — English
+- [Manufacturing Process Automation for Small Indian Factories: What to Automate First (2026)](https://www.meridiangray.in/blog-manufacturing-process-automation-for-small-indian-factories)
 - [LIMS Software for Testing Labs in India: Features, Options and Build vs Buy (2026)](https://www.meridiangray.in/blog-lims-software-for-testing-labs-in-india-build-or-buy)
 - [Business Process Automation for Indian SMEs: Where to Start (2026)](https://www.meridiangray.in/blog-business-process-automation-for-indian-smes-where-to-start)
 - [Construction Management Software for Indian Builders: What to Look For (2026)](https://www.meridiangray.in/blog-construction-management-software-for-indian-builders)
@@ -132,9 +133,9 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [How to choose a website development company in India: 12 questions to ask](https://www.meridiangray.in/blog-how-to-choose-a-website-development-company-in-india)
 - [Freelancer vs agency vs in-house team for your website](https://www.meridiangray.in/blog-freelancer-vs-agency-vs-in-house-team-for-your-website)
 - [WordPress vs website builder vs custom code: which should a business choose?](https://www.meridiangray.in/blog-wordpress-vs-website-builder-vs-custom-website)
-- [Website redesign checklist: when to redesign, and when to just fix what's broken](https://www.meridiangray.in/blog-website-redesign-checklist-when-to-redesign-and-when-to-fix)
+- [Website Redesign Services: When to Redesign, What It Costs and How to Keep Your SEO (2026)](https://www.meridiangray.in/blog-website-redesign-checklist-when-to-redesign-and-when-to-fix)
 - [Website speed and Core Web Vitals, explained for business owners](https://www.meridiangray.in/blog-core-web-vitals-explained-for-business-owners)
-- [Website maintenance: what it includes, what it costs, and what happens without it](https://www.meridiangray.in/blog-website-maintenance-what-it-includes-and-what-it-costs)
+- [Website Maintenance Services in India: What They Include and What They Cost (2026)](https://www.meridiangray.in/blog-website-maintenance-what-it-includes-and-what-it-costs)
 - [Website security basics every small business should have in place](https://www.meridiangray.in/blog-website-security-basics-for-small-businesses)
 - [DPDP Act and your website: what Indian businesses need to change](https://www.meridiangray.in/blog-dpdp-act-what-indian-business-websites-need-to-change)
 - [Domain, hosting and business email: who should own what](https://www.meridiangray.in/blog-domain-hosting-and-business-email-who-should-own-what)
