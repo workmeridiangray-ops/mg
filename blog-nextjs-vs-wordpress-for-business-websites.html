@@ -948,7 +948,7 @@ function words(el){const t=el.textContent.replace(/\s+/g,' ').trim();return t?t.
 function apply(el){
   if(el.dataset.tc||el.closest('svg,script,style,textarea,input,code,pre,[contenteditable],a[aria-label*="home"],.lmono'))return;
   const n=words(el);if(!n||n>16)return;
-  if(/^(SPAN|B|STRONG|SMALL|EM|DD)$/.test(el.tagName)){const t=el.textContent.trim();if(n>7||t.length<3||/[.!?]$/.test(t)||/^\/\//.test(t)||el.querySelector('div,p,li,h1,h2,h3,h4,br')||el.closest('h1,h2,h3,h4,h5,h6,p,blockquote,[aria-hidden=true]'))return}
+  if(/^(SPAN|B|STRONG|SMALL|EM|DD)$/.test(el.tagName)){const t=el.textContent.trim();if(n>7||t.length<3||/[.!?]$/.test(t)||/^\/\//.test(t)||el.querySelector('div,p,li,h1,h2,h3,h4,br')||el.closest('h1,h2,h3,h4,h5,h6,p,blockquote,[aria-hidden=true],.art-body li,.art-body td,.art-faq'))return}
   const txt=el.textContent;
   if(el.tagName!=='A'&&el.tagName!=='BUTTON'&&!/^H\d/.test(el.tagName)&&/[.!?]\s+\S/.test(txt.trim()))return; // skip full sentences
   if(/^(A|BUTTON)$/.test(el.tagName)&&n>9)return; // long link text is a sentence
