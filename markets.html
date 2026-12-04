@@ -112,6 +112,7 @@ main.svc.st5>section,main.svc.st5>section+section,main.svc.st5>section:not(:firs
 .art-body strong{color:#111}
 .art-back{display:inline-flex;align-items:center;gap:8px;margin-top:48px;color:#244BDB;font-weight:600;text-decoration:none;font-size:15px}</style>
 
+<style id="mg-mkt-links">.art-body a{color:#244BDB;text-decoration:underline;text-underline-offset:2px}.art-body a:hover{color:#1a3ab5}</style>
 <article class="art-wrap">
   <span class="art-cat">Markets</span>
   <h1 class="art-h1">Markets we serve</h1>
@@ -120,6 +121,8 @@ main.svc.st5>section,main.svc.st5>section+section,main.svc.st5>section:not(:firs
 <p>Meridian Gray is a studio in Kolkata, India. We design, build and automate connected business systems for companies at home and abroad, and we work remotely with clients in the markets below. Each page covers what that market usually needs, what we plan for, and how we work across the time difference.</p>
 <h2>Where we work</h2>
 <ul>
+<li><a href="/website-development-company-kolkata"><strong>Kolkata</strong></a>: our home city. Websites, digital marketing, CRM, WhatsApp automation and custom software, with meetings at our B.B.D. Bagh office.</li>
+<li><a href="/website-development-company-pune"><strong>Pune</strong></a>: websites, local SEO, CRM and automation for manufacturers, real estate, education and service businesses, served remotely.</li>
 <li><a href="/software-development-dubai-uae"><strong>Dubai &amp; UAE</strong></a>: enquiry capture on WhatsApp and portals, CRM, dealer portals, VAT-aware invoicing and approvals.</li>
 <li><a href="/software-development-usa"><strong>United States</strong></a>: integrations between the tools you already use, lead follow-up, portals and operations workflows.</li>
 <li><a href="/software-development-germany"><strong>Germany</strong></a>: GDPR and e-invoicing scoped from the start, documented processes, reliable integrations.</li>
@@ -840,7 +843,7 @@ function fixWord(w,first,last){
 }
 function words(el){const t=el.textContent.replace(/\s+/g,' ').trim();return t?t.split(' ').length:0}
 function apply(el){
-  if(el.dataset.tc||el.closest('svg,script,style,textarea,input,code,pre,[contenteditable],a[aria-label*="home"],.lmono'))return;
+  if(el.dataset.tc||el.closest('svg,script,style,textarea,input,code,pre,[contenteditable],a[aria-label*="home"],.lmono,.art-body a,.art-faq a,.art-wrap p a'))return;
   const n=words(el);if(!n||n>16)return;
   if(/^(SPAN|B|STRONG|SMALL|EM|DD)$/.test(el.tagName)){const t=el.textContent.trim();if(n>7||t.length<3||/[.!?]$/.test(t)||/^\/\//.test(t)||el.querySelector('div,p,li,h1,h2,h3,h4,br')||el.closest('h1,h2,h3,h4,h5,h6,p,blockquote,[aria-hidden=true],.art-body li,.art-body td,.art-faq'))return}
   const txt=el.textContent;

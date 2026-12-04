@@ -115,6 +115,7 @@ main.svc.st5>section,main.svc.st5>section+section,main.svc.st5>section:not(:firs
 .art-cta p{font-style:italic;color:#3A3F4D;margin:0;font-size:15px;line-height:1.6}
 .art-back{display:inline-flex;align-items:center;gap:8px;margin-top:48px;color:#244BDB;font-weight:600;text-decoration:none;font-size:15px}</style>
 
+<style id="mg-mkt-links">.art-body a{color:#244BDB;text-decoration:underline;text-underline-offset:2px}.art-body a:hover{color:#1a3ab5}</style>
 <article class="art-wrap">
   <span class="art-cat">Markets · United States</span>
   <h1 class="art-h1">Custom software and business automation for US companies</h1>
@@ -864,7 +865,7 @@ function fixWord(w,first,last){
 }
 function words(el){const t=el.textContent.replace(/\s+/g,' ').trim();return t?t.split(' ').length:0}
 function apply(el){
-  if(el.dataset.tc||el.closest('svg,script,style,textarea,input,code,pre,[contenteditable],a[aria-label*="home"],.lmono'))return;
+  if(el.dataset.tc||el.closest('svg,script,style,textarea,input,code,pre,[contenteditable],a[aria-label*="home"],.lmono,.art-body a,.art-faq a,.art-wrap p a'))return;
   const n=words(el);if(!n||n>16)return;
   if(/^(SPAN|B|STRONG|SMALL|EM|DD)$/.test(el.tagName)){const t=el.textContent.trim();if(n>7||t.length<3||/[.!?]$/.test(t)||/^\/\//.test(t)||el.querySelector('div,p,li,h1,h2,h3,h4,br')||el.closest('h1,h2,h3,h4,h5,h6,p,blockquote,[aria-hidden=true],.art-body li,.art-body td,.art-faq'))return}
   const txt=el.textContent;
