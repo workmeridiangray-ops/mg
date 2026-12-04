@@ -279,7 +279,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [What "one view of stock" actually requires behind the scenes](https://www.meridiangray.in/blog-what-one-view-of-stock-actually-requires-behind-the-scenes)
 - [What to build first — website, CRM or internal tools?](https://www.meridiangray.in/blog-what-to-build-first-website-crm-or-internal-tools)
 - [When automation helps retention — and when it hurts it](https://www.meridiangray.in/blog-when-automation-helps-retention-and-when-it-hurts-it)
-- [Where AI actually helps a small business today, and where it doesn't](https://www.meridiangray.in/blog-where-ai-actually-helps-a-small-business-today-and-where-it-)
+- [AI for Small Business in India: What Works, What to Skip (2026)](https://www.meridiangray.in/blog-where-ai-actually-helps-a-small-business-today-and-where-it-)
 - [Why a control panel full of settings isn't the same as a usable system](https://www.meridiangray.in/blog-why-a-control-panel-full-of-settings-isn-t-the-same-as-a-usa)
 - [Why BIM project revisions keep getting lost in email](https://www.meridiangray.in/blog-why-bim-project-revisions-keep-getting-lost-in-email)
 - [Why "connected systems" starts with just two systems talking to each other](https://www.meridiangray.in/blog-why-connected-systems-starts-with-just-two-systems-talking-t)
