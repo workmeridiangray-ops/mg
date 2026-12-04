@@ -15,6 +15,7 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Contact](https://www.meridiangray.in/where-to-find-us): Tell us what is slowing your business down. Email, call or WhatsApp Meridian Gray, send a 2-minute brief, or visit us at Center Point, B.B.D. Bagh, Kolkata.
 
 ## Insights — English
+- [LIMS Software for Testing Labs in India: Features, Options and Build vs Buy (2026)](https://www.meridiangray.in/blog-lims-software-for-testing-labs-in-india-build-or-buy)
 - [Business Process Automation for Indian SMEs: Where to Start (2026)](https://www.meridiangray.in/blog-business-process-automation-for-indian-smes-where-to-start)
 - [Construction Management Software for Indian Builders: What to Look For (2026)](https://www.meridiangray.in/blog-construction-management-software-for-indian-builders)
 - [WordPress vs Shopify for Indian Businesses (2026)](https://www.meridiangray.in/blog-wordpress-vs-shopify-for-indian-businesses)
@@ -112,14 +113,14 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Salon and spa booking software: own app vs aggregators](https://www.meridiangray.in/blog-salon-and-spa-booking-software)
 - [Food processing businesses: tracking batches, quality and traceability](https://www.meridiangray.in/blog-food-processing-batch-traceability-software)
 - [Digital marketing for interior designers and architects](https://www.meridiangray.in/blog-digital-marketing-for-interior-designers-and-architects)
-- [School management software: fees, attendance and parent apps, what to look for](https://www.meridiangray.in/blog-school-management-software-fees-attendance-parent-app)
+- [School Management System in India: Fees, Attendance, Parent App and How to Choose (2026)](https://www.meridiangray.in/blog-school-management-software-fees-attendance-parent-app)
 - [Lead generation for solar companies in India](https://www.meridiangray.in/blog-lead-generation-for-solar-companies-in-india)
 - [Website and app for gyms and fitness studios](https://www.meridiangray.in/blog-gym-management-software-and-website)
 - [Digital marketing for hospitals and multi-speciality clinics](https://www.meridiangray.in/blog-digital-marketing-for-hospitals-and-clinics)
 - [Pharmacy and medical store software: billing, stock and expiry](https://www.meridiangray.in/blog-pharmacy-software-billing-stock-expiry)
 - [Digital marketing for jewellery brands](https://www.meridiangray.in/blog-digital-marketing-for-jewellery-brands)
 - [Website and lead system for travel agencies](https://www.meridiangray.in/blog-travel-agency-website-and-crm)
-- [Website and patient booking system for diagnostic labs and clinics](https://www.meridiangray.in/blog-website-and-booking-system-for-diagnostic-labs-and-clinics)
+- [Clinic Management Software and Patient Booking Systems for Clinics and Labs (2026)](https://www.meridiangray.in/blog-website-and-booking-system-for-diagnostic-labs-and-clinics)
 - [CRM for Real Estate in India: What Brokers and Builders Need (2026)](https://www.meridiangray.in/blog-crm-for-real-estate-brokers-in-india)
 - [Digital marketing for coaching institutes: filling batches without overspending on ads](https://www.meridiangray.in/blog-digital-marketing-for-coaching-institutes)
 - [Website for CA and accounting firms: what clients look for before they call](https://www.meridiangray.in/blog-website-for-ca-and-accounting-firms)
