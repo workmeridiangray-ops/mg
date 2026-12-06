@@ -1,10 +1,14 @@
 # Meridian Gray
 
-> Meridian Gray is a full-stack business-systems agency based in Kolkata, India. We design, build and automate connected systems — websites, CRM/ERP, automation and marketing — for growing businesses across India, delivered as one connected system rather than disconnected tools.
+> Meridian Gray is a business transformation and digital solutions partner based in Kolkata, India — connected by technology. We help businesses improve how they operate, present themselves and grow, through business strategy, digital solutions, automation and marketing, delivered as one connected system rather than disconnected tools.
 
 Meridian Gray runs a free 5-minute Business Health Check that scores a company's sales, operations and marketing setup and returns the three fixes to make first. Contact: info@meridiangray.in, +91-79729-21514, Office 215, Center Point, 21 Hemanta Basu Sarani, Lal Dighi, B.B.D. Bagh, Kolkata 700001, India.
 
 ## Core Pages
+- [Business Strategy & Improvement](https://www.meridiangray.in/business-strategy-improvement)
+- [Digital Solutions & Automation](https://www.meridiangray.in/digital-solutions-automation)
+- [Brand, Marketing & Business Growth](https://www.meridiangray.in/brand-marketing-growth)
+- [Ongoing Business & Technology Support](https://www.meridiangray.in/business-technology-support)
 - [Website designing services](https://www.meridiangray.in/website-designing-services)
 - [Operations software development](https://www.meridiangray.in/operations-software-development)
 - [Software for coaches and consultants](https://www.meridiangray.in/software-for-coaches-and-consultants)
