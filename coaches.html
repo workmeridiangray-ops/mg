@@ -2207,7 +2207,7 @@ document.querySelectorAll('a[href="#contact"]').forEach(a=>{if(a.closest('#conta
 function onS(){footerScroll()}
 addEventListener('scroll',()=>requestAnimationFrame(onS),{passive:true});
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{gzFit();onS()},120)});
-narrow.addEventListener?narrow.addEventListener('change',()=>{layoutWork();onS()}):0;
+narrow.addEventListener?narrow.addEventListener('change',()=>{if(typeof layoutWork==='function')layoutWork();onS()}):0;
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{onS()});
 onS();
 })();
