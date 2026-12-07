@@ -1551,26 +1551,39 @@ html body .pb p.pb-lead{margin:16px 0 0;padding-bottom:18px;border-bottom:1px so
     <p class="ab-p svc-top-p"><b>Two minutes. No pricing pressure.</b> Tell us what is getting in the way and what you want to change. We read every application, reply by email and arrange a short discovery meeting, then send a plan and price built around you. Prefer email? Write to <a href="mailto:info@meridiangray.in?subject=Coaching%20enquiry%20(outside%20India)">info@meridiangray.in</a>.</p>
   </div>
 <style>
-.co-form{background:#F5F6F8;padding:clamp(22px,3vw,40px);display:grid;gap:18px}
-.co-form .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
-.co-form .f{display:flex;flex-direction:column;gap:6px}
-.co-form label,.co-form legend{font-size:13px;font-weight:600;color:#1B1D22}
-.co-form input,.co-form select,.co-form textarea{font:inherit;font-size:15px;padding:12px 14px;border:1px solid #D5D9E0;background:#fff;color:#1B1D22;border-radius:0;width:100%;box-sizing:border-box}
-.co-form textarea{min-height:110px;resize:vertical}
-.co-form input:focus,.co-form select:focus,.co-form textarea:focus{outline:2px solid #244BDB;outline-offset:1px;border-color:#244BDB}
-.co-form fieldset,.co-form fieldset.f{border:0;margin:0;padding:0;display:flex;flex-direction:row;flex-wrap:wrap;gap:8px}
-.co-form fieldset legend{width:100%;margin-bottom:8px}
-.co-form .chip input{position:absolute;opacity:0;width:1px;height:1px}
-.co-form .chip span{display:inline-block;padding:10px 14px;border:1px solid #D5D9E0;background:#fff;font-size:14px;cursor:pointer}
+.co-form{background:#F5F6F8;padding:clamp(18px,2.2vw,28px);display:grid;gap:14px}
+.co-form .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px;align-items:end}
+.co-form .s2{grid-column:span 2}
+.co-form .g2{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:14px 24px}
+.co-form .f{display:flex;flex-direction:column;gap:5px;min-width:0}
+.co-form label,.co-form legend{font-size:12.5px;font-weight:600;color:#1B1D22;line-height:1.3}
+.co-form input,.co-form select,.co-form textarea{font:inherit;font-size:14.5px;line-height:1.3;height:42px;padding:0 12px;border:1px solid #D5D9E0;background-color:#fff;color:#1B1D22;border-radius:0;width:100%;box-sizing:border-box;min-width:0}
+.co-form select{-webkit-appearance:none;appearance:none;padding-right:36px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235B6070' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;background-size:12px 8px}
+.co-form select:disabled{background-color:#EEF0F3;color:#8A8F9C;cursor:not-allowed}
+.co-form textarea{height:auto;min-height:74px;padding:10px 12px;resize:vertical}
+.co-form input::placeholder,.co-form textarea::placeholder{color:#8A8F9C}
+.co-form input:focus,.co-form select:focus,.co-form textarea:focus{outline:2px solid #244BDB;outline-offset:0;border-color:#244BDB}
+.co-form fieldset,.co-form fieldset.f{border:0;margin:0;padding:0;display:flex;flex-direction:row;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.co-form fieldset legend{width:100%;margin-bottom:5px;padding:0}
+.co-form .chip{position:relative}
+.co-form .chip input{position:absolute;opacity:0;width:1px;height:1px;height:1px}
+.co-form .chip span{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid #D5D9E0;background:#fff;font-size:13.5px;line-height:1.2;cursor:pointer;transition:border-color .15s,background .15s}
+.co-form .chip span:hover{border-color:#244BDB}
 .co-form .chip input:checked+span{background:#244BDB;border-color:#244BDB;color:#fff}
 .co-form .chip input:focus-visible+span{outline:2px solid #244BDB;outline-offset:2px}
+.co-form #co-reach .chip span{min-height:42px;padding:0 16px}
+.co-form .co-ph{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:8px}
 .co-form .bad input,.co-form .bad select,.co-form .bad textarea,.co-form fieldset.bad span{border-color:#C62828}.co-form fieldset.bad legend{color:#C62828}
-.co-form .go{justify-self:start;display:inline-flex;align-items:center;gap:10px;background:#244BDB;color:#fff;border:0;padding:16px 24px;font:inherit;font-size:15px;font-weight:600;cursor:pointer;min-height:48px}
+.co-form .foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.co-form .go{display:inline-flex;align-items:center;gap:10px;background:#244BDB;color:#fff;border:0;padding:0 22px;height:46px;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
 .co-form .go:hover{background:#1B3BB0}
+.co-form .go:disabled{opacity:.6;cursor:wait}
 .co-form .note{font-size:12.5px;color:#5B6070;margin:0}
-.co-form .st{font-size:14px;margin:0;min-height:1.2em;color:#1B1D22}
+.co-form .st{font-size:14px;margin:0;color:#1B1D22}
+.co-form .st:empty{display:none}
 .co-form [hidden]{display:none!important}
-@media (max-width:720px){.co-form .g{grid-template-columns:minmax(0,1fr)}.co-form .co-ph{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:1000px){.co-form .g{grid-template-columns:repeat(2,minmax(0,1fr))}.co-form .s2{grid-column:span 2}}
+@media (max-width:620px){.co-form .g,.co-form .g2,.co-form .co-ph{grid-template-columns:minmax(0,1fr)}.co-form .s2{grid-column:auto}}
 </style>
   <form class="co-form" id="co-form" novalidate>
     <div class="g">
@@ -1581,18 +1594,19 @@ html body .pb p.pb-lead{margin:16px 0 0;padding-bottom:18px;border-bottom:1px so
       <div class="f"><label for="co-city">City *</label><select id="co-city" name="city" required disabled><option value="">Select a country first</option></select><input id="co-city-other" name="city_other" placeholder="Type your city" hidden></div>
       <div class="f"><label for="co-niche">Your niche, in a few words</label><input id="co-niche" name="niche" placeholder="For example: confidence coach for women in tech"></div>
       <div class="f"><label for="co-links">Website or main profile link</label><input id="co-links" name="links" type="url" placeholder="https://"></div>
+      <fieldset class="f s2" id="co-reach"><legend>How can we reach you? *</legend><label class="chip"><input type="radio" name="reach" value="Email" checked><span>Email</span></label><label class="chip"><input type="radio" name="reach" value="WhatsApp"><span>WhatsApp</span></label><label class="chip"><input type="radio" name="reach" value="Other app"><span>Another app</span></label></fieldset>
     </div>
-    <fieldset class="f" id="co-reach"><legend>How can we reach you? *</legend><label class="chip"><input type="radio" name="reach" value="Email" checked><span>Email</span></label><label class="chip"><input type="radio" name="reach" value="WhatsApp"><span>WhatsApp</span></label><label class="chip"><input type="radio" name="reach" value="Other app"><span>Another app</span></label></fieldset>
     <div class="g" id="co-reach-more" hidden>
       <div class="f" id="co-app-f" hidden><label for="co-app">Which app? *</label><input id="co-app" name="app" placeholder="For example: Telegram, Signal, iMessage"></div>
-      <div class="f"><label for="co-phone" id="co-phone-l">Phone number *</label><div class="co-ph" style="display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:8px"><select id="co-dial" name="dial" aria-label="Country calling code"><option value="">Code</option></select><input id="co-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Number"></div><input id="co-dial-other" name="dial_other" placeholder="Type your country code, e.g. +44" hidden style="margin-top:8px"></div>
+      <div class="f s2"><label for="co-phone" id="co-phone-l">Phone number *</label><div class="co-ph"><select id="co-dial" name="dial" aria-label="Country calling code"><option value="">Code</option></select><input id="co-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Number"></div><input id="co-dial-other" name="dial_other" placeholder="Type your country code, e.g. +44" hidden style="margin-top:6px"></div>
     </div>
-    <fieldset class="f" id="co-head"><legend>What&rsquo;s giving you a headache right now?</legend><label class="chip"><input type="checkbox" name="head" value="Posting consistently"><span>Posting consistently</span></label><label class="chip"><input type="checkbox" name="head" value="Too many messages to answer"><span>Too many messages to answer</span></label><label class="chip"><input type="checkbox" name="head" value="Leads going cold"><span>Leads going cold</span></label><label class="chip"><input type="checkbox" name="head" value="Not enough enquiries"><span>Not enough enquiries</span></label><label class="chip"><input type="checkbox" name="head" value="Profiles that don&rsquo;t explain what I do"><span>Profiles that don&rsquo;t explain what I do</span></label><label class="chip"><input type="checkbox" name="head" value="No time for marketing"><span>No time for marketing</span></label><label class="chip"><input type="checkbox" name="head" value="Not showing up in Google or AI search"><span>Not showing up in Google or AI search</span></label><label class="chip"><input type="checkbox" name="head" value="Something else"><span>Something else</span></label></fieldset>
+    <div class="g g2">
+    <fieldset class="f" id="co-head" style="grid-column:auto"><legend>What&rsquo;s giving you a headache right now?</legend><label class="chip"><input type="checkbox" name="head" value="Posting consistently"><span>Posting consistently</span></label><label class="chip"><input type="checkbox" name="head" value="Too many messages to answer"><span>Too many messages to answer</span></label><label class="chip"><input type="checkbox" name="head" value="Leads going cold"><span>Leads going cold</span></label><label class="chip"><input type="checkbox" name="head" value="Not enough enquiries"><span>Not enough enquiries</span></label><label class="chip"><input type="checkbox" name="head" value="Profiles that don&rsquo;t explain what I do"><span>Profiles that don&rsquo;t explain what I do</span></label><label class="chip"><input type="checkbox" name="head" value="No time for marketing"><span>No time for marketing</span></label><label class="chip"><input type="checkbox" name="head" value="Not showing up in Google or AI search"><span>Not showing up in Google or AI search</span></label><label class="chip"><input type="checkbox" name="head" value="Something else"><span>Something else</span></label></fieldset>
     <fieldset class="f" id="co-goal-set"><legend>What do you want from working with us? *</legend><label class="chip"><input type="checkbox" name="goal" value="Be seen everywhere"><span>Be seen everywhere</span></label><label class="chip"><input type="checkbox" name="goal" value="More clients"><span>More clients</span></label><label class="chip"><input type="checkbox" name="goal" value="More discovery calls booked"><span>More discovery calls booked</span></label><label class="chip"><input type="checkbox" name="goal" value="A stronger personal brand"><span>A stronger personal brand</span></label><label class="chip"><input type="checkbox" name="goal" value="Every lead in one place"><span>Every lead in one place</span></label><label class="chip"><input type="checkbox" name="goal" value="Automatic replies and follow-ups"><span>Automatic replies and follow-ups</span></label><label class="chip"><input type="checkbox" name="goal" value="A landing page that sells"><span>A landing page that sells</span></label><label class="chip"><input type="checkbox" name="goal" value="Found in Google and AI answers"><span>Found in Google and AI answers</span></label></fieldset>
+    </div>
     <div class="f"><label for="co-more">Anything else we should know?</label><textarea id="co-more" name="more" placeholder="Your offers, where your clients are, what you have tried before."></textarea></div>
     <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Company<input type="text" name="hp_company" tabindex="-1" autocomplete="off"></label></div>
-    <p class="note">Plans start with a minimum of three months. We use these details only to reply to your application.</p>
-    <button class="go" type="submit">Send My Application <span aria-hidden="true">&rarr;</span></button>
+    <div class="foot"><button class="go" type="submit">Send My Application <span aria-hidden="true">&rarr;</span></button><p class="note">Plans start with a minimum of three months. We use these details only to reply to your application.</p></div>
     <p class="st" id="co-status" role="status"></p>
   </form>
 <script>
