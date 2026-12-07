@@ -624,6 +624,7 @@ border:1px solid var(--line);border-radius:0;box-shadow:0 30px 60px -36px rgba(1
 .ap-head h2 em{font-family:var(--serif);font-weight:300}
 .ap-head .r{display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right}
 .ap-head .r p{margin:0;max-width:340px;color:var(--mute);line-height:1.6;font-size:15px}
+#how .ap-head .r{align-items:flex-start;text-align:left}#how .ap-head .r p{max-width:78ch}
 .ap-count{font-family:var(--label);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);font-variant-numeric:tabular-nums}
 .ap-view{position:relative;min-height:0}
 .ap-track{position:absolute;top:0;bottom:0;left:0;display:flex;align-items:center;gap:var(--apg);padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:var(--apEnd);will-change:transform;--apg:clamp(90px,9vw,150px);--apEnd:38vw}
@@ -2032,82 +2033,81 @@ html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,ht
  </div>
 </section>
 
-<!-- ===== 2b. D3: DESIGN · DEVELOP · DELIVER (one project, built as you scroll) ===== -->
-<section class="d4" id="d3" aria-labelledby="d3H">
- <div class="d4-stick wrap">
-  <div class="d4-top">
-    <span class="eyebrow">D³ — Design · Develop · Deliver</span>
-    <h2 id="d3H" class="sr-only">Design, develop, deliver</h2>
-    <div class="d4-word" aria-hidden="true"><span class="d4-D">D</span><span class="d4-suf" id="d4Suf">esign</span></div>
-    <div class="d4-out d4m" aria-label="The D3 model: Design, then Develop, then Deliver, with what we learn feeding the next design"><svg class="d4m-svg" viewBox="0 0 420 380" aria-hidden="true">
-  <defs><marker id="d4ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs>
-  <path class="d4m-arc" data-a="0" d="M246 82 A150 150 0 0 1 338 254" marker-end="url(#d4ma)"/>
-  <path class="d4m-arc" data-a="1" d="M300 300 A150 150 0 0 1 120 300" marker-end="url(#d4ma)"/>
-  <path class="d4m-arc loop" data-a="2" d="M82 254 A150 150 0 0 1 174 82" marker-end="url(#d4ma)"/>
-  <g class="d4m-core"><circle cx="210" cy="200" r="52"/><text x="210" y="196" class="c1">D³</text><text x="210" y="218" class="c2">ONE MODEL</text></g>
-  <g class="d4m-node" data-k="0"><circle cx="210" cy="58" r="40"/><text x="210" y="54" class="n">01</text><text x="210" y="70" class="t">Design</text></g>
-  <g class="d4m-node" data-k="1"><circle cx="350" cy="296" r="40"/><text x="350" y="292" class="n">02</text><text x="350" y="308" class="t">Develop</text></g>
-  <g class="d4m-node" data-k="2"><circle cx="70" cy="296" r="40"/><text x="70" y="292" class="n">03</text><text x="70" y="308" class="t">Deliver</text></g>
-</svg><div class="d4m-caps" aria-live="polite"><div class="d4m-cap on" data-k="0"><dl><div><dt>The question</dt><dd>What should it look like, say and do?</dd></div><div><dt>The outcome</dt><dd>An agreed direction: structure, look and message.</dd></div></dl></div><div class="d4m-cap" data-k="1"><dl><div><dt>The question</dt><dd>How do we build it to work every time?</dd></div><div><dt>The outcome</dt><dd>A working, tested solution your team can use.</dd></div></dl></div><div class="d4m-cap" data-k="2"><dl><div><dt>The question</dt><dd>How does it fit the way you work?</dd></div><div><dt>The outcome</dt><dd>Connected, adopted and improving after launch.</dd></div></dl></div></div><p class="d4m-note">What we learn after delivery feeds the next design, so the system keeps improving.</p></div>
-  </div>
-  <div class="d4-body">
-    <div class="d4-copy">
-      <div class="d4-caps" aria-live="polite">
-        <div class="d4-cap on" data-k="0">
-          <span class="eyebrow">01 / 03 · Design</span>
-          <h3>Make your business clear, credible and <em>distinctive.</em></h3>
-          <p>We create purposeful digital experiences that communicate your value, strengthen your identity and make it easier for customers to engage with your business.</p>
-        </div>
-        <div class="d4-cap" data-k="1">
-          <span class="eyebrow">02 / 03 · Develop</span>
-          <h3>Turn ideas into functional <em>digital solutions.</em></h3>
-          <p>We build websites, platforms and digital tools around your business objectives, with a focus on usability, performance and long-term flexibility.</p>
-        </div>
-        <div class="d4-cap" data-k="2">
-          <span class="eyebrow">03 / 03 · Deliver</span>
-          <h3>Connect technology with the way <em>your business works.</em></h3>
-          <p>We help bring digital touchpoints, business tools and workflows together to create more consistent experiences and more efficient processes.</p>
+<!-- ===== 3. OUR APPROACH (How we work, zigzag path) ===== -->
+<section class="approach" id="how" aria-labelledby="ap-title">
+    <div class="ap-stick">
+      <div class="ap-head wrap">
+        <div><p class="label">Our Approach</p><h2 id="ap-title">We understand your business <em>before defining what it needs.</em></h2></div>
+        <div class="r"><p>Every business operates differently. We study how your business attracts customers, manages operations and uses technology to identify gaps, uncover opportunities and define the right solutions. From strategy to implementation, we bring the right capabilities together to create connected business systems.</p><span class="ap-count" id="ap-count">01 / 05 · Research &amp; Understand</span></div>
+      </div>
+      <div class="ap-view">
+        <div class="ap-track" id="ap-track">
+          <svg class="ap-svg" id="ap-svg" aria-hidden="true"></svg>
+          <article class="ap-card" data-i="0"><span class="big" aria-hidden="true">01</span><span class="num">Step 01</span><h3>Research &amp; Understand<span class="red">.</span></h3><p class="line">Understand your business model, objectives, customers, existing processes and technology.</p></article>
+          <article class="ap-card" data-i="1"><span class="big" aria-hidden="true">02</span><span class="num">Step 02</span><h3>Analyse &amp; Identify<span class="red">.</span></h3><p class="line">Identify operational gaps, disconnected systems, inefficiencies and opportunities for improvement.</p></article>
+          <article class="ap-card" data-i="2"><span class="big" aria-hidden="true">03</span><span class="num">Step 03</span><h3>Strategise &amp; Define<span class="red">.</span></h3><p class="line">Establish priorities, define the right solutions and develop a practical implementation roadmap.</p></article>
+          <article class="ap-card" data-i="3"><span class="big" aria-hidden="true">04</span><span class="num">Step 04</span><h3>Integrate &amp; Implement<span class="red">.</span></h3><p class="line">Bring together the required strategy, design, technology, automation and marketing capabilities to deliver the agreed solutions.</p></article>
+          <article class="ap-card" data-i="4"><span class="big" aria-hidden="true">05</span><span class="num">Step 05</span><h3>Monitor &amp; Improve<span class="red">.</span></h3><p class="line">Evaluate outcomes, optimise implemented solutions and identify opportunities for continued improvement.</p></article>
+          <div class="ap-end" id="ap-end" aria-hidden="true">Understand &rarr; Define &rarr; Connect &rarr; Improve <b>✓</b></div>
         </div>
       </div>
-      <div class="d4-thread" aria-hidden="true">
-        <i class="d4-line"><b id="d4Fill"></b></i>
-        <span class="d4-n" data-n="0"><em>Design</em></span><span class="d4-n" data-n="1"><em>Develop</em></span><span class="d4-n" data-n="2"><em>Deliver</em></span>
-      </div>
-      <div class="ctas"><a class="btn btn-solid" href="#contact">Tell us about your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="btn btn-line" href="#how">See how it works <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></div>
     </div>
-    
-  </div>
- </div>
-</section>
+  </section>
 
-<!-- ===== 4b. FOUR WAYS TO ENGAGE US ===== -->
-<section class="wrap" id="offerings" aria-labelledby="hp-off-h" style="padding-block:clamp(56px,8vw,96px);border-bottom:1px solid var(--line)">
-  <p class="eyebrow">Our offerings</p>
-  <h2 id="hp-off-h" style="margin:10px 0 0;font-size:clamp(28px,2.75vw,40px);font-weight:600;letter-spacing:-.04em;max-width:18ch">Four ways to engage <em style="font-family:var(--serif);font-style:italic;font-weight:400;color:var(--aub)">Meridian Gray.</em></h2>
-  <p style="margin:14px 0 0;max-width:56ch;color:var(--mute);font-size:16px;line-height:1.6">Business strategy, digital solutions, automation and marketing, packaged around the problem you actually have &mdash; not a list of technical services to interpret yourself.</p>
-  <div class="sv-off-grid" style="margin-top:32px">
-    <a class="sv-off-card" href="/business-strategy-improvement"><span class="sv-off-n">01</span><h3>Business Strategy &amp; Improvement</h3><p>Understand your business, identify opportunities and improve the way you work.</p><span class="sv-off-go">Explore &rarr;</span></a>
-    <a class="sv-off-card" href="/digital-solutions-automation"><span class="sv-off-n">02</span><h3>Digital Solutions &amp; Automation</h3><p>Make technology work better for your business &mdash; websites, software, systems and automation.</p><span class="sv-off-go">Explore &rarr;</span></a>
-    <a class="sv-off-card" href="/brand-marketing-growth"><span class="sv-off-n">03</span><h3>Brand, Marketing &amp; Business Growth</h3><p>Build a stronger presence, connect with the right audience and create opportunities for growth.</p><span class="sv-off-go">Explore &rarr;</span></a>
-    <a class="sv-off-card" href="/business-technology-support"><span class="sv-off-n">04</span><h3>Ongoing Business &amp; Technology Support</h3><p>The right support to keep your business moving forward, on an agreed plan.</p><span class="sv-off-go">Explore &rarr;</span></a>
+<!-- ===== 4. WHAT WE DO (four offerings) ===== -->
+<section class="wrap wd" id="offerings" aria-labelledby="hp-off-h">
+  <div class="wd-l">
+    <span class="wd-pill">What We Do</span>
+    <h2 id="hp-off-h">Connected solutions to improve how your business <em>works and grows.</em></h2>
+    <p class="wd-lead">We bring together business strategy, digital technology and marketing capabilities to help businesses improve performance, connect operations and create opportunities for growth.</p>
+    <a class="btn btn-solid wd-cta" href="#contact">Discuss Your Business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+  </div>
+  <div class="wd-grid">
+      <a class="wd-card on" href="/business-strategy-improvement"><span class="wd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><span class="wd-n">01</span><h3>Business Strategy &amp; Improvement</h3><p>Identify business challenges, improve processes and build a clearer direction for growth.</p><ul><li>Business assessment &amp; analysis</li><li>Business and growth strategy</li><li>Process &amp; operational improvement</li><li>Performance improvement</li></ul><span class="wd-go">Explore &rarr;</span></a>
+      <a class="wd-card" href="/digital-solutions-automation"><span class="wd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 20h8M12 16v4M13 7l-2.5 3.5H14L11.5 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="wd-n">02</span><h3>Digital Solutions &amp; Automation</h3><p>Build digital platforms and connected systems that simplify business processes and improve operational efficiency.</p><ul><li>Website &amp; e-commerce development</li><li>Custom business software &amp; applications</li><li>Business process automation</li><li>CRM, system integration &amp; workflow solutions</li></ul><span class="wd-go">Explore &rarr;</span></a>
+      <a class="wd-card" href="/brand-marketing-growth"><span class="wd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V6M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M14 4h5v5M19 4l-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wd-n">03</span><h3>Brand, Marketing &amp; Business Growth</h3><p>Strengthen your brand, improve market presence and build more effective ways to attract and engage customers.</p><ul><li>Brand strategy &amp; positioning</li><li>Brand identity &amp; communication</li><li>Marketing strategy</li><li>Digital marketing &amp; customer acquisition</li></ul><span class="wd-go">Explore &rarr;</span></a>
+      <a class="wd-card" href="/business-technology-support"><span class="wd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wd-n">04</span><h3>Ongoing Business &amp; Technology Support</h3><p>Keep your digital platforms, systems and business solutions maintained, supported and continuously improved.</p><ul><li>Website &amp; platform maintenance</li><li>Technology and application support</li><li>System optimisation</li><li>Ongoing digital improvements</li></ul><span class="wd-go">Explore &rarr;</span></a>
   </div>
 </section>
-<style>
-.sv-off-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.sv-off-card{display:flex;flex-direction:column;gap:8px;padding:22px 24px;border:1px solid var(--line);border-radius:0;background:var(--bg);transition:border-color .3s,background .3s}
-.sv-off-card:hover{border-color:var(--aub);background:var(--aub-wash)}
-.sv-off-n{font-size:12px;letter-spacing:.2em;color:var(--aub);font-weight:500}
-.sv-off-card h3{margin:2px 0 0;font-size:19px;font-weight:600;letter-spacing:-.02em}
-.sv-off-card p{margin:0;font-size:14.5px;line-height:1.5;color:var(--mute)}
-.sv-off-go{margin-top:auto;font-size:13px;color:var(--aub);font-weight:500}
-@media (max-width:760px){.sv-off-grid{grid-template-columns:minmax(0,1fr)}}
+<style id="wd-css">
+.wd{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:clamp(32px,5vw,80px);padding-block:clamp(56px,8vw,104px);border-bottom:1px solid var(--line)}
+.wd-l{display:flex;flex-direction:column;align-items:flex-start;gap:18px;position:sticky;top:110px;align-self:start}
+.wd-pill{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding:7px 14px;border:1px solid var(--ink);color:var(--ink)}
+.wd h2{margin:6px 0 0;font-size:clamp(28px,2.75vw,40px);font-weight:600;letter-spacing:-.04em;line-height:1.1}
+.wd h2 em{color:var(--aub)}
+.wd-lead{margin:0;max-width:46ch;color:var(--mute);font-size:16px;line-height:1.65}
+.wd-cta{margin-top:10px}
+.wd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wd-card{position:relative;display:flex;flex-direction:column;gap:10px;padding:26px 26px 22px;background:#F4F5F8;color:var(--ink);text-decoration:none;transition:background .35s,color .35s,transform .35s}
+.wd-ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--aub);color:#fff;margin-bottom:10px;transition:background .35s,color .35s}
+.wd-ic svg{width:22px;height:22px}
+.wd-n{position:absolute;top:26px;right:26px;font-size:12px;letter-spacing:.2em;color:var(--mute)}
+.wd-card h3{margin:0;font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.wd-card p{margin:0;font-size:14px;line-height:1.55;color:var(--mute)}
+.wd-card ul{list-style:none;margin:6px 0 0;padding:12px 0 0;border-top:1px solid rgba(17,17,17,.1);display:grid;gap:6px}
+.wd-card li{font-size:13.5px;line-height:1.4;display:flex;gap:8px}
+.wd-card li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--aub);flex:none;margin-top:7px}
+.wd-go{margin-top:auto;padding-top:8px;font-size:13px;font-weight:500;color:var(--aub)}
+.wd-card.on,.wd-grid:hover .wd-card:hover{background:var(--aub);color:#fff}
+.wd-grid:hover .wd-card.on:not(:hover){background:#F4F5F8;color:var(--ink)}
+.wd-card.on p,.wd-card.on .wd-n,.wd-card.on .wd-go,.wd-grid:hover .wd-card:hover p,.wd-grid:hover .wd-card:hover .wd-n,.wd-grid:hover .wd-card:hover .wd-go{color:rgba(255,255,255,.82)}
+.wd-grid:hover .wd-card.on:not(:hover) p,.wd-grid:hover .wd-card.on:not(:hover) .wd-n{color:var(--mute)}
+.wd-grid:hover .wd-card.on:not(:hover) .wd-go{color:var(--aub)}
+.wd-card.on ul,.wd-grid:hover .wd-card:hover ul{border-top-color:rgba(255,255,255,.25)}
+.wd-grid:hover .wd-card.on:not(:hover) ul{border-top-color:rgba(17,17,17,.1)}
+.wd-card.on li::before,.wd-grid:hover .wd-card:hover li::before{background:#fff}
+.wd-grid:hover .wd-card.on:not(:hover) li::before{background:var(--aub)}
+.wd-card.on .wd-ic,.wd-grid:hover .wd-card:hover .wd-ic{background:rgba(255,255,255,.18)}
+.wd-grid:hover .wd-card.on:not(:hover) .wd-ic{background:var(--aub)}
+@media (max-width:1000px){.wd{grid-template-columns:minmax(0,1fr)}.wd-l{position:static}.wd-cta{margin-top:4px}}
+@media (max-width:640px){.wd-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <!-- ===== 5. THE MERIDIAN GRAY SYSTEM (from previous site) ===== -->
 <section class="services" id="system" aria-labelledby="svc-title">
     <div class="xp-stick wrap">
       <div class="xp-head">
-        <div><p class="label">What We Do</p><h2 id="svc-title">From business challenges to <em>connected digital solutions.</em></h2></div>
+        <div><p class="label">Our Capabilities</p><h2 id="svc-title">From business challenges to <em>connected digital solutions.</em></h2></div>
         <p>Every effective solution begins with understanding the problem. We combine research, design, development, automation and marketing in one accountable engagement, built around how your customers buy and your team works.</p>
       </div>
       <div class="xp-row">
@@ -2196,105 +2196,6 @@ html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,ht
     </div>
   </section>
 
-<!-- ===== 6. FIND YOUR BUSINESS SOLUTION (one click to the System Finder) ===== -->
-<section class="sec wrap fk2" id="fit" aria-labelledby="fitH">
-  <div class="fk2-card">
-    <div class="fk2-l">
-      <span class="eyebrow">Where You Stand · Business Health Check</span>
-      <h2 id="fitH">Find Out What’s Holding Your Business Back. <em>In 5 Minutes.</em></h2>
-      <p id="fitD" class="fk2-sub">Answer a few short questions about how your business runs today. You get a clear score across sales, operations, systems and marketing, and the three fixes worth making first.</p>
-      <div class="fk2-act">
-        <a class="fk2-cta2" href="/where-you-stand#ws-finder"><span>Start the Health Check</span><i aria-hidden="true">→</i></a>
-        <ul class="fk2-facts" aria-label="At a glance"><li><b>5 Min</b>to complete</li><li><b>6 Sectors</b>questions written for yours</li><li><b>Instant</b>score and priorities</li></ul>
-      </div>
-      <p class="fk2-note">Confidential · No obligation · Built for manufacturing, logistics, real estate, distribution, D2C and education</p>
-    </div>
-    <a class="fk2-r" href="/where-you-stand#ws-finder" tabindex="-1" aria-hidden="true">
-      <div class="fk2-rep">
-        <div class="fk2-rh"><span>Sample Report</span><span>Distribution Business</span></div>
-        <div class="fk2-score"><b data-to="64">0</b><span>/100</span><em>Overall System Health</em></div>
-        <ul class="fk2-bars">
-          <li style="--v:.72"><span>Sales &amp; Enquiries</span><i></i><b>72</b></li>
-          <li style="--v:.48"><span>Operations</span><i></i><b>48</b></li>
-          <li style="--v:.55"><span>Systems &amp; Data</span><i></i><b>55</b></li>
-          <li style="--v:.81"><span>Marketing</span><i></i><b>81</b></li>
-        </ul>
-        <div class="fk2-fix"><span>Fix First</span><p>Bring retailer orders, stock and collections onto one record.</p></div>
-      </div>
-    </a>
-  </div>
-</section>
-<style id="fk2-style">.fk2-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);background:#0D0E11;color:#fff;border:1px solid #1E2029;position:relative;overflow:hidden}
-.fk2-card::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000);mask-image:linear-gradient(90deg,transparent 30%,#000)}
-.fk2-l{position:relative;padding:clamp(40px,5.5vw,88px);display:flex;flex-direction:column;gap:22px;border-right:1px solid #1E2029}
-.fk2-l .eyebrow{color:#9FB4FF!important}
-.fk2-card h2{margin:0;color:#fff;max-width:20ch;text-wrap:balance}
-html body .fk2-card h2 em,html body .fk2-card h2 em *{font-style:normal;color:#9FB4FF!important}
-.fk2-sub{margin:0;color:rgba(255,255,255,.72)!important;max-width:52ch;font-size:var(--fs-lead)!important;line-height:1.55!important}
-.fk2-note{margin:0;font-size:13px!important;color:rgba(255,255,255,.45)!important;line-height:1.5!important}
-.fk2-r{position:relative;display:grid;place-items:center;padding:clamp(32px,4vw,64px);text-decoration:none;color:inherit;background:radial-gradient(70% 70% at 70% 40%,rgba(36,75,219,.28),transparent 70%)}
-.fk2-rep{width:100%;max-width:380px;background:#fff;color:#111;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-1.5deg);transition:transform .6s var(--ease)}
-.fk2-card:hover .fk2-rep{transform:rotate(0) translateY(-4px)}
-.fk2-rh{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--mute);padding-bottom:14px;border-bottom:1px solid var(--line)}
-.fk2-rh span:first-child{color:var(--aub)}
-.fk2-score{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:6px;padding:20px 0 18px}
-.fk2-score b{font-size:56px;font-weight:600;letter-spacing:-.04em;line-height:1}
-.fk2-score span{font-size:16px;color:var(--mute)}
-.fk2-score em{grid-column:1/-1;font-style:normal;font-size:13px;color:var(--mute);margin-top:6px}
-.fk2-bars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.fk2-bars li{display:grid;grid-template-columns:120px 1fr 28px;align-items:center;gap:10px;font-size:13px}
-.fk2-bars i{height:6px;background:#EEF0F4;position:relative;overflow:hidden}
-.fk2-bars i::after{content:"";position:absolute;inset:0;background:var(--aub);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.8,.1,1)}
-.fk2.in .fk2-bars i::after{transform:scaleX(var(--v))}
-.fk2-bars li:nth-child(2) i::after{background:#111}
-.fk2-bars b{text-align:right;font-weight:600}
-.fk2-fix{margin-top:20px;padding:14px 16px;background:#F5F6F8;border-left:3px solid var(--aub)}
-.fk2-fix span{font-size:12px;font-weight:600;color:var(--aub)}
-.fk2-fix p{margin:4px 0 0;font-size:14px!important;line-height:1.45!important;color:#111}
-@media (max-width:900px){.fk2-card{grid-template-columns:1fr}.fk2-l{border-right:0;border-bottom:1px solid #1E2029}.fk2-bars li{grid-template-columns:100px 1fr 28px}}
-@media (prefers-reduced-motion:reduce){.fk2-bars i::after{transition:none}.fk2-rep{transition:none}}
-.fk2-act{display:flex;flex-direction:column;align-items:flex-start;gap:26px;margin-top:8px}
-.fk2-cta2{display:inline-flex;align-items:center;gap:16px;padding:8px 8px 8px 24px;background:var(--aub);color:#fff;font-size:15px;font-weight:600;text-decoration:none;transition:background .3s,box-shadow .3s}
-.fk2-cta2 i{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--aub);display:grid;place-items:center;font-style:normal;transition:transform .3s}
-.fk2-cta2:hover{background:#1B3BB5;box-shadow:0 10px 28px rgba(36,75,219,.35)}
-.fk2-cta2:hover i{transform:translateX(3px)}
-.fk2-cta2:focus-visible{outline:2px solid #9FB4FF;outline-offset:4px}
-.fk2-facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;list-style:none;margin:0;padding:0;width:100%}
-.fk2-facts li{display:grid;gap:4px;font-size:13px;color:rgba(255,255,255,.55);padding:0 clamp(10px,2.4vw,32px);border-left:1px solid rgba(255,255,255,.16);min-width:0}
-@media (max-width:520px){.fk2-facts{grid-template-columns:repeat(3,minmax(0,1fr))}.fk2-facts b{font-size:16px!important;white-space:nowrap}.fk2-facts li{font-size:12px}}
-.fk2-facts li:first-child{padding-left:0;border-left:0}
-.fk2-facts b{font-size:20px;font-weight:600;color:#fff;letter-spacing:-.01em}</style>
-<script>
-(()=>{const sec=document.getElementById('fit');if(!sec)return;const n=sec.querySelector('.fk2-score b');let done=false;
-const run=()=>{if(done)return;done=true;sec.classList.add('in');const to=+n.dataset.to,t0=performance.now(),D=1200;
-if(matchMedia('(prefers-reduced-motion:reduce)').matches){n.textContent=to;return}
-const st=t=>{const k=Math.min(1,(t-t0)/D);n.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
-'IntersectionObserver' in window?new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){run();o.disconnect()}},{threshold:.35}).observe(sec):run()})();
-</script>
-
-
-
-<!-- ===== 6c. HOW WE WORK (from previous site, zigzag path) ===== -->
-<section class="approach" id="how" aria-labelledby="ap-title">
-    <div class="ap-stick">
-      <div class="ap-head wrap">
-        <div><p class="label">How we work</p><h2 id="ap-title">Understand first. <em>Build against an agreed plan.</em></h2></div>
-        <div class="r"><p>For wider work, three months is a preferred planning horizon, not a guaranteed result.</p><span class="ap-count" id="ap-count">01 / 04 · Understand</span></div>
-      </div>
-      <div class="ap-view">
-        <div class="ap-track" id="ap-track">
-          <svg class="ap-svg" id="ap-svg" aria-hidden="true"></svg>
-          <article class="ap-card" data-i="0"><span class="big" aria-hidden="true">01</span><span class="num">Stage 01</span><h3>Understand<span class="red">.</span></h3><p class="line">For broader engagements, the first month focuses on research, conversations, existing processes and priorities. We agree the problem, approvers, baseline and what success can reasonably mean.</p></article>
-          <article class="ap-card" data-i="1"><span class="big" aria-hidden="true">02</span><span class="num">Stage 02</span><h3>Agree the plan<span class="red">.</span></h3><p class="line">The quotation and agreement define deliverables, exclusions, dependencies, client inputs, milestones, fees, third-party costs, acceptance, changes and support.</p></article>
-          <article class="ap-card" data-i="2"><span class="big" aria-hidden="true">03</span><span class="num">Stage 03</span><h3>Build<span class="red">.</span></h3><p class="line">We develop or configure the agreed solution and review important journeys with the people who will use it, including exceptions such as missing information or failed updates.</p></article>
-          <article class="ap-card" data-i="3"><span class="big" aria-hidden="true">04</span><span class="num">Stage 04</span><h3>Adopt and review<span class="red">.</span></h3><p class="line">We train the team, document the routine and resolve issues, then review usage and initial outcomes together.</p></article>
-          <div class="ap-end" id="ap-end" aria-hidden="true">Working routine <b>✓</b></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
 <!-- ===== 7. SECTORS WE WORK WITH ===== -->
 <section class="sec wrap sectors" id="sectors" aria-labelledby="secH">
   <div class="sx-head">
@@ -2363,6 +2264,126 @@ const st=t=>{const k=Math.min(1,(t-t0)/D);n.textContent=Math.round(to*(1-Math.po
     </li>
   </ul>
 </section>
+
+<!-- ===== 8. WHY MERIDIAN GRAY ===== -->
+<section class="wrap why" id="why" aria-labelledby="whyH">
+  <div class="why-head">
+    <div><span class="eyebrow">Why Meridian Gray</span><h2 id="whyH">One connected approach. Multiple capabilities. <em>A clearer direction for growth.</em></h2></div>
+    <div class="why-intro">
+      <p>Business challenges rarely exist in isolation. Improving one area often requires changes across strategy, technology, operations and marketing.</p>
+      <p>At Meridian Gray, we bring these capabilities together under one approach &mdash; understanding your business first, identifying what needs to improve and implementing solutions that work together.</p>
+    </div>
+  </div>
+  <ol class="why-grid">
+    <li class="why-i"><span class="why-n">01</span><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></li>
+    <li class="why-i"><span class="why-n">02</span><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></li>
+    <li class="why-i"><span class="why-n">03</span><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></li>
+    <li class="why-i"><span class="why-n">04</span><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></li>
+  </ol>
+  <div class="why-cta">
+    <p>Let&rsquo;s understand what your business needs next.</p>
+    <a class="btn btn-solid" href="#contact">Discuss Your Business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+  </div>
+</section>
+<style id="why-css">
+.why{padding-block:clamp(64px,9vw,120px);border-bottom:1px solid var(--line)}
+.why-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.why-head h2{margin:10px 0 0;font-size:clamp(28px,3vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1.1}
+.why-head h2 em{color:var(--aub)}
+.why-intro p{margin:0 0 12px;color:var(--mute);font-size:16px;line-height:1.65;max-width:54ch}
+.why-intro p:last-child{margin:0}
+.why-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.why-i{padding:26px clamp(16px,2vw,28px) 30px 0;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line);margin-right:clamp(16px,2vw,28px)}
+.why-i:last-child{border-right:0;margin-right:0}
+.why-n{font-size:13px;letter-spacing:.18em;color:var(--aub);font-weight:500}
+.why-i h3{margin:0;font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.why-i p{margin:0;font-size:14.5px;line-height:1.6;color:var(--mute)}
+.why-cta{margin-top:clamp(32px,4vw,56px);padding:clamp(22px,3vw,32px) clamp(22px,3vw,36px);background:#F4F5F8;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.why-cta p{margin:0;font-size:clamp(18px,1.6vw,22px);font-weight:600;letter-spacing:-.02em}
+@media (max-width:1000px){.why-head{grid-template-columns:minmax(0,1fr)}.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.why-i:nth-child(2){border-right:0;margin-right:0}.why-i:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:600px){.why-grid{grid-template-columns:minmax(0,1fr)}.why-i{border-right:0!important;margin-right:0!important}.why-i+.why-i{border-top:1px solid var(--line)}}
+</style>
+
+<!-- ===== 9. BUSINESS HEALTH CHECK (one click to the System Finder) ===== -->
+<section class="sec wrap fk2" id="fit" aria-labelledby="fitH">
+  <div class="fk2-card">
+    <div class="fk2-l">
+      <span class="eyebrow">Where You Stand · Business Health Check</span>
+      <h2 id="fitH">Find Out What’s Holding Your Business Back. <em>In 5 Minutes.</em></h2>
+      <p id="fitD" class="fk2-sub">Answer a few short questions about how your business runs today. You get a clear score across sales, operations, systems and marketing, and the three fixes worth making first.</p>
+      <div class="fk2-act">
+        <a class="fk2-cta2" href="/where-you-stand#ws-finder"><span>Start the Health Check</span><i aria-hidden="true">→</i></a>
+        <ul class="fk2-facts" aria-label="At a glance"><li><b>5 Min</b>to complete</li><li><b>6 Sectors</b>questions written for yours</li><li><b>Instant</b>score and priorities</li></ul>
+      </div>
+      <p class="fk2-note">Confidential · No obligation · Built for manufacturing, logistics, real estate, distribution, D2C and education</p>
+    </div>
+    <a class="fk2-r" href="/where-you-stand#ws-finder" tabindex="-1" aria-hidden="true">
+      <div class="fk2-rep">
+        <div class="fk2-rh"><span>Sample Report</span><span>Distribution Business</span></div>
+        <div class="fk2-score"><b data-to="64">0</b><span>/100</span><em>Overall System Health</em></div>
+        <ul class="fk2-bars">
+          <li style="--v:.72"><span>Sales &amp; Enquiries</span><i></i><b>72</b></li>
+          <li style="--v:.48"><span>Operations</span><i></i><b>48</b></li>
+          <li style="--v:.55"><span>Systems &amp; Data</span><i></i><b>55</b></li>
+          <li style="--v:.81"><span>Marketing</span><i></i><b>81</b></li>
+        </ul>
+        <div class="fk2-fix"><span>Fix First</span><p>Bring retailer orders, stock and collections onto one record.</p></div>
+      </div>
+    </a>
+  </div>
+</section>
+<style id="fk2-style">html body section#fit.fk2{margin-bottom:clamp(64px,9vw,120px)!important}
+.fk2-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);background:#0D0E11;color:#fff;border:1px solid #1E2029;position:relative;overflow:hidden}
+.fk2-card::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000);mask-image:linear-gradient(90deg,transparent 30%,#000)}
+.fk2-l{position:relative;padding:clamp(40px,5.5vw,88px);display:flex;flex-direction:column;gap:22px;border-right:1px solid #1E2029}
+.fk2-l .eyebrow{color:#9FB4FF!important}
+.fk2-card h2{margin:0;color:#fff;max-width:20ch;text-wrap:balance}
+html body .fk2-card h2 em,html body .fk2-card h2 em *{font-style:normal;color:#9FB4FF!important}
+.fk2-sub{margin:0;color:rgba(255,255,255,.72)!important;max-width:52ch;font-size:var(--fs-lead)!important;line-height:1.55!important}
+.fk2-note{margin:0;font-size:13px!important;color:rgba(255,255,255,.45)!important;line-height:1.5!important}
+.fk2-r{position:relative;display:grid;place-items:center;padding:clamp(32px,4vw,64px);text-decoration:none;color:inherit;background:radial-gradient(70% 70% at 70% 40%,rgba(36,75,219,.28),transparent 70%)}
+.fk2-rep{width:100%;max-width:380px;background:#fff;color:#111;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-1.5deg);transition:transform .6s var(--ease)}
+.fk2-card:hover .fk2-rep{transform:rotate(0) translateY(-4px)}
+.fk2-rh{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--mute);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.fk2-rh span:first-child{color:var(--aub)}
+.fk2-score{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:6px;padding:20px 0 18px}
+.fk2-score b{font-size:56px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.fk2-score span{font-size:16px;color:var(--mute)}
+.fk2-score em{grid-column:1/-1;font-style:normal;font-size:13px;color:var(--mute);margin-top:6px}
+.fk2-bars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fk2-bars li{display:grid;grid-template-columns:120px 1fr 28px;align-items:center;gap:10px;font-size:13px}
+.fk2-bars i{height:6px;background:#EEF0F4;position:relative;overflow:hidden}
+.fk2-bars i::after{content:"";position:absolute;inset:0;background:var(--aub);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.8,.1,1)}
+.fk2.in .fk2-bars i::after{transform:scaleX(var(--v))}
+.fk2-bars li:nth-child(2) i::after{background:#111}
+.fk2-bars b{text-align:right;font-weight:600}
+.fk2-fix{margin-top:20px;padding:14px 16px;background:#F5F6F8;border-left:3px solid var(--aub)}
+.fk2-fix span{font-size:12px;font-weight:600;color:var(--aub)}
+.fk2-fix p{margin:4px 0 0;font-size:14px!important;line-height:1.45!important;color:#111}
+@media (max-width:900px){.fk2-card{grid-template-columns:1fr}.fk2-l{border-right:0;border-bottom:1px solid #1E2029}.fk2-bars li{grid-template-columns:100px 1fr 28px}}
+@media (prefers-reduced-motion:reduce){.fk2-bars i::after{transition:none}.fk2-rep{transition:none}}
+.fk2-act{display:flex;flex-direction:column;align-items:flex-start;gap:26px;margin-top:8px}
+.fk2-cta2{display:inline-flex;align-items:center;gap:16px;padding:8px 8px 8px 24px;background:var(--aub);color:#fff;font-size:15px;font-weight:600;text-decoration:none;transition:background .3s,box-shadow .3s}
+.fk2-cta2 i{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--aub);display:grid;place-items:center;font-style:normal;transition:transform .3s}
+.fk2-cta2:hover{background:#1B3BB5;box-shadow:0 10px 28px rgba(36,75,219,.35)}
+.fk2-cta2:hover i{transform:translateX(3px)}
+.fk2-cta2:focus-visible{outline:2px solid #9FB4FF;outline-offset:4px}
+.fk2-facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;list-style:none;margin:0;padding:0;width:100%}
+.fk2-facts li{display:grid;gap:4px;font-size:13px;color:rgba(255,255,255,.55);padding:0 clamp(10px,2.4vw,32px);border-left:1px solid rgba(255,255,255,.16);min-width:0}
+@media (max-width:520px){.fk2-facts{grid-template-columns:repeat(3,minmax(0,1fr))}.fk2-facts b{font-size:16px!important;white-space:nowrap}.fk2-facts li{font-size:12px}}
+.fk2-facts li:first-child{padding-left:0;border-left:0}
+.fk2-facts b{font-size:20px;font-weight:600;color:#fff;letter-spacing:-.01em}</style>
+<script>
+(()=>{const sec=document.getElementById('fit');if(!sec)return;const n=sec.querySelector('.fk2-score b');let done=false;
+const run=()=>{if(done)return;done=true;sec.classList.add('in');const to=+n.dataset.to,t0=performance.now(),D=1200;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){n.textContent=to;return}
+const st=t=>{const k=Math.min(1,(t-t0)/D);n.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+'IntersectionObserver' in window?new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){run();o.disconnect()}},{threshold:.35}).observe(sec):run()})();
+</script>
+
+
+
+
 
 <!-- ===== CLIENT TESTIMONIALS ===== -->
 <section class="tm" id="testimonials" aria-labelledby="tmH">
@@ -3060,7 +3081,7 @@ const narrow=matchMedia('(max-width:860px)');
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 /* ---------- approach: horizontal zigzag path ---------- */
 const apSec=document.getElementById('how'),apTrack=document.getElementById('ap-track'),apSvg=document.getElementById('ap-svg'),apCards=[...apTrack.querySelectorAll('.ap-card')],apEnd=document.getElementById('ap-end'),apCount=document.getElementById('ap-count');
-const AP_N=['Understand','Agree the plan','Build','Adopt and review'];
+const AP_N=['Research & Understand','Analyse & Identify','Strategise & Define','Integrate & Implement','Monitor & Improve'];
 let apX0=0,apEX=0,apTravel=0,apPath=null,apLen=1,apNodeLen=[],apNodes=[],apLabels=[],apDraw=null,apHead=null,apHalo=null,apSamples=[],apReady=false;
 const apPinned=()=>!narrow.matches;
 function layoutAp(){
