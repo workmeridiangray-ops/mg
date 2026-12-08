@@ -1860,6 +1860,37 @@ html body .hnav a:hover,html body .hnav a[aria-current]{color:var(--aub,#244BDB)
 html body .hnav a:hover::after,html body .hnav a[aria-current]::after{transform:scaleX(1)}
 @media (min-width:1101px){html body .site-head .burger{display:none!important}html body .site-head .nav-contact{display:inline-flex!important;align-items:center;gap:10px;height:40px!important;padding:0 18px!important;background:var(--aub,#244BDB)!important;color:#fff!important;font-size:14px;font-weight:600;border-radius:0}html body .site-head .nav-contact:hover{background:#1B3BB5!important}}
 @media (max-width:1100px){html body .hnav{display:none}}
+@media (max-width:1100px){
+html body #drawer .ov2-art,html body #drawer .ov2-word{display:none!important}
+html body #drawer .ov2{display:block!important;height:auto!important;min-height:0!important;padding-top:8px!important}
+html body #drawer .ov2-side{display:flex!important;flex-direction:column;gap:18px;padding-top:0!important;margin-top:0!important}
+html body #drawer .ov-nav ul{gap:0!important}
+html body #drawer .ov-nav li a{padding-top:14px!important;padding-bottom:14px!important}
+}
+@media (max-width:1100px){html body #drawer{overflow-y:auto!important;-webkit-overflow-scrolling:touch}}
+@media (max-width:600px) and (max-height:720px){html body #drawer .ov-nav li a{padding-top:9px!important;padding-bottom:9px!important}html body #drawer .ov2-side{gap:12px}}
+</style>
+<style id="mobile-fixes">
+@media (max-width:860px){
+html body section#hero{height:auto!important;min-height:0!important}
+html body #hero>.hero{position:relative!important;top:auto!important;height:auto!important;min-height:0!important;display:block!important;padding-top:16px!important;padding-bottom:40px!important}
+html body #hero .hs-copy{position:relative!important;inset:auto!important;top:auto!important;left:auto!important;transform:none!important;opacity:1!important;width:auto!important;height:auto!important;max-height:none!important}
+html body #hero .hs-rail,html body #hero #heroChaos{display:none!important}
+html body #hero .hs-caps{display:block!important;height:auto!important}
+html body #hero .hs-cap:not(:first-child){display:none!important}
+html body #hero .hs-cap:first-child{opacity:1!important;visibility:visible!important;transform:none!important;position:relative!important}
+html body #hero .hs-cap:first-child>*,html body #hero .hs-card-foot,html body #hero .hs-card-foot *{opacity:1!important;visibility:visible!important;transform:none!important}
+}
+@media (max-width:860px){
+html body #work .wbtn{width:auto!important;max-width:100%!important;min-width:0!important;min-height:0!important;padding:10px 0 8px!important;justify-content:center}
+html body #work .wbtn .wd{display:inline!important;width:auto!important;gap:0!important;letter-spacing:.02em}
+html body #work .wbtn .wd span{display:inline!important;width:auto!important;margin:0!important;padding:0!important;flex:none!important;transform:none!important}
+html body #work .wbtn .ul{width:auto!important}
+html body #work .wbtn .ar{display:none!important}
+html body #work .wtitle{padding-top:56px!important}
+html body #work .wpanel.wcard{padding-top:40px!important;padding-bottom:40px!important}
+html body #how .ap-stick{padding-top:48px!important;padding-bottom:40px!important}
+}
 </style>
 </head>
 <body>
