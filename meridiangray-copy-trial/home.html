@@ -1893,84 +1893,18 @@ html body #work .wpanel.wcard{padding-top:40px!important;padding-bottom:40px!imp
 html body #how .ap-stick{padding-top:48px!important;padding-bottom:40px!important}
 }
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Kalam:wght@400;700&family=Caveat+Brush&display=swap" rel="stylesheet">
-<style id="pz-css">
-:root{--pz-blue:#244BDB;--pz-doodle:#A9B8F5}
-.pz-sec{padding:clamp(64px,8vw,120px) 0;position:relative;overflow:hidden}
-.pz-head{max-width:860px;margin-bottom:clamp(28px,3.5vw,48px);position:relative}
-.pz-eyebrow{display:inline-block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#4a4f5c;font-weight:500;margin-bottom:14px}
-html body .pz-title:not(#_){margin:0;font-family:Outfit,'Plus Jakarta Sans',sans-serif!important;font-weight:700!important;font-size:clamp(32px,4vw,56px)!important;line-height:1.06!important;letter-spacing:-.025em!important;color:#111;text-transform:none!important}
-.pz-title em{font-style:normal;color:var(--pz-blue)}
-.pz-head>p{margin:18px 0 0;max-width:70ch;font-size:16.5px;line-height:1.65;color:#4a4f5c}
-.pz-head .pz-d-under{position:absolute;left:0;bottom:-18px;width:220px;height:24px}
-/* poster */
-.pz{position:relative;overflow:hidden;border-radius:4px;padding:clamp(28px,3.4vw,52px);display:flex;flex-direction:column;gap:16px;min-height:clamp(440px,38vw,560px);isolation:isolate;transform:translateY(40px);opacity:0;transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .9s}
-.pz.in{transform:none;opacity:1}
-.pz-blue{background:var(--pz-blue);color:#fff}
-.pz-white{background:#fff;color:#111;box-shadow:inset 0 0 0 1px #E3E6EE}
-.pz-k{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;opacity:.85;font-weight:500}
-.pz-pill{align-self:flex-start;border:2.5px solid currentColor;border-radius:999px;padding:7px 18px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;font-family:Outfit,sans-serif}
-.pz-white .pz-pill{color:var(--pz-blue)}
-html body .pz-h:not(#_){margin:6px 0 0;font-family:Outfit,'Plus Jakarta Sans',sans-serif!important;font-weight:800!important;font-size:clamp(28px,2.9vw,44px)!important;line-height:1.08!important;letter-spacing:-.02em!important;text-transform:none!important;color:inherit}
-.pz-white .pz-h{color:var(--pz-blue)!important}
-html body .pz-h-sm:not(#_){font-size:clamp(24px,2.2vw,32px)!important}
-.pz-p{margin:0;max-width:52ch;font-size:16px;line-height:1.6;font-weight:500;opacity:.92}
-.pz-white .pz-p{color:#2b2f3a}
-.pz-ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:9px}
-.pz-ul li{position:relative;padding-left:26px;font-size:15px;font-weight:500;line-height:1.4}
-.pz-ul li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:8px;border-left:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(-45deg);opacity:.75}
-.pz-white .pz-ul li::before{border-color:var(--pz-blue)}
-.pz-foot{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;opacity:.9}
-.pz-foot a{color:inherit;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
-.pz-white .pz-foot a{color:var(--pz-blue)}
-/* big faded script word */
-.pz-bg{position:absolute;z-index:-1;left:-2%;bottom:10%;font-family:'Caveat Brush',cursive;font-size:clamp(130px,15vw,230px);line-height:.8;white-space:nowrap;pointer-events:none;transform:translateX(calc(var(--px,0) * 1px)) rotate(-6deg);transition:transform .2s linear}
-.pz-blue .pz-bg{color:rgba(255,255,255,.12)}
-.pz-white .pz-bg{color:rgba(17,17,17,.06)}
-/* handwritten box */
-.pz-hand{align-self:flex-start;margin-top:8px;padding:14px 26px;border:3px solid #3b3f4a;border-radius:16px 22px 14px 20px/20px 14px 22px 16px;background:#fff;transform:rotate(-2deg) scale(.9);opacity:0;transition:transform .6s .5s cubic-bezier(.3,1.6,.5,1),opacity .4s .5s}
-.pz.in .pz-hand,.pz-cta.in .pz-hand{transform:rotate(-2deg) scale(1);opacity:1}
-.pz-hand span{font-family:Kalam,cursive;font-weight:700;font-size:clamp(22px,2.2vw,32px);color:#3b3f4a;letter-spacing:.01em}
-/* doodles */
-.pz-d{position:absolute;fill:none;stroke:var(--pz-doodle);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
-.pz-white .pz-d{stroke:#B7C3F2}
-.pz-d path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s .35s ease}
-.pz.in .pz-d path,.pz-head.in .pz-d path{stroke-dashoffset:0}
-.pz-d-arrow{right:6%;top:7%;width:clamp(80px,9vw,130px)}
-.pz-d-star{right:7%;bottom:16%;width:clamp(80px,9vw,120px)}
-.pz-d-squig{right:6%;top:8%;width:clamp(90px,10vw,140px)}
-.pz-d-smile{left:4%;bottom:9%;width:clamp(70px,7vw,100px);opacity:.9}
-.pz-d-spark{right:8%;top:8%;width:clamp(56px,6vw,80px)}
-.pz-intro .pz-d-smile{left:auto;right:12%;bottom:16%}
-/* layouts */
-.pz-wide{min-height:clamp(480px,42vw,620px)}
-.pz-wide .pz-h{max-width:18ch;font-size:clamp(34px,4.4vw,68px)!important}
-.pz-wide .pz-p{font-size:clamp(16px,1.4vw,20px);max-width:58ch}
-.pz-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.pz-row>.pz:nth-child(2){transition-delay:.12s}.pz-row>.pz:nth-child(3){transition-delay:.24s}.pz-row>.pz:nth-child(4){transition-delay:.36s}
-.pz-row4{grid-template-columns:repeat(4,minmax(0,1fr))}
-.pz-sq{min-height:clamp(340px,26vw,420px)}
-.pz-sq .pz-bg{font-size:clamp(90px,9vw,150px)}
-.pz-hint{display:none;margin-top:14px;font-family:Kalam,cursive;font-size:18px;color:var(--pz-blue)}
-.pz-cta{margin-top:clamp(28px,3.5vw,48px);display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-.pz-cta .pz-hand{margin:0;background:#fff}
-html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:78px;height:auto}
-.pz-row .pz-pill{font-size:11.5px;padding:6px 14px;letter-spacing:.12em}
-.pz-row .pz-ul{padding-bottom:70px}
-.pz-sq .pz-p{padding-bottom:64px}
-@media (max-width:1100px){.pz-row4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:900px){
- .pz-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-overflow-scrolling:touch}
- .pz-row>.pz{scroll-snap-align:start}
- .pz-row4{grid-auto-columns:78%}
- .pz-hint{display:block}
- .pz-wide .pz-h{max-width:none}
- .pz-d-arrow,.pz-d-squig,.pz-d-spark{width:70px}
- .pz-intro .pz-d-smile{display:none}
- .pz-intro .pz-d-arrow{top:auto;bottom:90px;right:20px}
- .pz-pill{font-size:11px;letter-spacing:.1em}
-}
-@media (prefers-reduced-motion:reduce){.pz,.pz-hand{transition:none;transform:none;opacity:1}.pz-d path{stroke-dashoffset:0;transition:none}}
+<style id="mgd-css">
+.mgd{display:block;overflow:visible}
+.mgd path{fill:none;stroke:#244BDB;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s ease .15s}
+.mgd .mgd-blob{fill:#E6EBFC;stroke:none;stroke-dasharray:none;stroke-dashoffset:0;transform-origin:50% 50%;transform:scale(.6);opacity:0;transition:transform .8s cubic-bezier(.3,1.5,.5,1),opacity .5s}
+.mgd.in path{stroke-dashoffset:0}.mgd.in .mgd-blob{transform:scale(1);opacity:1}
+/* placements */
+.sec-card{position:relative}
+.sec-card .sec-art{position:absolute;right:20px;bottom:18px;width:clamp(96px,8vw,124px);pointer-events:none;opacity:.95}
+.sec-card:hover .mgd .mgd-blob{fill:#D6DEFB}
+.why-i .why-art{display:block;width:clamp(96px,8vw,124px);margin:6px 0 10px -6px}
+.bk-front .bk-art{display:block;width:min(200px,55%);margin:auto auto 8px}
+@media (prefers-reduced-motion:reduce){.mgd path{stroke-dashoffset:0;transition:none}.mgd .mgd-blob{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -2052,21 +1986,6 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
   </div>
  </div>
 </section>
-<section class="pz-sec pz-intro" id="intro" aria-labelledby="pzIntroH">
-  <div class="wrap">
-    <div class="pz pz-blue pz-wide">
-      <span class="pz-bg" aria-hidden="true">connected</span>
-      <span class="pz-k">What We Do</span>
-      <span class="pz-pill">Strategy &middot; Growth &middot; Technology</span>
-      <h2 id="pzIntroH" class="pz-h">Building better businesses through strategy, growth &amp; technology.</h2>
-      <p class="pz-p">We help businesses improve performance, attract the right customers and connect their operations through practical strategies, marketing and integrated digital solutions.</p>
-      <div class="pz-hand"><span>Connecting systems.</span></div>
-      <svg class="pz-d pz-d-arrow" viewBox="0 0 120 90"><path pathLength="1" d="M8 84C14 44 36 10 70 8c20-1 34 10 40 24"/><path pathLength="1" d="M92 30l18 3 2-20"/></svg><svg class="pz-d pz-d-smile" viewBox="0 0 110 110"><path pathLength="1" d="M55 8a47 47 0 1 1-.1 0"/><path pathLength="1" d="M30 62c10-16 40-18 52 2"/></svg>
-      <div class="pz-foot"><span>Meridian Gray.</span><a href="#offerings">See how we help &rarr;</a></div>
-    </div>
-  </div>
-</section>
-
 
 <!-- ===== 2a. THE HIDDEN COST OF DISCONNECTED SYSTEMS (book-flip strip) ===== -->
 <section class="bk" id="hidden-cost" aria-labelledby="bkH">
@@ -2094,7 +2013,7 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
             <span class="bk-num">01 <i>/ 05</i></span>
             <h3>Customer Acquisition</h3>
             <p>Difficulty reaching the right audience, generating enquiries and building a consistent flow of opportunities.</p>
-            <span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+            <span class="bk-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M22 64c2-28 30-46 62-44s54 22 52 46-28 40-60 38-56-14-54-40z"/><path pathLength="1" d="M30 56v18h14l40 20V36L44 56z"/><path pathLength="1" d="M44 74l6 22h12l-6-22"/><path pathLength="1" d="M96 50c8 6 8 18 0 24"/><path pathLength="1" d="M106 42c14 10 14 30 0 40"/><path pathLength="1" d="M118 58h18M114 34l14-8M114 90l14 8"/></svg></span><span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
             <i class="bk-shade"></i>
           </div>
           <div class="bk-face bk-back">
@@ -2109,7 +2028,7 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
             <span class="bk-num">02 <i>/ 05</i></span>
             <h3>Sales &amp; Customer Management</h3>
             <p>Disconnected enquiries, inconsistent follow-ups and fragmented customer information.</p>
-            <span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+            <span class="bk-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M28 70c-6-26 18-48 50-50s58 14 56 40-22 44-56 44-44-10-50-34z"/><path pathLength="1" d="M20 34h54a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H42l-14 12v-12h-8a8 8 0 0 1-8-8V42a8 8 0 0 1 8-8z"/><path pathLength="1" d="M140 54H96a8 8 0 0 0-8 8v22a8 8 0 0 0 8 8h22l14 12V92h8a8 8 0 0 0 8-8V62a8 8 0 0 0-8-8z"/><path pathLength="1" d="M30 50h34M30 60h22"/><path pathLength="1" d="M104 70h28"/><path pathLength="1" d="M80 20l-6 10M88 22l-2 10"/></svg></span><span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
             <i class="bk-shade"></i>
           </div>
           <div class="bk-face bk-back">
@@ -2124,7 +2043,7 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
             <span class="bk-num">03 <i>/ 05</i></span>
             <h3>Business Operations</h3>
             <p>Manual processes, repetitive tasks and workflows that slow down everyday business.</p>
-            <span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+            <span class="bk-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M30 58c4-24 30-40 58-38s50 20 48 44-26 38-56 38-54-18-50-44z"/><path pathLength="1" d="M56 60a18 18 0 1 0 0.1 0"/><path pathLength="1" d="M56 36v-8M56 92v-8M32 60h-8M88 60h-8"/><path pathLength="1" d="M110 78a12 12 0 1 0 0.1 0"/><path pathLength="1" d="M110 60v-6M110 102v-6M92 78h-6M134 78h-6"/><path pathLength="1" d="M100 30c10-4 22 0 26 10"/><path pathLength="1" d="M122 34l4 6 6-4"/></svg></span><span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
             <i class="bk-shade"></i>
           </div>
           <div class="bk-face bk-back">
@@ -2139,7 +2058,7 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
             <span class="bk-num">04 <i>/ 05</i></span>
             <h3>Technology &amp; Systems</h3>
             <p>Multiple tools and platforms that operate independently instead of sharing information.</p>
-            <span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+            <span class="bk-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M22 64c2-28 30-46 62-44s54 22 52 46-28 40-60 38-56-14-54-40z"/><path pathLength="1" d="M14 60h30"/><path pathLength="1" d="M44 48h16v24H44z"/><path pathLength="1" d="M60 52h10M60 68h10"/><path pathLength="1" d="M146 60h-30"/><path pathLength="1" d="M116 48h-14v24h14z"/><path pathLength="1" d="M102 54h-8v12h8"/><path pathLength="1" d="M80 38l-4 10 8 4-6 12"/><path pathLength="1" d="M80 82v6M74 80l-4 4M86 80l4 4"/></svg></span><span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
             <i class="bk-shade"></i>
           </div>
           <div class="bk-face bk-back">
@@ -2154,7 +2073,7 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
             <span class="bk-num">05 <i>/ 05</i></span>
             <h3>Performance &amp; Visibility</h3>
             <p>Limited access to reliable business information, making decisions and tracking performance difficult.</p>
-            <span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+            <span class="bk-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M28 70c-6-26 18-48 50-50s58 14 56 40-22 44-56 44-44-10-50-34z"/><path pathLength="1" d="M22 98h116"/><path pathLength="1" d="M32 98V74M52 98V60M72 98V82M92 98V50"/><path pathLength="1" d="M112 52a14 14 0 1 1 8 13"/><path pathLength="1" d="M118 46c0-6 8-6 8 0 0 4-4 4-4 8"/><path pathLength="1" d="M122 60v1"/><path pathLength="1" d="M30 54l20-12 18 10 22-20"/></svg></span><span class="bk-turn">Potential impact <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
             <i class="bk-shade"></i>
           </div>
           <div class="bk-face bk-back">
@@ -2191,14 +2110,20 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
   </section>
 
 <!-- ===== 4. WHAT WE DO (four offerings) ===== -->
-<section class="pz-sec" id="offerings" aria-labelledby="pzOffH">
-  <div class="wrap">
-    <div class="pz-head"><span class="pz-eyebrow">Our Offerings</span><h2 id="pzOffH" class="pz-title">Three ways to move your business <em>forward.</em></h2><p>From improving business performance to attracting customers and connecting operations, we bring together the right expertise and solutions around your business needs.</p><svg class="pz-d pz-d-under" viewBox="0 0 220 24"><path pathLength="1" d="M4 16c50-10 120-14 212-6"/></svg></div>
-    <div class="pz-row"><article class="pz pz-blue"><span class="pz-bg" aria-hidden="true">strategy</span><span class="pz-k">01 &middot; Strategy</span><span class="pz-pill">Business Strategy &amp; Improvement</span><h3 class="pz-h">Improve business performance &amp; operations.</h3><p class="pz-p">Identify inefficiencies, strengthen business processes and improve operational performance through structured business analysis and improvement strategies.</p><ul class="pz-ul"><li>Business process analysis</li><li>Operational workflow optimisation</li><li>Business performance assessment</li><li>Process standardisation</li><li>Business and digital transformation strategy</li></ul><svg class="pz-d pz-d-arrow" viewBox="0 0 120 90"><path pathLength="1" d="M8 84C14 44 36 10 70 8c20-1 34 10 40 24"/><path pathLength="1" d="M92 30l18 3 2-20"/></svg><div class="pz-foot"><span>Meridian Gray. 1/3</span><a href="/meridiangray-copy-trial/business-strategy-improvement">Explore &rarr;</a></div></article><article class="pz pz-white"><span class="pz-bg" aria-hidden="true">growth</span><span class="pz-k">02 &middot; Growth</span><span class="pz-pill">Brand, Marketing &amp; Customer Growth</span><h3 class="pz-h">Strengthen your brand &amp; customer acquisition.</h3><p class="pz-p">Build market positioning, establish a consistent brand presence and develop marketing systems that support customer acquisition and business growth.</p><ul class="pz-ul"><li>Brand strategy and positioning</li><li>Brand identity and communication</li><li>Website design and development</li><li>Digital marketing strategy</li><li>SEO and content marketing</li><li>Lead generation and conversion optimisation</li></ul><svg class="pz-d pz-d-star" viewBox="0 0 120 120"><path pathLength="1" d="M60 8l13 36 38 2-30 22 11 38-32-22-32 21 12-37L10 46l38-2z"/></svg><div class="pz-foot"><span>Meridian Gray. 2/3</span><a href="/meridiangray-copy-trial/brand-marketing-growth">Explore &rarr;</a></div></article><article class="pz pz-blue"><span class="pz-bg" aria-hidden="true">systems</span><span class="pz-k">03 &middot; Technology</span><span class="pz-pill">Digital Systems &amp; Business Automation</span><h3 class="pz-h">Digitise, integrate &amp; automate business operations.</h3><p class="pz-p">Develop and connect business systems, digital platforms and automated workflows to improve information flow and operational control.</p><ul class="pz-ul"><li>Custom business software development</li><li>CRM and ERP implementation</li><li>Inventory and order management systems</li><li>Workflow automation</li><li>API and third-party system integration</li><li>Business dashboards and reporting</li><li>Technology maintenance and support</li></ul><svg class="pz-d pz-d-squig" viewBox="0 0 140 50"><path pathLength="1" d="M6 34c14-30 28-30 38 0s26 26 36-4 26-30 36 0 12 10 18 4"/></svg><div class="pz-foot"><span>Meridian Gray. 3/3</span><a href="/meridiangray-copy-trial/digital-solutions-automation">Explore &rarr;</a></div></article></div>
-    <div class="pz-hint" aria-hidden="true">Swipe to see all three &rarr;</div>
+<section class="wrap wd" id="offerings" aria-labelledby="hp-off-h">
+  <div class="wd-l">
+    <span class="wd-pill">What We Do</span>
+    <h2 id="hp-off-h">Connected solutions to improve how your business <em>works and grows.</em></h2>
+    <p class="wd-lead">We bring together business strategy, digital technology and marketing capabilities to help businesses improve performance, connect operations and create opportunities for growth.</p>
+    <a class="btn btn-solid wd-cta" href="#contact">Discuss Your Business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+  </div>
+  <div class="wd-grid">
+      <a class="wd-card on" href="/meridiangray-copy-trial/business-strategy-improvement"><span class="wd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><span class="wd-n">01</span><h3>Business Strategy &amp; Improvement</h3><p>Identify business challenges, improve processes and build a clearer direction for growth.</p><ul><li>Business assessment &amp; analysis</li><li>Business and growth strategy</li><li>Process &amp; operational improvement</li><li>Performance improvement</li></ul><span class="wd-go">Explore &rarr;</span></a>
+      <a class="wd-card" href="/meridiangray-copy-trial/digital-solutions-automation"><span class="wd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 20h8M12 16v4M13 7l-2.5 3.5H14L11.5 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="wd-n">02</span><h3>Digital Solutions &amp; Automation</h3><p>Build digital platforms and connected systems that simplify business processes and improve operational efficiency.</p><ul><li>Website &amp; e-commerce development</li><li>Custom business software &amp; applications</li><li>Business process automation</li><li>CRM, system integration &amp; workflow solutions</li></ul><span class="wd-go">Explore &rarr;</span></a>
+      <a class="wd-card" href="/meridiangray-copy-trial/brand-marketing-growth"><span class="wd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V6M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M14 4h5v5M19 4l-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wd-n">03</span><h3>Brand, Marketing &amp; Business Growth</h3><p>Strengthen your brand, improve market presence and build more effective ways to attract and engage customers.</p><ul><li>Brand strategy &amp; positioning</li><li>Brand identity &amp; communication</li><li>Marketing strategy</li><li>Digital marketing &amp; customer acquisition</li></ul><span class="wd-go">Explore &rarr;</span></a>
+      <a class="wd-card" href="/meridiangray-copy-trial/business-technology-support"><span class="wd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wd-n">04</span><h3>Ongoing Business &amp; Technology Support</h3><p>Keep your digital platforms, systems and business solutions maintained, supported and continuously improved.</p><ul><li>Website &amp; platform maintenance</li><li>Technology and application support</li><li>System optimisation</li><li>Ongoing digital improvements</li></ul><span class="wd-go">Explore &rarr;</span></a>
   </div>
 </section>
-
 <style id="wd-css">
 .wd{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:clamp(32px,5vw,80px);padding-block:clamp(56px,8vw,104px);border-bottom:1px solid var(--line)}
 .wd-l{display:flex;flex-direction:column;align-items:flex-start;gap:18px;position:sticky;top:110px;align-self:start}
@@ -2337,12 +2262,12 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
     <p class="sx-side">We know where work gets stuck in each sector: the handover, the spreadsheet, the phone call nobody logs.<span>Pick yours to see the health check built for it ↓</span></p>
   </div>
   <ul class="sec-grid">
-    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=mfg#ws-finder"><span class="n">01</span><h3>Manufacturing</h3><p>Orders, production planning, quality and dispatch on one record.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
-    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=logistics#ws-finder"><span class="n">02</span><h3>Logistics, Supply Chain & 3PL</h3><p>Bookings, tracking, proof of delivery and billing without the phone calls.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
-    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=build#ws-finder"><span class="n">03</span><h3>Construction & Real Estate</h3><p>Lead handling, site visits, project milestones and buyer updates.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
-    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=wholesale#ws-finder"><span class="n">04</span><h3>Wholesale & Distribution</h3><p>Retailer orders, godown stock, schemes and collections in one flow.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
-    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=d2c#ws-finder"><span class="n">05</span><h3>E-commerce & D2C Brands</h3><p>Channel stock sync, conversion, and repeat customers.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
-    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=edu#ws-finder"><span class="n">06</span><h3>Education & Training</h3><p>Admissions, fee follow-ups and student communication.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
+    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=mfg#ws-finder"><span class="sec-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M28 70c-6-26 18-48 50-50s58 14 56 40-22 44-56 44-44-10-50-34z"/><path pathLength="1" d="M20 98h120"/><path pathLength="1" d="M30 98V58l22 14V58l22 14V58l22 14V44h14v54"/><path pathLength="1" d="M110 44V24h12v20"/><path pathLength="1" d="M116 18c-6-6 4-10 0-16"/><path pathLength="1" d="M124 14c-5-5 3-8 0-12"/><path pathLength="1" d="M46 98V84h14v14"/><path pathLength="1" d="M76 84h10M92 84h10"/></svg></span><span class="n">01</span><h3>Manufacturing</h3><p>Orders, production planning, quality and dispatch on one record.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
+    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=logistics#ws-finder"><span class="sec-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M22 64c2-28 30-46 62-44s54 22 52 46-28 40-60 38-56-14-54-40z"/><path pathLength="1" d="M14 92h132"/><path pathLength="1" d="M22 86V42h62v44"/><path pathLength="1" d="M84 56h26l16 18v12H84"/><path pathLength="1" d="M90 60h16l10 12H90z"/><path pathLength="1" d="M40 92a9 9 0 1 1 0.1 0"/><path pathLength="1" d="M108 92a9 9 0 1 1 0.1 0"/><path pathLength="1" d="M30 52h28M30 62h18"/><path pathLength="1" d="M2 54h10M0 66h8"/></svg></span><span class="n">02</span><h3>Logistics, Supply Chain & 3PL</h3><p>Bookings, tracking, proof of delivery and billing without the phone calls.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
+    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=build#ws-finder"><span class="sec-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M30 58c4-24 30-40 58-38s50 20 48 44-26 38-56 38-54-18-50-44z"/><path pathLength="1" d="M18 100h124"/><path pathLength="1" d="M34 100V50h34v50"/><path pathLength="1" d="M42 60h6M54 60h6M42 72h6M54 72h6M42 84h6M54 84h6"/><path pathLength="1" d="M94 100V22"/><path pathLength="1" d="M80 28h66"/><path pathLength="1" d="M94 22l-14 6M94 22l40 6"/><path pathLength="1" d="M130 28v20"/><path pathLength="1" d="M124 48h12v10h-12z"/><path pathLength="1" d="M84 100V78h22v22"/></svg></span><span class="n">03</span><h3>Construction & Real Estate</h3><p>Lead handling, site visits, project milestones and buyer updates.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
+    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=wholesale#ws-finder"><span class="sec-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M28 70c-6-26 18-48 50-50s58 14 56 40-22 44-56 44-44-10-50-34z"/><path pathLength="1" d="M16 100h128"/><path pathLength="1" d="M24 100V52l56-28 56 28v48"/><path pathLength="1" d="M48 100V70h64v30"/><path pathLength="1" d="M48 82h64"/><path pathLength="1" d="M58 70v-10h16v10M86 70v-10h16v10"/><path pathLength="1" d="M80 24v-8"/></svg></span><span class="n">04</span><h3>Wholesale & Distribution</h3><p>Retailer orders, godown stock, schemes and collections in one flow.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
+    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=d2c#ws-finder"><span class="sec-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M22 64c2-28 30-46 62-44s54 22 52 46-28 40-60 38-56-14-54-40z"/><path pathLength="1" d="M40 44h56l8 56H32z"/><path pathLength="1" d="M54 44c0-18 28-18 28 0"/><path pathLength="1" d="M104 40h28a6 6 0 0 1 6 6v48a6 6 0 0 1-6 6h-28a6 6 0 0 1-6-6V46a6 6 0 0 1 6-6z"/><path pathLength="1" d="M112 54h12M112 64h18M112 74h10"/><path pathLength="1" d="M118 92h4"/><path pathLength="1" d="M58 74l8 8 14-16"/></svg></span><span class="n">05</span><h3>E-commerce & D2C Brands</h3><p>Channel stock sync, conversion, and repeat customers.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
+    <li><a class="sec-card" href="/meridiangray-copy-trial/where-you-stand?ind=edu#ws-finder"><span class="sec-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M30 58c4-24 30-40 58-38s50 20 48 44-26 38-56 38-54-18-50-44z"/><path pathLength="1" d="M80 22l60 24-60 24-60-24z"/><path pathLength="1" d="M44 56v24c18 14 54 14 72 0V56"/><path pathLength="1" d="M140 46v30"/><path pathLength="1" d="M136 82a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/><path pathLength="1" d="M50 100h60"/><path pathLength="1" d="M58 94l22 6 22-6"/></svg></span><span class="n">06</span><h3>Education & Training</h3><p>Admissions, fee follow-ups and student communication.</p><span class="go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></li>
   </ul>
 </section>
 
@@ -2396,14 +2321,25 @@ html body .pz-row .pz-d:not(#_){top:auto;left:auto;right:22px;bottom:64px;width:
 </section>
 
 <!-- ===== 8. WHY MERIDIAN GRAY ===== -->
-<section class="pz-sec" id="why" aria-labelledby="pzWhyH">
-  <div class="wrap">
-    <div class="pz-head"><span class="pz-eyebrow">Why Meridian Gray</span><h2 id="pzWhyH" class="pz-title">One connected approach. Multiple capabilities. <em>A clearer direction for growth.</em></h2><p>Business challenges rarely exist in isolation. Improving one area often requires changes across strategy, technology, operations and marketing. At Meridian Gray, we bring these capabilities together under one approach: understanding your business first, identifying what needs to improve and implementing solutions that work together.</p><svg class="pz-d pz-d-under" viewBox="0 0 220 24"><path pathLength="1" d="M4 16c50-10 120-14 212-6"/></svg></div>
-    <div class="pz-row pz-row4"><article class="pz pz-sq pz-white"><span class="pz-bg" aria-hidden="true">first</span><span class="pz-k">01</span><h3 class="pz-h pz-h-sm">Business-First Thinking</h3><p class="pz-p">We understand your business, its objectives and existing challenges before defining the solutions it needs.</p><svg class="pz-d pz-d-smile" viewBox="0 0 110 110"><path pathLength="1" d="M55 8a47 47 0 1 1-.1 0"/><path pathLength="1" d="M30 62c10-16 40-18 52 2"/></svg><div class="pz-foot"><span>Meridian Gray. 1/4</span></div></article><article class="pz pz-sq pz-blue"><span class="pz-bg" aria-hidden="true">connected</span><span class="pz-k">02</span><h3 class="pz-h pz-h-sm">Connected Capabilities</h3><p class="pz-p">We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p><svg class="pz-d pz-d-squig" viewBox="0 0 140 50"><path pathLength="1" d="M6 34c14-30 28-30 38 0s26 26 36-4 26-30 36 0 12 10 18 4"/></svg><div class="pz-foot"><span>Meridian Gray. 2/4</span></div></article><article class="pz pz-sq pz-white"><span class="pz-bg" aria-hidden="true">practical</span><span class="pz-k">03</span><h3 class="pz-h pz-h-sm">Practical Implementation</h3><p class="pz-p">We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p><svg class="pz-d pz-d-star" viewBox="0 0 120 120"><path pathLength="1" d="M60 8l13 36 38 2-30 22 11 38-32-22-32 21 12-37L10 46l38-2z"/></svg><div class="pz-foot"><span>Meridian Gray. 3/4</span></div></article><article class="pz pz-sq pz-blue"><span class="pz-bg" aria-hidden="true">always</span><span class="pz-k">04</span><h3 class="pz-h pz-h-sm">Continuous Improvement</h3><p class="pz-p">Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p><svg class="pz-d pz-d-spark" viewBox="0 0 80 80"><path pathLength="1" d="M40 6v18M40 56v18M6 40h18M56 40h18M16 16l12 12M52 52l12 12M64 16L52 28M28 52L16 64"/></svg><div class="pz-foot"><span>Meridian Gray. 4/4</span></div></article></div>
-    <div class="pz-cta"><div class="pz-hand pz-hand-ink"><span>Let&rsquo;s understand what your business needs next.</span></div><a class="btn btn-solid" href="#contact">Discuss Your Business &rarr;</a></div>
+<section class="wrap why" id="why" aria-labelledby="whyH">
+  <div class="why-head">
+    <div><span class="eyebrow">Why Meridian Gray</span><h2 id="whyH">One connected approach. Multiple capabilities. <em>A clearer direction for growth.</em></h2></div>
+    <div class="why-intro">
+      <p>Business challenges rarely exist in isolation. Improving one area often requires changes across strategy, technology, operations and marketing.</p>
+      <p>At Meridian Gray, we bring these capabilities together under one approach &mdash; understanding your business first, identifying what needs to improve and implementing solutions that work together.</p>
+    </div>
+  </div>
+  <ol class="why-grid">
+    <li class="why-i"><span class="why-n">01</span><span class="why-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M28 70c-6-26 18-48 50-50s58 14 56 40-22 44-56 44-44-10-50-34z"/><path pathLength="1" d="M30 90h70a8 8 0 0 0 8-8V52a8 8 0 0 0-8-8H30a8 8 0 0 0-8 8v30a8 8 0 0 0 8 8z"/><path pathLength="1" d="M50 44v-8h30v8"/><path pathLength="1" d="M22 62h86"/><path pathLength="1" d="M108 56a22 22 0 1 1 0.1 0"/><path pathLength="1" d="M124 82l18 18"/></svg></span><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></li>
+    <li class="why-i"><span class="why-n">02</span><span class="why-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M22 64c2-28 30-46 62-44s54 22 52 46-28 40-60 38-56-14-54-40z"/><path pathLength="1" d="M38 40a12 12 0 1 1 0.1 0"/><path pathLength="1" d="M122 40a12 12 0 1 1 0.1 0"/><path pathLength="1" d="M80 92a12 12 0 1 1 0.1 0"/><path pathLength="1" d="M48 46c12 10 22 22 26 32"/><path pathLength="1" d="M112 46c-12 10-22 22-26 32"/><path pathLength="1" d="M50 34c18-8 42-8 60 0"/><path pathLength="1" d="M76 52l4 4 8-8"/></svg></span><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></li>
+    <li class="why-i"><span class="why-n">03</span><span class="why-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M30 58c4-24 30-40 58-38s50 20 48 44-26 38-56 38-54-18-50-44z"/><path pathLength="1" d="M60 60a20 20 0 1 0 0.1 0"/><path pathLength="1" d="M60 34v-8M60 94v-8M34 60h-8M94 60h-8M42 42l-6-6M78 78l6 6M78 42l6-6M42 78l-6 6"/><path pathLength="1" d="M98 96l34-34c6 2 12-2 12-8l-8 2-4-6 4-8c-8 0-12 6-10 12L92 88z"/></svg></span><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></li>
+    <li class="why-i"><span class="why-n">04</span><span class="why-art"><svg class="mgd" viewBox="0 0 160 120" aria-hidden="true"><path class="mgd-blob" d="M28 70c-6-26 18-48 50-50s58 14 56 40-22 44-56 44-44-10-50-34z"/><path pathLength="1" d="M80 24a36 36 0 1 1-34 24"/><path pathLength="1" d="M40 38l6 12 12-4"/><path pathLength="1" d="M64 80l12-14 10 8 16-20"/><path pathLength="1" d="M92 54h10v10"/></svg></span><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></li>
+  </ol>
+  <div class="why-cta">
+    <p>Let&rsquo;s understand what your business needs next.</p>
+    <a class="btn btn-solid" href="#contact">Discuss Your Business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
   </div>
 </section>
-
 <style id="why-css">
 .why{padding-block:clamp(64px,9vw,120px);border-bottom:1px solid var(--line)}
 .why-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
@@ -3820,15 +3756,8 @@ function onScroll(){const r=sc.getBoundingClientRect(),span=Math.max(1,r.height-
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 })();</script><script src="/assets/mg-config.js"></script><script src="/assets/mg-form.js" defer></script>
 <script src="/assets/mg-analytics.js" defer></script>
-<!--mg-wa--><style id="mg-wa-css">.mg-wa{position:fixed;right:max(20px,env(safe-area-inset-right,0px) + 16px);bottom:calc(max(20px,env(safe-area-inset-bottom,0px) + 16px) + 64px);z-index:46;width:52px;height:52px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.22);transition:transform .2s}.mg-wa:hover{transform:scale(1.06)}.mg-wa:focus-visible{outline:3px solid #244BDB;outline-offset:3px}@media print{.mg-wa{display:none}}</style><a class="mg-wa" href="https://wa.me/917972921514?text=Hi%20Meridian%20Gray%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Meridian Gray on WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click',{page_path:location.pathname})"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.2 16 5.2S27 10 27 15.9 22.1 26.4 16 26.4zm6-7.8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg></a><!--/mg-wa--><script id="pz-js">(function(){
-var els=document.querySelectorAll('.pz,.pz-head,.pz-cta');
-if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
-var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.18});
-els.forEach(function(e){io.observe(e)});
-var bgs=[].slice.call(document.querySelectorAll('.pz-bg'));var tick=false;
-function par(){tick=false;var vh=innerHeight;bgs.forEach(function(b){var r=b.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/vh;b.style.setProperty('--px',(p*-120).toFixed(1))})}
-addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par();
-})();</script>
+<!--mg-wa--><style id="mg-wa-css">.mg-wa{position:fixed;right:max(20px,env(safe-area-inset-right,0px) + 16px);bottom:calc(max(20px,env(safe-area-inset-bottom,0px) + 16px) + 64px);z-index:46;width:52px;height:52px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.22);transition:transform .2s}.mg-wa:hover{transform:scale(1.06)}.mg-wa:focus-visible{outline:3px solid #244BDB;outline-offset:3px}@media print{.mg-wa{display:none}}</style><a class="mg-wa" href="https://wa.me/917972921514?text=Hi%20Meridian%20Gray%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Meridian Gray on WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click',{page_path:location.pathname})"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.2 16 5.2S27 10 27 15.9 22.1 26.4 16 26.4zm6-7.8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg></a><!--/mg-wa--><script id="mgd-js">(function(){var a=document.querySelectorAll('.mgd');if(!('IntersectionObserver' in window)){a.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.3});a.forEach(function(e){io.observe(e)})})();</script>
 <style id="trial-global">html body p:not(#_):not([class*="center"]),html body li:not(#_){text-align:start!important;text-justify:auto!important}html body .svi-go svg:not(#_){width:12px!important;height:10px!important;flex:none}html body .svi-go:not(#_){display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:12px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--aub);font-weight:500}</style>
 </body>
 </html>
