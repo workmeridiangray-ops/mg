@@ -538,7 +538,7 @@ h1 em,h2 em,h3 em,.d4-cap h3 em,.nf-head em,.about blockquote em{font-family:var
 .nf-word-t{letter-spacing:-.05em!important}
 .eyebrow,.services .label,.approach .label,.label{text-transform:none!important;letter-spacing:0!important;font-size:13px!important;font-weight:600!important;color:var(--aub)!important}
 .eyebrow::before,.services .label::before,.approach .label::before{content:"/ ";opacity:.9}
-.pillars .n::before{content:"/meridiangray-copy-trial/"}
+.pillars .n::before{content:"/"}
 .pillars .n{letter-spacing:0;color:var(--aub);font-weight:600}
 .btn{border-radius:0;font-weight:600;font-size:14.5px}
 .nf-pill{text-transform:none;letter-spacing:0;font-size:14px;font-weight:600}
@@ -1550,7 +1550,7 @@ html body #drawer .ov-nav li a{padding-top:14px!important;padding-bottom:14px!im
       <span class="wm">Meridian <span>Gray</span><i>.</i></span>
       <span class="tag">Connected by Technology</span>
     </a>
-    <nav class="hnav" aria-label="Main"><a href="/meridiangray-copy-trial/about">Who We Are</a><a href="/meridiangray-copy-trial/what-we-offer">What We Offer</a><a href="/meridiangray-copy-trial/services">What We Do</a><a href="/meridiangray-copy-trial/what-weve-done">What We&rsquo;ve Done</a></nav><script>(()=>{const p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/meridiangray-copy-trial/";document.querySelectorAll(".hnav a").forEach(a=>{const h=a.getAttribute("href").split("#")[0];if(h===p&&!a.hash)a.setAttribute("aria-current","page")})})()</script>
+    <nav class="hnav" aria-label="Main"><a href="/meridiangray-copy-trial/about">Who We Are</a><a href="/meridiangray-copy-trial/what-we-offer">What We Offer</a><a href="/meridiangray-copy-trial/services">What We Do</a><a href="/meridiangray-copy-trial/what-weve-done">What We&rsquo;ve Done</a></nav><script>(()=>{const p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".hnav a").forEach(a=>{const h=a.getAttribute("href").split("#")[0];if(h===p&&!a.hash)a.setAttribute("aria-current","page")})})()</script>
     <div class="bar-r"><a class="nav-contact" href="/meridiangray-copy-trial/where-to-find-us" title="Discuss your business">Discuss Your Business <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span id="burgerLbl">Explore</span><span class="lines" aria-hidden="true"></span></button></div>
   </div>
   </header>
@@ -3635,7 +3635,7 @@ function calLinks(B,i){var p=B.date.split('-'),m=/^(\d+):(\d+)\s*(AM|PM)$/.exec(
   var f=function(d){return d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');},md=(MODES.filter(function(x){return x[0]===B.mode;})[0]||MODES[0]);
   var title='Meridian Gray · Strategy call'+(i.biz?' · '+i.biz:''),loc=md[0]==='phone'?'Phone call to '+(i.cc||'+91')+' '+(i.phone||''):'Video call (link shared by email)';
   var desc='30-minute strategy call with the Meridian Gray team to walk through your complete Health Check and connected system plan.'+(B.notes?'\n\nYou asked us to look at: '+B.notes:'');
-  var g='https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text='+encodeURIComponent(title)+'&amp;dates='+f(st)+'/meridiangray-copy-trial/'+f(en)+'&amp;details='+encodeURIComponent(desc)+'&amp;location='+encodeURIComponent(loc);
+  var g='https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text='+encodeURIComponent(title)+'&amp;dates='+f(st)+'/'+f(en)+'&amp;details='+encodeURIComponent(desc)+'&amp;location='+encodeURIComponent(loc);
   var o='https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&amp;rru=addevent&amp;subject='+encodeURIComponent(title)+'&amp;startdt='+encodeURIComponent(st.toISOString())+'&amp;enddt='+encodeURIComponent(en.toISOString())+'&amp;body='+encodeURIComponent(desc)+'&amp;location='+encodeURIComponent(loc);
   var e=function(x){return x.replace(/\\/g,'\\\\').replace(/([,;])/g,'\\$1').replace(/\n/g,'\\n');};
   var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Meridian Gray//System Finder//EN','BEGIN:VEVENT','UID:'+f(st)+'-'+Math.random().toString(36).slice(2)+'@meridiangray','DTSTAMP:'+f(new Date()),'DTSTART:'+f(st),'DTEND:'+f(en),'SUMMARY:'+e(title),'DESCRIPTION:'+e(desc),'LOCATION:'+e(loc),'BEGIN:VALARM','TRIGGER:-PT30M','ACTION:DISPLAY','DESCRIPTION:Reminder','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
@@ -4018,7 +4018,7 @@ function infoLines(){var i=S.info||{},o=['YOUR DETAILS'];
 function planText(){
   var I=ind(), sel=compute().filter(function(x){return x.inc;}), T=typ(), out=['MERIDIAN GRAY \u2014 CONNECTED SYSTEM','Sector: '+I.name,'Category: '+(T?(T.id==='other'?(S.custom||'Not listed'):T.name):'\u2014'),''].concat(infoLines(),['']);
   qsFor().forEach(function(q){var a=(S.ans[q.id]||[]).map(function(i){var o=optsOf(q)[i];return o?o[0]:'';}).filter(Boolean);if(a.length) out.push(q.t+' '+a.join(', '));});
-  if(isAudit()){var ov=overall();out.push('','DIGITAL MATURITY: '+(ov===null?'Not answered':ov+'/100 ('+matLabel(ov)+')'),'Gaps: '+gapCount()+' of '+qsFor().filter(isScored).length+' practices');maturity().forEach(function(m){out.push(m.p.name+': '+(m.pct===null?'Not answered':m.pct+'/100 ('+m.pts+'/meridiangray-copy-trial/'+m.max+' points, weight '+m.w+'%)'));});}
+  if(isAudit()){var ov=overall();out.push('','DIGITAL MATURITY: '+(ov===null?'Not answered':ov+'/100 ('+matLabel(ov)+')'),'Gaps: '+gapCount()+' of '+qsFor().filter(isScored).length+' practices');maturity().forEach(function(m){out.push(m.p.name+': '+(m.pct===null?'Not answered':m.pct+'/100 ('+m.pts+'/'+m.max+' points, weight '+m.w+'%)'));});}
   out.push('','SYSTEMS ('+sel.length+')');
   PILLARS.forEach(function(p){var its=sel.filter(function(x){return x.pillar===p.id;});if(its.length){out.push(p.name.toUpperCase());its.forEach(function(x){out.push('- '+x.name+' ['+TIER[x.tier]+']'+(x.mod?' (industry module)':''));});}});
   out.push('','PLAN');
