@@ -1017,5 +1017,6 @@ b.disabled=true;b.textContent='Sending…';
 var p={name:d.get('name'),phone:d.get('phone'),email:em,business_name:d.get('business')||'',industry:f.dataset.cat,main_problem:f.dataset.topic+((d.get('note')||'').trim()?' — '+d.get('note').trim():''),current_process:'From blog: '+location.href.split('#')[0],preferred_contact:ph.length>=10?'Phone/WhatsApp':'Email',hp_company:d.get('hp_company')||''};
 fetch(EP,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)}).then(function(r){if(!r.ok)throw 0;f.innerHTML='<div class="ok">'+f.dataset.msgOk+'</div>';try{window.gtag&&gtag('event','generate_lead',{lead_source:'blog',page_path:location.pathname})}catch(_){}}).catch(function(){b.disabled=false;b.textContent=f.dataset.btn;var x=document.createElement('div');x.className='err';x.textContent=f.dataset.msgErr;f.appendChild(x)})});
 document.querySelectorAll('a[href="#mg-help"]').forEach(function(a){a.addEventListener('click',function(){try{window.gtag&&gtag('event','blog_help_click',{page_path:location.pathname})}catch(_){}})});})();</script>
+<style id="trial-global">html body p:not(#_):not([class*="center"]),html body li:not(#_){text-align:start!important;text-justify:auto!important}</style>
 </body>
 </html>
