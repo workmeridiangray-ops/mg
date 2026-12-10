@@ -71,6 +71,53 @@ html body #drawer .ov-nav li a{padding-top:14px!important;padding-bottom:14px!im
 @media (max-width:1100px){html body #drawer{overflow-y:auto!important;-webkit-overflow-scrolling:touch}}
 @media (max-width:600px) and (max-height:720px){html body #drawer .ov-nav li a{padding-top:9px!important;padding-bottom:9px!important}html body #drawer .ov2-side{gap:12px}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&display=swap" rel="stylesheet">
+<style id="mx-css">
+.dd-ic{display:block;width:clamp(74px,6vw,96px);margin:0 0 8px -4px}
+.svs .dd-ic{margin-top:4px}
+/* paper layers at the foot of page heroes */
+.pb{position:relative}
+.mx-layers{position:absolute;left:0;right:0;bottom:0;height:clamp(60px,9vw,120px);pointer-events:none;z-index:0;overflow:hidden}
+.mx-layers svg{width:110%;height:100%;margin-left:-5%;display:block}
+.mx-layers path{transform:translateY(calc((1 - var(--hp,0)) * 60px));transition:transform .15s linear}
+.mx-layers .l1{fill:#EEF2FE;--d:1}.mx-layers .l2{fill:#DCE3FB}.mx-layers .l3{fill:#C7D2F8}
+.mx-layers .l2{transform:translateY(calc((1 - var(--hp,0)) * 90px))}.mx-layers .l3{transform:translateY(calc((1 - var(--hp,0)) * 120px))}
+.pb>*:not(.mx-layers){position:relative;z-index:1}
+/* moving doodle wallpaper on dark bands */
+.sv-state2{position:relative;overflow:hidden;isolation:isolate}
+.sv-state2::before{content:"";position:absolute;inset:-60px;z-index:-1;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M20 60c20-30 40-30 50 0s30 30 50 0'/%3E%3Cpath d='M150 30l8 22 23 1-18 14 7 22-20-13-19 13 6-22-18-14 23-1z'/%3E%3Ccircle cx='60' cy='160' r='26'/%3E%3Cpath d='M46 166c8-10 22-10 28 0'/%3E%3Cpath d='M140 150c10-30 40-40 60-20M190 120l12 10-14 6'/%3E%3C/svg%3E");background-size:200px;animation:mxwall 45s linear infinite}
+@keyframes mxwall{to{background-position:200px 200px}}
+/* paper plane along step lists */
+.svp{position:relative;overflow:visible!important}
+.mx-plane{position:absolute;top:-30px;left:0;width:44px;transform:translateX(-50%) rotate(-8deg);pointer-events:none;transition:left .12s linear;z-index:2;filter:drop-shadow(0 4px 6px rgba(20,40,120,.25))}
+.mx-trail{position:absolute;top:-10px;left:0;height:2px;width:0;border-top:2px dashed #9DB0F5;pointer-events:none}
+.svp>li{transition:opacity .5s,transform .5s}
+.svp.mx-on>li:not(.mx-lit){opacity:.35;transform:translateY(8px)}
+/* scroll-lit statements */
+.mx-w{transition:color .3s}
+.mx-lit-text .mx-w:not(.on){color:#CDD3E0!important}
+/* paper unfold for FAQ answers */
+details[open]>p,details[open]>div{transform-origin:top;animation:mxunfold .6s cubic-bezier(.2,.9,.25,1.1)}
+@keyframes mxunfold{from{transform:perspective(800px) rotateX(-80deg);opacity:0}to{transform:none;opacity:1}}
+/* industry ticker */
+.mx-tick{margin:clamp(30px,4vw,56px) 0 0;border-top:1px solid #E3E6EE;border-bottom:1px solid #E3E6EE;padding:18px 0;white-space:nowrap;overflow:hidden}
+.mx-tick div{display:inline-flex;gap:26px;align-items:center;animation:mxmq 34s linear infinite;font-size:clamp(18px,1.8vw,26px);font-weight:600;color:#111}
+.mx-tick i{font-style:normal;color:#244BDB}
+@keyframes mxmq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.sv-state2::before,.mx-tick div{animation:none}.mx-lit-text .mx-w{color:inherit!important}}
+</style><style id="mgd-css">
+.mgd{display:block;overflow:visible}
+.mgd path{fill:none;stroke:#244BDB;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s ease .15s}
+.mgd .mgd-blob{fill:#E6EBFC;stroke:none;stroke-dasharray:none;stroke-dashoffset:0;transform-origin:50% 50%;transform:scale(.6);opacity:0;transition:transform .8s cubic-bezier(.3,1.5,.5,1),opacity .5s}
+.mgd.in path{stroke-dashoffset:0}.mgd.in .mgd-blob{transform:scale(1);opacity:1}
+/* placements */
+.sec-card{position:relative}
+.sec-card .sec-art{position:absolute;right:20px;bottom:18px;width:clamp(96px,8vw,124px);pointer-events:none;opacity:.95}
+.sec-card:hover .mgd .mgd-blob{fill:#D6DEFB}
+.why-i .why-art{display:block;width:clamp(96px,8vw,124px);margin:6px 0 10px -6px}
+.bk-front .bk-art{display:block;width:min(200px,55%);margin:auto auto 8px}
+@media (prefers-reduced-motion:reduce){.mgd path{stroke-dashoffset:0;transition:none}.mgd .mgd-blob{opacity:1;transform:none}}
+</style>
 </head>
 <body>
 
@@ -1018,6 +1065,31 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',run):run()})
 
 <script src="/assets/mg-config.js"></script><script src="/assets/mg-form.js" defer></script>
 <script src="/assets/mg-analytics.js" defer></script>
-<!--mg-wa--><style id="mg-wa-css">.mg-wa{position:fixed;right:max(20px,env(safe-area-inset-right,0px) + 16px);bottom:calc(max(20px,env(safe-area-inset-bottom,0px) + 16px) + 64px);z-index:46;width:52px;height:52px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.22);transition:transform .2s}.mg-wa:hover{transform:scale(1.06)}.mg-wa:focus-visible{outline:3px solid #244BDB;outline-offset:3px}@media print{.mg-wa{display:none}}</style><a class="mg-wa" href="https://wa.me/917972921514?text=Hi%20Meridian%20Gray%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Meridian Gray on WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click',{page_path:location.pathname})"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.2 16 5.2S27 10 27 15.9 22.1 26.4 16 26.4zm6-7.8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg></a><!--/mg-wa--><style id="trial-global">html body p:not(#_):not([class*="center"]),html body li:not(#_){text-align:start!important;text-justify:auto!important}html body .svi-go svg:not(#_){width:12px!important;height:10px!important;flex:none}html body .svi-go:not(#_){display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:12px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--aub);font-weight:500}</style>
+<!--mg-wa--><style id="mg-wa-css">.mg-wa{position:fixed;right:max(20px,env(safe-area-inset-right,0px) + 16px);bottom:calc(max(20px,env(safe-area-inset-bottom,0px) + 16px) + 64px);z-index:46;width:52px;height:52px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.22);transition:transform .2s}.mg-wa:hover{transform:scale(1.06)}.mg-wa:focus-visible{outline:3px solid #244BDB;outline-offset:3px}@media print{.mg-wa{display:none}}</style><a class="mg-wa" href="https://wa.me/917972921514?text=Hi%20Meridian%20Gray%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Meridian Gray on WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click',{page_path:location.pathname})"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.2 16 5.2S27 10 27 15.9 22.1 26.4 16 26.4zm6-7.8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg></a><!--/mg-wa--><script id="mx-js">(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function vis(el){var r=el.getBoundingClientRect();return Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight+r.height)))}
+/* hero layers */
+var heros=[].slice.call(document.querySelectorAll('.pb'));
+heros.forEach(function(h){if(!h.querySelector('.mx-layers'))h.insertAdjacentHTML('beforeend','<div class="mx-layers" aria-hidden="true"><svg viewBox="0 0 1440 140" preserveAspectRatio="none"><path class="l1" d="M0 140V60c160-30 260 20 420-8s250-60 420-40 300 50 600 10v118z"/><path class="l2" d="M0 140V88c200-34 330 12 520-12s280-50 470-30 260 36 450 8v86z"/><path class="l3" d="M0 140v-28c180-18 300 16 500 0s300-40 500-26 260 22 440 6v48z"/></svg></div>')});
+/* planes */
+var planes=[].slice.call(document.querySelectorAll('.svp')).map(function(l){
+ l.classList.add('mx-on');l.insertAdjacentHTML('afterbegin','<span class="mx-trail"></span><svg class="mx-plane" viewBox="0 0 60 40" aria-hidden="true"><path d="M2 20 58 2 40 38 30 24z" fill="#fff" stroke="#244BDB" stroke-width="2.5" stroke-linejoin="round"/><path d="M58 2 30 24 26 36" fill="none" stroke="#244BDB" stroke-width="2.5" stroke-linejoin="round"/></svg>');
+ return {l:l,p:l.querySelector('.mx-plane'),t:l.querySelector('.mx-trail'),li:[].slice.call(l.children).filter(function(c){return c.tagName==='LI'})}});
+/* scroll-lit text */
+var lits=[].slice.call(document.querySelectorAll('.sv-state2 > p')).map(function(el){
+ var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,ns=[];while(n=w.nextNode())if(n.nodeValue.trim())ns.push(n);
+ ns.forEach(function(t){var f=document.createDocumentFragment();t.nodeValue.split(/(\s+)/).forEach(function(p){if(/^\s+$/.test(p)||!p)f.appendChild(document.createTextNode(p));else{var s=document.createElement('span');s.className='mx-w';s.textContent=p;f.appendChild(s)}});t.parentNode.replaceChild(f,t)});
+ el.classList.add('mx-lit-text');return {el:el,w:[].slice.call(el.querySelectorAll('.mx-w'))}});
+function tick(){raf=0;
+ heros.forEach(function(h){var r=h.getBoundingClientRect();h.style.setProperty('--hp',Math.min(1,Math.max(0,1-r.bottom/innerHeight*0.6)).toFixed(3))});
+ planes.forEach(function(o){var r=o.l.getBoundingClientRect();var p=Math.min(1,Math.max(0,(innerHeight*0.85-r.top)/(innerHeight*0.6)));
+  o.p.style.left='calc('+p.toFixed(3)+' * (100% - 48px) + 24px)';o.t.style.width=(p*100)+'%';var n=o.li.length;o.li.forEach(function(li,i){li.classList.toggle('mx-lit',p>=i/n||p>=.98)})});
+ lits.forEach(function(o){var r=o.el.getBoundingClientRect();var p=Math.min(1,Math.max(0,(innerHeight*0.9-r.top)/(innerHeight*0.5)));var k=Math.round(p*o.w.length);o.w.forEach(function(w,i){w.classList.toggle('on',i<k)})});
+}
+var raf=0;if(rm){document.querySelectorAll('.mx-w').forEach(function(w){w.classList.add('on')});document.querySelectorAll('.svp li').forEach(function(l){l.classList.add('mx-lit')});return}
+addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(tick)},{passive:true});addEventListener('resize',tick);tick();
+})();</script><script id="mgd-js">(function(){var a=document.querySelectorAll('.mgd');if(!('IntersectionObserver' in window)){a.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.3});a.forEach(function(e){io.observe(e)})})();</script>
+<style id="trial-global">html body p:not(#_):not([class*="center"]),html body li:not(#_){text-align:start!important;text-justify:auto!important}html body .svi-go svg:not(#_){width:12px!important;height:10px!important;flex:none}html body .svi-go:not(#_){display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:12px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--aub);font-weight:500}</style>
 </body>
 </html>
