@@ -1025,11 +1025,11 @@ body{line-height:1.6}
 .nf{padding-top:clamp(96px,11vw,170px)!important}
 .nf-rule{margin-top:clamp(64px,7vw,110px)!important}
 @media (max-width:760px){.sec{padding-block:96px!important}.sx-head{margin-bottom:48px!important}}
-:root{--sgap:clamp(110px,11vw,170px)}
+:root{--sgap:clamp(56px,6.5vw,96px)}
 main>section{margin:0!important}
 .sec{padding-block:0!important}
 main>section+section,main>section~footer,main+footer,footer.nf{margin-top:var(--sgap)!important}
-@media (max-width:760px){:root{--sgap:88px}}
+@media (max-width:760px){:root{--sgap:56px}}
 :root{--hh:68px}
 .site-head{background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
 .site-head.scrolled{border-bottom-color:var(--line);background:rgba(255,255,255,.9)}
@@ -3141,7 +3141,7 @@ function layoutAp(){
   apSvg.setAttribute('viewBox',`0 0 ${W} ${H}`);apSvg.style.width=W+'px';
   const tr=apTrack.getBoundingClientRect(),r=26;
   const C=apCards.map(c=>{const b=c.getBoundingClientRect();return{l:b.left-tr.left,r:b.right-tr.left,t:b.top-tr.top,b:b.bottom-tr.top,cx:(b.left+b.right)/2-tr.left}});
-  const top=Math.max(14,Math.min(...C.map(c=>c.t))-26),bot=Math.min(H-14,Math.max(...C.map(c=>c.b))+26);
+  const top=Math.max(14,Math.min(...C.map(c=>c.t))-54),bot=Math.min(H-14,Math.max(...C.map(c=>c.b))+54);
   const x0=Math.max(12,C[0].l-60),ex=C[C.length-1].r+Math.min(innerWidth*.3,320);
   let d=`M${x0},${(top+bot)/2} L${x0},${top+r} Q${x0},${top} ${x0+r},${top}`;let lane='t';
   const nodes=[];
