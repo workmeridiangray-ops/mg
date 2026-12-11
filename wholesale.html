@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Wholesale & Distribution Solutions · Meridian Gray</title>
-<meta name="description" content="Systems for wholesale and distribution businesses to manage retailer orders, godown stock, schemes and collections — built by Meridian Gray.">
+<meta name="description" content="Connected systems for wholesale and distribution businesses — inventory, dealer orders, receivables and management reporting.">
 <link rel="canonical" href="https://www.meridiangray.in/wholesale">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}</script>
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.meridiangray.in/og-image.png">
 <meta name="twitter:title" content="Wholesale & Distribution Solutions · Meridian Gray">
-<meta name="twitter:description" content="Systems for wholesale and distribution businesses to manage retailer orders, godown stock, schemes and collections — built by Meridian Gray.">
+<meta name="twitter:description" content="Connected systems for wholesale and distribution businesses — inventory, dealer orders, receivables and management reporting.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Meridian Gray", "url": "https://www.meridiangray.in/", "logo": "https://www.meridiangray.in/favicon-512x512.png", "image": "https://www.meridiangray.in/og-image.png", "description": "Meridian Gray designs, builds and automates connected business systems \u2014 research, design, development, automation and marketing \u2014 delivered as one connected system for growing businesses.", "email": "info@meridiangray.in", "telephone": "+91-79729-21514", "address": {"@type": "PostalAddress", "streetAddress": "Office 215, Center Point, 21 Hemanta Basu Sarani, Lal Dighi, B.B.D. Bagh", "addressLocality": "Kolkata", "postalCode": "700001", "addressRegion": "West Bengal", "addressCountry": "IN"}, "areaServed": "IN"}</script>
 <script>try{if(sessionStorage.getItem("mgSeen"))document.documentElement.classList.add("mg-seen")}catch(e){}</script>
 <style>html.mg-seen #loader{display:none!important}</style>
@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap"></noscript>
 <meta property="og:title" content="Wholesale & Distribution Solutions · Meridian Gray">
-<meta property="og:description" content="Systems for wholesale and distribution businesses to manage retailer orders, godown stock, schemes and collections — built by Meridian Gray.">
+<meta property="og:description" content="Connected systems for wholesale and distribution businesses — inventory, dealer orders, receivables and management reporting.">
 <meta property="og:type" content="website">
 <style>:root{
 --bg:#FFFFFF;
@@ -1471,6 +1471,85 @@ html body :is(.label,.sv-ch,.st-k,.s5-k,.csb-k,.art-cat,.mg-help-k,.mg-lead-k,.e
 html body .s5-k:not(#_) b{margin-right:.35em!important;color:inherit!important}
 html body :is(.csb-k,.wt-sub .s5-k,.mg-help-k):not(#_){color:#9FB4FF!important}
 </style>
+<style id="ind-rich-css">
+.ind-wrap{margin-top:clamp(40px,5vw,64px)}
+.ind-intro{max-width:72ch;font-size:16px;line-height:1.65;color:var(--mute);margin:-8px 0 clamp(24px,2.8vw,36px)}
+.ind-note{font-size:13px;color:var(--mute);font-style:italic;margin-top:18px}
+/* Challenges */
+.ind-chal-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ind-chal-card{padding:clamp(20px,2vw,28px);border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column;gap:8px;transition:border-color .3s,background .3s,transform .4s var(--ease)}
+.ind-chal-card:hover{border-color:var(--aub);background:var(--aub-wash);transform:translateY(-3px)}
+.ind-chal-n{font-size:12px;letter-spacing:.14em;color:var(--aub);font-weight:600}
+.ind-chal-card h3{margin:0;font-size:16.5px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.ind-chal-card p{margin:0;font-size:14px;line-height:1.6;color:var(--mute)}
+@media (max-width:900px){.ind-chal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.ind-chal-grid{grid-template-columns:minmax(0,1fr)}}
+/* Areas accordion */
+.ind-area-acc{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ind-area-item{border-bottom:1px solid var(--line)}
+.ind-area-btn{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:18px;width:100%;padding:clamp(18px,2.2vw,26px) 4px;transition:background .25s}
+.ind-area-btn:hover{background:var(--aub-wash)}
+.ind-area-n{font-size:13px;color:var(--aub);font-weight:600;letter-spacing:.05em;flex:none;width:28px}
+.ind-area-t{flex:1;font-size:clamp(17px,1.5vw,21px);font-weight:600;letter-spacing:-.015em;color:var(--ink)}
+.ind-area-ic{width:12px;height:10px;flex:none;color:var(--aub);transition:transform .35s var(--ease)}
+.ind-area-item.ind-open .ind-area-ic{transform:rotate(45deg)}
+.ind-area-panel{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.ind-area-item.ind-open .ind-area-panel{max-height:800px}
+.ind-area-intro{margin:0 0 14px;padding-left:46px;font-size:15px;line-height:1.6;color:var(--mute);max-width:68ch}
+.ind-area-k{margin:0 0 10px;padding-left:46px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.ind-area-list{margin:0 0 16px;padding:0 20px 0 66px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 24px}
+.ind-area-list li{font-size:14.5px;line-height:1.55;color:var(--ink);list-style:disc}
+.ind-area-val{margin:0 20px 22px 46px;padding:14px 18px;background:#F5F6F8;font-size:14px;line-height:1.6;color:var(--ink)}
+.ind-area-val b{color:var(--aub)}
+@media (max-width:700px){.ind-area-list{grid-template-columns:minmax(0,1fr);padding-left:24px}.ind-area-intro,.ind-area-k{padding-left:24px}.ind-area-val{margin-left:4px}}
+/* Outcomes */
+.ind-out-grid{list-style:none;margin:0 0 clamp(28px,3vw,40px);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ind-out-card{padding:clamp(20px,2vw,26px);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.ind-out-n{font-size:12px;letter-spacing:.14em;color:var(--aub);font-weight:600}
+.ind-out-card h3{margin:0;font-size:16.5px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.ind-out-card p{margin:0;font-size:14px;line-height:1.6;color:var(--mute)}
+.ind-out-mon{margin-top:auto!important;padding-top:8px;font-size:12.5px;color:var(--aub)!important}
+@media (max-width:900px){.ind-out-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.ind-out-grid{grid-template-columns:minmax(0,1fr)}}
+.ind-kpi-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 10px;padding-top:clamp(20px,2.4vw,30px);border-top:1px solid var(--line)}
+.ind-kpi-lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:600;flex:none}
+.ind-kpi-wrap{display:flex;flex-wrap:wrap;gap:8px}
+.ind-kpi-chip{font-size:12.5px;padding:6px 12px;border:1px solid var(--line);color:var(--ink);background:#F5F6F8;white-space:nowrap}
+/* How we work steps */
+.ind-steps{list-style:none;margin:0;padding:0;position:relative}
+.ind-steps::before{content:"";position:absolute;left:19px;top:10px;bottom:10px;width:1px;background:var(--line)}
+.ind-step{display:flex;gap:24px;padding:18px 0}
+.ind-step-n{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:600;color:var(--aub);position:relative;z-index:1;transition:border-color .3s,background .3s,color .3s}
+.ind-step.mg-in .ind-step-n{border-color:var(--aub);background:var(--aub);color:#fff}
+.ind-step-b h3{margin:0 0 6px;font-size:18px;font-weight:600;letter-spacing:-.015em}
+.ind-step-b p{margin:0;font-size:14.5px;line-height:1.6;color:var(--mute);max-width:62ch}
+/* Experience */
+.ind-exp-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ind-exp-chip{font-size:13px;padding:7px 14px;border:1px solid var(--line);color:var(--ink)}
+.ind-exp-note{font-size:13px;color:var(--mute);font-style:italic;max-width:70ch;margin:0}
+/* FAQ accordion */
+.ind-faq-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ind-faq-item{border-bottom:1px solid var(--line)}
+.ind-faq-btn{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:16px;width:100%;padding:18px 4px;transition:background .25s}
+.ind-faq-btn:hover{background:var(--aub-wash)}
+.ind-faq-n{font-size:12px;color:var(--aub);font-weight:600;flex:none;width:22px}
+.ind-faq-q{flex:1;font-size:15.5px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+.ind-faq-ic{width:12px;height:12px;flex:none;color:var(--aub);transition:transform .3s var(--ease)}
+.ind-faq-item.ind-open .ind-faq-ic{transform:rotate(45deg)}
+.ind-faq-panel{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.ind-faq-item.ind-open .ind-faq-panel{max-height:400px}
+.ind-faq-panel p{margin:0 4px 18px 38px;font-size:14.5px;line-height:1.65;color:var(--mute);max-width:66ch}
+/* reveal */
+.mg-reveal{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.mg-reveal.mg-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.mg-reveal{opacity:1;transform:none;transition:none}}
+/* Construction/Real Estate tabs */
+.ind-tabs{display:flex;gap:8px;margin-bottom:clamp(24px,3vw,36px)}
+.ind-tab-btn{all:unset;box-sizing:border-box;cursor:pointer;padding:10px 20px;font-size:14px;font-weight:600;border:1px solid var(--line);color:var(--mute);transition:all .25s}
+.ind-tab-btn.ind-tab-on{border-color:var(--aub);background:var(--aub);color:#fff}
+.ind-tab-panel{display:none}
+.ind-tab-panel.ind-tab-on{display:block}
+</style>
 </head>
 <body>
 
@@ -1519,68 +1598,79 @@ html body :is(.csb-k,.wt-sub .s5-k,.mg-help-k):not(#_){color:#9FB4FF!important}
     <div class="pb-grid" style="grid-template-columns:minmax(0,560px)">
       <div class="pb-card" style="width:min(560px,100%)">
         <p class="pb-eyebrow">/ Wholesale & Distribution</p>
-        <h1 id="indH" class="pb-h">Retailer orders and stock, <em>in one flow.</em></h1>
-        <p class="pb-lead">For wholesalers and distributors, we connect retailer ordering, godown stock, scheme tracking and collections so your team isn’t reconciling spreadsheets at month end.</p>
+        <h1 id="indH" class="pb-h">Make Your Distribution Business Work as <em>One Connected Business.</em></h1>
+        <p class="pb-lead">We help wholesale and distribution businesses improve how they manage inventory, streamline sales operations and make better business decisions through strategy, technology, automation and integrated digital solutions.</p>
         <div class="pb-btns"><a class="pb-cta" href="/where-you-stand?ind=wholesale#ws-finder"><span>Check Your Business</span><i aria-hidden="true">↗</i></a><a class="pb-cta2" href="/where-to-find-us"><span>Discuss This</span><i aria-hidden="true">↓</i></a></div>
       </div>
     </div>
   </div>
 </section>
 
-<style>
-.sv-off-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
-.sv-off-card{display:flex;flex-direction:column;gap:8px;padding:22px 24px;border:1px solid var(--line);border-radius:0;background:var(--bg);transition:border-color .3s,background .3s;text-decoration:none;color:inherit}
-.sv-off-card:hover{border-color:var(--aub);background:var(--aub-wash)}
-.sv-off-n{font-size:12px;letter-spacing:.2em;color:var(--aub);font-weight:500}
-.sv-off-card h3{margin:2px 0 0;font-size:19px;font-weight:600;letter-spacing:-.02em}
-.sv-off-card p{margin:0;font-size:14.5px;line-height:1.5;color:var(--mute)}
-.sv-off-go{margin-top:auto;font-size:13px;color:var(--aub);font-weight:500;display:inline-flex;align-items:center;gap:6px}
-.sv-off-go svg{width:10px;height:10px}
-@media (max-width:760px){.sv-off-grid{grid-template-columns:minmax(0,1fr)}}
-</style>
 
-<section class="svc-block wrap" id="ind-reality" aria-labelledby="indRealH">
-  <div class="svc-top">
-    <div><span class="sv-ch">Where This Breaks Today</span>
-    <h2 id="indRealH" class="svc-h">The problems look familiar <em>if you run a wholesale business.</em></h2></div>
-    <p class="ab-p svc-top-p">These are the gaps we see most often — and the ones our systems are built to close.</p>
+<section class="svc-block wrap ind-wrap" id="ind-challenges" aria-labelledby="indChalH">
+  <div class="svc-top mg-reveal">
+    <div><span class="sv-ch">Business Challenges</span>
+    <h2 id="indChalH" class="svc-h">Where Distribution Businesses Face Challenges.</h2></div>
+    <p class="ab-p svc-top-p">Growth Gets Harder When the Moving Parts Stop Working Together.</p>
   </div>
-  <div class="svc-split">
-    <div class="svc-probs-w">
-      <ol class="svc-probs br-pts"><li><div><b>Retailer Orders Come In Every Way</b><span>Orders arrive by call, WhatsApp and field-visit notebooks, making it hard to consolidate what actually needs dispatch.</span></div></li><li><div><b>Stock Figures Don’t Match Reality</b><span>Godown stock is updated with a lag, so sales teams sometimes promise what isn’t there.</span></div></li><li><div><b>Scheme & Discount Tracking Is Manual</b><span>Retailer-wise schemes and discounts are tracked in registers, making errors and disputes hard to avoid.</span></div></li><li><div><b>Collections Fall Behind</b><span>Without a shared ledger, follow-ups on pending collections depend on memory rather than records.</span></div></li></ol>
-    </div>
-  </div>
-  <div class="br-q">
-    <span class="br-q-k">The Real Challenge</span>
-    <p class="br-q-big">Distribution runs on trust between what the register says and what’s actually in the godown — and that trust breaks the moment the two stop matching.</p>
-  </div>
-  <style id="ind-br-css">
-  html body #ind-reality .br-q:not(#_){margin-top:clamp(48px,6vw,88px);padding:clamp(32px,4vw,56px) 0 0;border-top:1px solid var(--line,#E3E5EA);display:grid;grid-template-columns:minmax(160px,1fr) minmax(0,3fr);gap:clamp(20px,4vw,64px);align-items:start;background:none}
-  html body #ind-reality .br-q-k{display:flex;align-items:center;gap:12px;padding-top:.6em;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--aub);font-weight:500}
-  html body #ind-reality .br-q-k::before{content:"";width:28px;height:1px;background:var(--aub)}
-  html body #ind-reality .br-q-big{margin:0;max-width:34ch;font-size:clamp(26px,3.1vw,44px);font-weight:600;letter-spacing:-.028em;line-height:1.16;color:var(--ink)}
-  @media (max-width:760px){html body #ind-reality .br-q:not(#_){grid-template-columns:minmax(0,1fr);gap:14px}html body #ind-reality .br-q-k{padding-top:0}}
-  #ind-reality .br-pts li b{display:block;font-weight:600;color:var(--ink);margin-bottom:4px}
-  #ind-reality .br-pts li span{display:block;font-size:15px;line-height:1.6;color:var(--mute);font-weight:400}
-  </style>
+  <p class="ind-intro mg-reveal">As products, customers and locations increase, operations become harder to coordinate. When information is spread across people, tools and processes, it becomes difficult to maintain a clear view of what is happening across the business.</p>
+  <ol class="ind-chal-grid"><li class="ind-chal-card mg-reveal"><span class="ind-chal-n">01</span><h3>Inventory That Is Difficult to Track</h3><p>Stock information spread across locations, records and teams makes availability, movement and ageing harder to understand.</p></li><li class="ind-chal-card mg-reveal"><span class="ind-chal-n">02</span><h3>Orders Coming from Different Channels</h3><p>Orders received through calls, messages, emails and sales teams create fragmented information and repeated manual coordination.</p></li><li class="ind-chal-card mg-reveal"><span class="ind-chal-n">03</span><h3>Limited Visibility Over Payments</h3><p>Outstanding balances and follow-ups are difficult to track consistently, making collections and credit control harder.</p></li><li class="ind-chal-card mg-reveal"><span class="ind-chal-n">04</span><h3>Sales Without a Complete Business Picture</h3><p>Revenue alone does not show which products, customers or branches contribute most to business performance.</p></li><li class="ind-chal-card mg-reveal"><span class="ind-chal-n">05</span><h3>Systems That Do Not Share Information</h3><p>Separate tools create duplicate data entry, mismatched records and slower access to reliable information.</p></li><li class="ind-chal-card mg-reveal"><span class="ind-chal-n">06</span><h3>Too Much Dependence on Manual Coordination</h3><p>Routine updates, approvals and reporting rely on individuals, making consistency harder as the business grows.</p></li></ol>
 </section>
 
-<section class="svc-block wrap" id="ind-build" aria-labelledby="indBuildH">
-  <div class="svc-top">
-    <div><span class="sv-ch">What We Build For You</span>
-    <h2 id="indBuildH" class="svc-h">The system, <em>piece by piece.</em></h2></div>
-    <p class="ab-p svc-top-p">Not every business needs every piece — we start with where the business feels the most friction today.</p>
+<section class="svc-block wrap ind-wrap" id="ind-areas" aria-labelledby="ind-areasH">
+  <div class="svc-top mg-reveal">
+    <div><span class="sv-ch">Areas We Help Improve</span>
+    <h2 id="ind-areasH" class="svc-h">Bring Greater Control to the Operations That Drive Your Distribution Business.</h2></div>
+    <p class="ab-p svc-top-p">From inventory and dealer orders to collections and management reporting, we help distribution businesses implement practical systems that improve visibility, coordination and control across their operations.</p>
   </div>
-  <div class="sv-off-grid"><a class="sv-off-card" href="/where-you-stand?ind=wholesale#ws-finder"><span class="sv-off-n">01</span><h3>Retailer Ordering Portal</h3><p>A simple way for retailers or your field team to place orders that land directly in one system.</p><span class="sv-off-go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a><a class="sv-off-card" href="/where-you-stand?ind=wholesale#ws-finder"><span class="sv-off-n">02</span><h3>Live Stock Visibility</h3><p>Godown stock that updates as orders move, so sales never promises what isn’t there.</p><span class="sv-off-go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a><a class="sv-off-card" href="/where-you-stand?ind=wholesale#ws-finder"><span class="sv-off-n">03</span><h3>Scheme & Discount Tracking</h3><p>Retailer-wise schemes applied automatically and recorded against every order.</p><span class="sv-off-go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a><a class="sv-off-card" href="/where-you-stand?ind=wholesale#ws-finder"><span class="sv-off-n">04</span><h3>Collections & Ledger</h3><p>A shared ledger with reminders, so pending collections are followed up before they age.</p><span class="sv-off-go">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a></div>
+  <ul class="ind-area-acc mg-reveal"><li class="ind-area-item ind-open"><button type="button" class="ind-area-btn" aria-expanded="true"><span class="ind-area-n">01</span><span class="ind-area-t">Inventory & Procurement Management</span><svg class="ind-area-ic" viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-area-panel"><p class="ind-area-k">What we can implement:</p><ul class="ind-area-list"><li>Multi-branch and warehouse stock visibility.</li><li>Stock ageing and slow-moving inventory reports.</li><li>Reorder-level alerts and replenishment tracking.</li><li>Purchase order and supplier coordination workflows.</li><li>Inter-branch stock transfer tracking.</li></ul><p class="ind-area-val"><b>Business value —</b> Know what you have, where it is, what needs replenishment and what is tying up working capital.</p></div></li><li class="ind-area-item"><button type="button" class="ind-area-btn" aria-expanded="false"><span class="ind-area-n">02</span><span class="ind-area-t">Sales & Order Management</span><svg class="ind-area-ic" viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-area-panel"><p class="ind-area-k">What we can implement:</p><ul class="ind-area-list"><li>Digital dealer and customer ordering portals.</li><li>Mobile order-entry systems for sales representatives.</li><li>Centralised order management and status tracking.</li><li>Customer-specific pricing and discount workflows.</li><li>Order-to-dispatch visibility.</li></ul><p class="ind-area-val"><b>Business value —</b> Reduce dependence on calls, messages and manual order entry while improving sales-to-fulfilment control.</p></div></li><li class="ind-area-item"><button type="button" class="ind-area-btn" aria-expanded="false"><span class="ind-area-n">03</span><span class="ind-area-t">Receivables & Business Performance</span><svg class="ind-area-ic" viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-area-panel"><p class="ind-area-k">What we can implement:</p><ul class="ind-area-list"><li>Customer-wise outstanding and ageing dashboards.</li><li>Credit-limit and overdue-payment visibility.</li><li>Collection follow-up and reminder workflows.</li><li>Sales and margin reports by customer, product and branch.</li><li>Management dashboards for business performance.</li></ul><p class="ind-area-val"><b>Business value —</b> Understand where cash is stuck, which customers need attention and where performance is strongest or weakest.</p></div></li><li class="ind-area-item"><button type="button" class="ind-area-btn" aria-expanded="false"><span class="ind-area-n">04</span><span class="ind-area-t">Connected Systems & Business Automation</span><svg class="ind-area-ic" viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-area-panel"><p class="ind-area-k">What we can implement:</p><ul class="ind-area-list"><li>Integration between existing ERP, accounting, inventory and CRM systems.</li><li>Automated data transfer and synchronisation.</li><li>Management reporting across business systems.</li><li>Digital approval and internal workflow systems.</li><li>Automated routine updates, notifications and reporting.</li></ul><p class="ind-area-val"><b>Business value —</b> Reduce repeated data entry, disconnected information and manual coordination.</p></div></li></ul>
 </section>
 
-<section class="svc-block wrap" id="ind-cta" aria-labelledby="indCtaH">
-  <div class="svc-top">
+<section class="svc-block wrap ind-wrap" id="ind-outcomes" aria-labelledby="ind-outcomesH">
+  <div class="svc-top mg-reveal">
+    <div><span class="sv-ch">Business Outcomes</span>
+    <h2 id="ind-outcomesH" class="svc-h">Better Business Control. Stronger Foundations for Growth.</h2></div>
+  </div>
+  
+  <ol class="ind-out-grid"><li class="ind-out-card mg-reveal"><span class="ind-out-n">01</span><h3>Greater Inventory Control</h3><p>Improve visibility into stock availability, movement, ageing and replenishment to support better purchasing decisions and reduce unnecessary stock accumulation.</p></li><li class="ind-out-card mg-reveal"><span class="ind-out-n">02</span><h3>More Controlled Sales and Order Fulfilment</h3><p>Coordinate customer orders, sales teams, stock availability and dispatch, improving visibility and reducing avoidable delays and errors.</p></li><li class="ind-out-card mg-reveal"><span class="ind-out-n">03</span><h3>Better Working Capital Management</h3><p>Make outstanding payments, overdue accounts, credit exposure and slow-moving inventory easier to monitor.</p></li><li class="ind-out-card mg-reveal"><span class="ind-out-n">04</span><h3>Clearer Business Profitability</h3><p>Understand sales performance and margins across products, customers and branches, where reliable underlying data is available.</p></li><li class="ind-out-card mg-reveal"><span class="ind-out-n">05</span><h3>More Connected Business Operations</h3><p>Reduce fragmented information, repeated manual work and dependence on individual teams for routine coordination.</p></li></ol>
+  <div class="ind-kpi-row mg-reveal"><span class="ind-kpi-lbl">Useful indicators to track</span><div class="ind-kpi-wrap"><span class="ind-kpi-chip">Stock ageing</span><span class="ind-kpi-chip">Inventory turnover</span><span class="ind-kpi-chip">Stock accuracy</span><span class="ind-kpi-chip">Order processing time</span><span class="ind-kpi-chip">Order fulfilment rate</span><span class="ind-kpi-chip">Overdue receivables</span><span class="ind-kpi-chip">Collection cycle</span><span class="ind-kpi-chip">Gross margin by product/customer/branch</span><span class="ind-kpi-chip">Manual processing time</span><span class="ind-kpi-chip">Reporting turnaround</span></div></div>
+  
+</section>
+
+<section class="svc-block wrap ind-wrap" id="ind-how" aria-labelledby="ind-howH">
+  <div class="svc-top mg-reveal">
+    <div><span class="sv-ch">How We Work</span>
+    <h2 id="ind-howH" class="svc-h">We Start With Your Business. Not Just the Technology.</h2></div>
+  </div>
+  <ol class="ind-steps"><li class="ind-step mg-reveal"><span class="ind-step-n">01</span><div class="ind-step-b"><h3>Understand Your Business</h3><p>Understand your operating model, workflows, existing systems, information flows and business priorities.</p></div></li><li class="ind-step mg-reveal"><span class="ind-step-n">02</span><div class="ind-step-b"><h3>Identify Opportunities</h3><p>Identify where fragmented processes, limited visibility or manual work are affecting control and performance.</p></div></li><li class="ind-step mg-reveal"><span class="ind-step-n">03</span><div class="ind-step-b"><h3>Design the Right Solution</h3><p>Define a practical improvement plan based on business requirements, existing technology and implementation feasibility.</p></div></li><li class="ind-step mg-reveal"><span class="ind-step-n">04</span><div class="ind-step-b"><h3>Develop & Implement</h3><p>Configure, develop or integrate the agreed digital systems, workflows and automation.</p></div></li><li class="ind-step mg-reveal"><span class="ind-step-n">05</span><div class="ind-step-b"><h3>Improve & Support Growth</h3><p>Review how the solution is working and identify further improvements within the agreed engagement scope.</p></div></li></ol>
+</section>
+
+<section class="svc-block wrap ind-wrap" id="ind-experience" aria-labelledby="ind-experienceH">
+  <div class="svc-top mg-reveal">
+    <div><span class="sv-ch">Relevant Experience</span>
+    <h2 id="ind-experienceH" class="svc-h">Practical Thinking. Relevant Execution. Business-Focused Solutions.</h2></div>
+  </div>
+  <p class="ind-intro mg-reveal">Business context → Problem addressed → What Meridian Gray implemented → Verified result.</p>
+  <div class="ind-exp-chips mg-reveal"><span class="ind-exp-chip">Project snapshots</span><span class="ind-exp-chip">System screens</span><span class="ind-exp-chip">Workflow examples</span><span class="ind-exp-chip">Integrations</span><span class="ind-exp-chip">Measurable improvements</span></div>
+  <p class="ind-exp-note mg-reveal">If direct distribution-sector case studies are not yet available, we show relevant capabilities honestly and don't imply industry experience that hasn't been delivered.</p>
+</section>
+
+<section class="svc-block wrap ind-wrap" id="ind-faqs" aria-labelledby="ind-faqsH">
+  <div class="svc-top mg-reveal">
+    <div><span class="sv-ch">FAQs</span>
+    <h2 id="ind-faqsH" class="svc-h">Questions business owners actually ask.</h2></div>
+  </div>
+  <ul class="ind-faq-list mg-reveal"><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">01</span><span class="ind-faq-q">Can we get real-time stock visibility across all our branches and warehouses?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>Yes, provided the existing inventory systems support the required data access or can be integrated. We can help consolidate stock information across locations, giving management a clearer view of stock availability, movement and ageing.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">02</span><span class="ind-faq-q">Can our dealers place orders digitally without depending on our sales team?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>A digital dealer ordering system can allow authorised customers to view relevant products and submit orders online. The available features and integration depend on your requirements and existing systems.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">03</span><span class="ind-faq-q">Can we improve our existing ERP without replacing it?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>In many cases, yes. We first assess what your ERP already supports and where the gaps are. Reporting, integrations and workflows may be improved without replacing the core system.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">04</span><span class="ind-faq-q">Can we track outstanding payments and customer credit exposure?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>If the required financial and customer data is available, we can consolidate customer-wise outstanding balances, ageing, overdue amounts and credit information into reports or dashboards.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">05</span><span class="ind-faq-q">Can we understand profitability by product, customer or branch?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>Yes, where reliable sales and cost data is available. Reporting can be structured to help management compare performance across products, customers and branches.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">06</span><span class="ind-faq-q">Can our accounting, inventory, ERP and CRM systems be connected?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>Potentially. Feasibility depends on the systems, APIs, data access, permissions and integration options. We assess these before confirming the scope.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">07</span><span class="ind-faq-q">Do we need to change all our existing processes?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>No. The aim is to retain what works, improve the areas creating friction and introduce new systems only where they provide a clear business benefit.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">08</span><span class="ind-faq-q">How do you decide what should be improved first?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>We assess business priorities, operational gaps, existing systems, expected value and implementation feasibility before recommending a sequence.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">09</span><span class="ind-faq-q">Can solutions be customised to our business?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>Yes. The solution can be shaped around your workflows, customer requirements, systems and agreed scope.</p></div></li><li class="ind-faq-item"><button type="button" class="ind-faq-btn" aria-expanded="false"><span class="ind-faq-n">10</span><span class="ind-faq-q">How long does implementation take?</span><svg class="ind-faq-ic" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div class="ind-faq-panel"><p>It depends on the scope, complexity, existing systems, data quality, integrations and client-side dependencies. A realistic timeline is established after assessment.</p></div></li></ul>
+</section>
+
+
+<section class="svc-block wrap ind-wrap" id="ind-cta" aria-labelledby="indCtaH">
+  <div class="svc-top mg-reveal">
     <div><span class="sv-ch">Next Step</span>
-    <h2 id="indCtaH" class="svc-h">See exactly where your wholesale business stands <em>in 5 minutes.</em></h2></div>
+    <h2 id="indCtaH" class="svc-h">See exactly where your distribution business stands <em>in 5 minutes.</em></h2></div>
     <p class="ab-p svc-top-p">Answer a short set of questions about how your business runs today, and get a clear picture of where the biggest gaps are — before we talk.</p>
   </div>
-  <div class="pb-btns"><a class="pb-cta" href="/where-you-stand?ind=wholesale#ws-finder"><span>Check Your Business</span><i aria-hidden="true">↗</i></a><a class="pb-cta2" href="/where-to-find-us"><span>Discuss Your Business</span><i aria-hidden="true">↓</i></a></div>
+  <div class="pb-btns mg-reveal"><a class="pb-cta" href="/where-you-stand?ind=wholesale#ws-finder"><span>Check Your Business</span><i aria-hidden="true">↗</i></a><a class="pb-cta2" href="/where-to-find-us"><span>Discuss Your Business</span><i aria-hidden="true">↓</i></a></div>
 </section>
 
 </main>
@@ -2532,5 +2622,38 @@ html body .pb p.pb-lead{margin:16px 0 0;padding-bottom:18px;border-bottom:1px so
 .pb-map .t{font-size:16px!important}.pb-map .m{font-size:11px!important}.pb-map .h{font-size:12.5px!important}
 @media (max-width:900px){.pb-grid{grid-template-columns:1fr}.pb-grid .pb-map{max-height:none}}
 @media (max-width:900px){.pb{min-height:0}}</style><script src="/assets/mg-config.js"></script><script src="/assets/mg-form.js" defer></script>
-<!--mg-wa--><style id="mg-wa-css">.mg-wa{position:fixed;right:max(20px,env(safe-area-inset-right,0px) + 16px);bottom:calc(max(20px,env(safe-area-inset-bottom,0px) + 16px) + 64px);z-index:46;width:52px;height:52px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.22);transition:transform .2s}.mg-wa:hover{transform:scale(1.06)}.mg-wa:focus-visible{outline:3px solid #244BDB;outline-offset:3px}@media print{.mg-wa{display:none}}</style><a class="mg-wa" href="https://wa.me/917972921514?text=Hi%20Meridian%20Gray%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Meridian Gray on WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click',{page_path:location.pathname})"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.2 16 5.2S27 10 27 15.9 22.1 26.4 16 26.4zm6-7.8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg></a><!--/mg-wa--></body>
+<!--mg-wa--><style id="mg-wa-css">.mg-wa{position:fixed;right:max(20px,env(safe-area-inset-right,0px) + 16px);bottom:calc(max(20px,env(safe-area-inset-bottom,0px) + 16px) + 64px);z-index:46;width:52px;height:52px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.22);transition:transform .2s}.mg-wa:hover{transform:scale(1.06)}.mg-wa:focus-visible{outline:3px solid #244BDB;outline-offset:3px}@media print{.mg-wa{display:none}}</style><a class="mg-wa" href="https://wa.me/917972921514?text=Hi%20Meridian%20Gray%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Meridian Gray on WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click',{page_path:location.pathname})"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.2 16 5.2S27 10 27 15.9 22.1 26.4 16 26.4zm6-7.8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg></a><!--/mg-wa--><script id="ind-rich-js-marker"></script>
+<script>(function(){
+  // accordion toggles (areas + faq), single-open within their own list
+  document.querySelectorAll('.ind-area-acc,.ind-faq-list').forEach(function(list){
+    list.addEventListener('click',function(e){
+      var btn=e.target.closest('.ind-area-btn,.ind-faq-btn');
+      if(!btn)return;
+      var item=btn.closest('.ind-area-item,.ind-faq-item');
+      var open=item.classList.contains('ind-open');
+      list.querySelectorAll('.ind-open').forEach(function(it){it.classList.remove('ind-open');it.querySelector('button').setAttribute('aria-expanded','false')});
+      if(!open){item.classList.add('ind-open');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+  // tabs (construction/real estate)
+  document.querySelectorAll('.ind-tabs').forEach(function(tabs){
+    tabs.addEventListener('click',function(e){
+      var btn=e.target.closest('.ind-tab-btn');
+      if(!btn)return;
+      var grp=btn.closest('.ind-tab-group');
+      grp.querySelectorAll('.ind-tab-btn').forEach(function(b){b.classList.toggle('ind-tab-on',b===btn)});
+      var key=btn.dataset.tab;
+      grp.querySelectorAll('.ind-tab-panel').forEach(function(p){p.classList.toggle('ind-tab-on',p.dataset.tab===key)});
+    });
+  });
+  // scroll reveal
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('mg-in');io.unobserve(en.target)}})},{threshold:.18,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.mg-reveal,.ind-step').forEach(function(el){io.observe(el)});
+  } else {
+    document.querySelectorAll('.mg-reveal,.ind-step').forEach(function(el){el.classList.add('mg-in')});
+  }
+})();</script>
+
+</body>
 </html>
