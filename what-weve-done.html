@@ -1901,7 +1901,7 @@ main.svc.st5>section,main.svc.st5>section+section,main.svc.st5>section:not(:firs
   <div class="s5-aph"><div><span class="s5-k rv"><b>04</b> Our approach</span><h2 id="s5Ap" class="s5-h2 rv">From understanding the problem to <em>building the solution.</em></h2></div>
   <div class="s5-api rv"><p class="a">We follow a structured process that connects business understanding with practical execution.</p><p>Every engagement begins with understanding the requirement. The solution may involve one discipline, several services or a complete connected system. Our process helps establish what is needed and how it should be delivered.</p></div></div>
   <ol class="s5-ap s6 rv" id="s5Ap2"><li><span class="d"></span><small>01</small><h3>Understand</h3><p>We learn about your business, objectives, challenges, customers and existing infrastructure.</p></li><li><span class="d"></span><small>02</small><h3>Research</h3><p>We examine the market, competitors, workflows and available opportunities to identify what needs attention.</p></li><li><span class="d"></span><small>03</small><h3>Strategise &amp; Design</h3><p>We define the solution, structure the experience and plan how the required systems and services should work.</p></li><li><span class="d"></span><small>04</small><h3>Develop</h3><p>We build the websites, applications, platforms and digital infrastructure required to bring the solution to life.</p></li><li><span class="d"></span><small>05</small><h3>Automate &amp; Integrate</h3><p>We connect relevant tools, streamline workflows and automate processes wherever it creates practical value.</p></li><li><span class="d"></span><small>06</small><h3>Market &amp; Improve</h3><p>We strengthen digital visibility, support customer acquisition, measure performance and identify opportunities for continuous improvement.</p></li></ol>
-  <div class="s5-apb rv"><p>Six steps. Five disciplines. One accountable team, <em>from the first conversation to every improvement that follows.</em></p><button type="button" id="s5ApGo"><small>Start with step 01</small><b>Understand <i aria-hidden="true">→</i></b></button></div>
+  
 </section>
 
 <!-- 06 Client experiences -->
@@ -2047,7 +2047,7 @@ D.innerHTML=TESTI.map((t,k)=>'<button type="button" aria-label="Show outcome '+(
 D.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go([...D.children].indexOf(b))});
 document.querySelector('.tx-ar').addEventListener('click',e=>{const b=e.target.closest('[data-tx]');if(b)go(i+ +b.dataset.tx)});
 draw();})();
-$('s5ApGo').addEventListener('click',()=>{const o=$('brief-open');o&&o.click()});
+$('s5ApGo')?.addEventListener('click',()=>{const o=$('brief-open');o&&o.click()});
 // reveal
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}}),{rootMargin:'0px 0px -12% 0px'});
 document.querySelectorAll('.st5 .rv,.s5-prob li,.s5-list').forEach(el=>io.observe(el));
