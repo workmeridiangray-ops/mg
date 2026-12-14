@@ -2398,7 +2398,7 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-head{display:block;margin-bottom:clamp(24px,3.4vw,42px)}
 .why-head h2{margin:10px 0 0;font-size:clamp(28px,3vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1.1;max-width:46ch}
 .why-head h2 em{color:var(--aub)}
-.why-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:stretch}
+.why-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
 .why-grid{list-style:none;margin:0;padding:0;max-width:72ch}
 .why-i{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:24px;padding:0 0 clamp(28px,3.2vw,40px);cursor:default}
 .why-i::before{content:"";position:absolute;left:27px;top:56px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
@@ -2413,18 +2413,16 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-i h3{margin:0;font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
 .why-i p{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--mute);max-width:56ch}
 @media (max-width:600px){.why-i{grid-template-columns:44px minmax(0,1fr);column-gap:16px}.why-n{width:44px;height:44px;font-size:12.5px}.why-i::before{left:21px;top:44px}}
-.why-cta{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;height:100%;padding:clamp(28px,3vw,36px);background:#0D0E11;color:#fff;border:1px solid #1E2029;text-decoration:none;overflow:hidden;transition:transform .35s var(--ease,ease),box-shadow .35s ease}
+.why-cta{position:relative;display:flex;flex-direction:column;gap:28px;padding:clamp(28px,3vw,36px);background:#0D0E11;color:#fff;border:1px solid #1E2029;text-decoration:none;overflow:hidden;transition:transform .35s var(--ease,ease),box-shadow .35s ease}
 .why-cta::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;pointer-events:none;-webkit-mask-image:linear-gradient(160deg,transparent 35%,#000);mask-image:linear-gradient(160deg,transparent 35%,#000)}
-.why-cta:hover,.why-cta:focus-visible{transform:translateY(-4px);box-shadow:0 24px 48px -24px rgba(13,14,17,.45)}
 .why-cta-top{position:relative;z-index:1;display:flex;flex-direction:column;gap:10px}
 .why-cta-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#9FB4FF}
 .why-cta h3{margin:4px 0 0;font-size:clamp(20px,1.8vw,24px);font-weight:600;letter-spacing:-.02em;line-height:1.25;color:#fff}
 .why-cta p{margin:0;font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.65)}
 .why-cta-btn{margin-top:10px;display:inline-flex;align-items:center;gap:10px;align-self:flex-start;background:var(--aub);color:#fff;border-color:var(--aub);pointer-events:none}
-.why-cta-rep{position:relative;z-index:1;align-self:center;transform:rotate(-1.5deg)}
-.why-cta:hover .why-cta-rep,.why-cta:focus-visible .why-cta-rep{transform:rotate(0) translateY(-4px)}
+.why-cta-rep{position:relative;z-index:1;align-self:center}
 .why-cta-rep .fk2-bars i::after{transform:scaleX(var(--v))}
-@media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}.why-cta{height:auto}}
+@media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <!-- ===== 9. BUSINESS HEALTH CHECK (one click to the System Finder) ===== -->
