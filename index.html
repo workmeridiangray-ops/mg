@@ -2376,7 +2376,7 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
     </ol>
    </div>
     <div class="why-img" id="whyMapBox">
-      <svg id="whyMap" viewBox="0 0 760 548" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Flowchart: disconnected tools and spreadsheets become one connected system through a single core"></svg>
+      <svg id="whyMap" viewBox="0 0 900 548" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Flowchart: disconnected tools and spreadsheets become one connected system through a single core"></svg>
       <span class="wm-state" id="wmState"><i></i><b>Disconnected</b> · scroll to connect</span>
     </div>
   </div>
@@ -2385,11 +2385,11 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 <style id="why-css">
 .why{position:relative;padding:0;border:0}
 .why-stage{position:relative}
-.why-l{background:#EEEFEB;padding:clamp(36px,4.4vw,72px) clamp(24px,4.4vw,72px);display:flex;flex-direction:column;justify-content:center}
+.why-l{background:#EEEFEB;padding:clamp(32px,3.6vw,56px) clamp(24px,3.4vw,56px);display:flex;flex-direction:column;justify-content:center}
 .why-head{display:block;margin-bottom:clamp(22px,3vw,38px)}
-.why-head h2{margin:10px 0 0;font-size:clamp(26px,2.6vw,40px);font-weight:600;letter-spacing:-.04em;line-height:1.1;max-width:24ch}
+.why-head h2{margin:10px 0 0;font-size:clamp(24px,2.2vw,34px);font-weight:600;letter-spacing:-.035em;line-height:1.12;max-width:22ch}
 .why-head h2 em{color:var(--aub)}
-.why-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;align-items:stretch}
+.why-body{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:0;align-items:stretch}
 .why-grid{list-style:none;margin:0;padding:0;max-width:72ch}
 .why-img{position:relative;margin:0;min-height:100%;overflow:hidden;background:#0D0E11;display:flex;align-items:center;justify-content:center;padding:clamp(18px,2vw,28px) clamp(14px,1.6vw,24px) 52px}
 .why-img::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px) 0 0/32px 32px;pointer-events:none}
@@ -2415,20 +2415,21 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .wm-state b{font-weight:600;color:#fff}
 .wm-state.on i{background:#9FB4FF}
 @media (min-width:861px){.why{height:230vh}.why-stage{position:sticky;top:var(--hh,76px);height:calc(100vh - var(--hh,76px));height:calc(100svh - var(--hh,76px))}.why-body{height:100%}.why-l{overflow:hidden}}
-@media (min-width:861px) and (max-height:860px){.why-i{padding-bottom:20px}.why-i p{margin-top:4px;line-height:1.5}.why-i h3{font-size:18px}.why-n{width:46px;height:46px}.why-i{grid-template-columns:46px minmax(0,1fr)}.why-i::before{left:22px;top:46px}.why-head h2{font-size:clamp(24px,2.3vw,34px)}.why-l{padding-block:28px}}
-@media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}.why-img{min-height:0;aspect-ratio:760/640}}
-.why-i{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:24px;padding:0 0 clamp(28px,3.2vw,40px);cursor:default}
-.why-i::before{content:"";position:absolute;left:27px;top:56px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
+@media (min-width:861px) and (max-height:820px){.why-i{padding-bottom:16px}.why-i p{font-size:13px;line-height:1.5}.why-i h3{font-size:17px}.why-head h2{font-size:clamp(22px,2vw,30px)}.why-head{margin-bottom:20px}.why-l{padding-block:24px}}
+@media (min-width:861px) and (max-width:1180px){.why-body{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}}
+@media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}.why-img{min-height:0;aspect-ratio:900/660}}
+.why-i{position:relative;display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:18px;padding:0 0 clamp(20px,2.4vw,28px);cursor:default}
+.why-i::before{content:"";position:absolute;left:22px;top:46px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
 .why-i:last-child{padding-bottom:0}
 .why-i:last-child::before{display:none}
 .why-i:focus-visible{outline:2px solid var(--aub);outline-offset:4px}
-.why-n{position:relative;z-index:1;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#EEEFEB;border:2px solid var(--line);font-size:14px;letter-spacing:0;color:var(--mute);font-weight:600;transition:color .3s ease,border-color .3s ease,background .3s ease,transform .3s ease}
+.why-n{position:relative;z-index:1;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#EEEFEB;border:2px solid var(--line);font-size:14px;letter-spacing:0;color:var(--mute);font-weight:600;transition:color .3s ease,border-color .3s ease,background .3s ease,transform .3s ease}
 .why-i:hover .why-n,.why-i:focus-within .why-n{color:#fff;background:var(--aub);border-color:var(--aub);transform:scale(1.08)}
 .why-i:hover::before,.why-i:focus-within::before{background:var(--aub)}
-.why-c{padding-top:10px;transition:transform .35s var(--ease,ease)}
+.why-c{padding-top:6px;transition:transform .35s var(--ease,ease)}
 .why-i:hover .why-c,.why-i:focus-within .why-c{transform:translateX(6px)}
-.why-i h3{margin:0;font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
-.why-i p{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--mute);max-width:56ch}
+.why-i h3{margin:0;font-size:18px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.why-i p{margin:5px 0 0;font-size:13.5px;line-height:1.55;color:var(--mute);max-width:56ch}
 @media (max-width:600px){.why-i{grid-template-columns:44px minmax(0,1fr);column-gap:16px}.why-n{width:44px;height:44px;font-size:12.5px}.why-i::before{left:21px;top:44px}}
 </style>
 
@@ -2440,13 +2441,13 @@ const cols=[
   ["Demand & S&OP","Plan from live orders","Forecast monthly"],["MRP & purchasing","PO at reorder level","PO on gut feel"],
   ["Inbound QC","Lot accepted","Lot pending sign-off"],["Production batch","Batch B-0412 · 2 lines","Batch log on clipboard"],
   ["Quality lab","Batch released","Release by email"],["Packing & labelling","Batch & expiry printed","Labels re-keyed"]]},
- {x:550,hd:"Warehouse → customers",n:[
+ {x:690,hd:"Warehouse → customers",n:[
   ["Plant warehouse","FEFO picking","Stock count weekly"],["Regional DCs ×4","Stock visible by batch","Stock in WMS silo"],
   ["3PL hubs","EDI in sync","CSV upload nightly"],["Distributors","Order via portal","Order by phone"],
   ["Marketplaces","Order synced","Separate seller panel"],["Returns centre","Restock or scrap","Returns pile up"]]}
 ];
 const hub=[["ERP core","Orders, stock & batches"],["SKU master","48,210 SKUs · 1 source"],["Control tower","Plan vs actual, live"]];
-const HX=280,HW=200,HY=[200,282,364];
+const HX=350,HW=200,HY=[200,282,364];
 const el=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
 const gE=el('g',{}),gP=el('g',{}),gN=el('g',{});
 const nodes=[];
@@ -2474,10 +2475,10 @@ by(0).forEach(n=>addPath(curve(n.x+W,mid(n),HX,HY[0]+H/2),'sm'));
 by(1).forEach((n,i)=>addPath(curve(HX+HW,HY[i<3?1:2]+H/2,n.x,mid(n)),'sm'));
 let seed=11;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
 for(let j=0;j<46;j++){const A=by(0)[rnd()*6|0],B=by(1)[rnd()*6|0],off=(rnd()-.5)*360;
-  addPath(`M${A.x+W},${mid(A)} C${A.x+W+110},${mid(A)+off} ${B.x-110},${mid(B)-off} ${B.x},${mid(B)}`,'cx')}
+  addPath(`M${A.x+W},${mid(A)} C${A.x+W+150},${mid(A)+off} ${B.x-150},${mid(B)-off} ${B.x},${mid(B)}`,'cx')}
 for(let j=0;j<10;j++){const c=rnd()<.5?0:1,A=by(c)[rnd()*6|0],B=by(c)[rnd()*6|0];if(A===B)continue;
   const s=c?A.x:A.x+W,bx=c?s-50-rnd()*70:s+50+rnd()*70;addPath(`M${s},${mid(A)} C${bx},${mid(A)} ${bx},${mid(B)} ${s},${mid(B)}`,'cx')}
-const silos=[["Excel · stock v7_final",226,64],["Tally",440,118],["Legacy MRP",392,186],["WhatsApp groups",228,250],["Plant WMS",410,316],["Email approvals",230,394],["3PL portal",408,446],["Marketplace panel",250,506]];
+const silos=[["Excel · stock v7_final",236,64],["Tally",560,112],["Legacy MRP",470,180],["WhatsApp groups",240,246],["Plant WMS",540,318],["Email approvals",250,398],["3PL portal",500,450],["Marketplace panel",300,508]];
 const gS=el('g',{class:'cx silo'},gN);
 silos.forEach(([t,x,y])=>{const w=t.length*6.7+24;el('rect',{x,y,width:w,height:24},gS);
   el('circle',{cx:x+10,cy:y+12,r:2.5,fill:'#FF6B6B'},gS);el('text',{x:x+18,y:y+16},gS).textContent=t});
