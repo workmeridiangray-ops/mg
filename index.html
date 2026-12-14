@@ -3083,7 +3083,7 @@ if(!document.getElementById('ap-track'))return;
 const narrow=matchMedia('(max-width:860px)');
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 /* ---------- approach: horizontal zigzag path ---------- */
-const apSec=document.getElementById('how'),apTrack=document.getElementById('ap-track'),apSvg=document.getElementById('ap-svg'),apCards=[...apTrack.querySelectorAll('.ap-card')],apEnd=document.getElementById('ap-end'),apCount=document.getElementById('ap-count');
+const apSec=document.getElementById('how'),apStickEl=apSec.querySelector('.ap-stick'),apTrack=document.getElementById('ap-track'),apSvg=document.getElementById('ap-svg'),apCards=[...apTrack.querySelectorAll('.ap-card')],apEnd=document.getElementById('ap-end'),apCount=document.getElementById('ap-count');
 const AP_N=['Research & Understand','Analyse & Identify','Strategise & Define','Integrate & Implement','Monitor & Improve'];
 let apX0=0,apEX=0,apTravel=0,apPath=null,apLen=1,apNodeLen=[],apNodes=[],apLabels=[],apDraw=null,apHead=null,apHalo=null,apSamples=[],apReady=false;
 const apPinned=()=>!narrow.matches;
@@ -3091,7 +3091,7 @@ function layoutAp(){
   if(!apPinned()){apSec.style.height='';apSec.style.marginTop='';apTrack.style.transform='';apReady=false;apCards.forEach(c=>c.classList.add('on'));return}
   apTrack.style.transform='none';apEnd.style.left='0px';
   const W=apTrack.scrollWidth,H=apTrack.clientHeight;apTravel=Math.max(0,W-innerWidth);
-  apSec.style.height=(innerHeight+(window.__apHold||0)+apTravel*1.25)+'px';
+  apSec.style.height=(apStickEl.getBoundingClientRect().height+(window.__apHold||0)+apTravel*1.25)+'px';
   apSvg.setAttribute('viewBox',`0 0 ${W} ${H}`);apSvg.style.width=W+'px';
   const tr=apTrack.getBoundingClientRect(),r=26;
   const C=apCards.map(c=>{const b=c.getBoundingClientRect();return{l:b.left-tr.left,r:b.right-tr.left,t:b.top-tr.top,b:b.bottom-tr.top,cx:(b.left+b.right)/2-tr.left}});
@@ -3115,7 +3115,7 @@ function layoutAp(){
 let apLast=-1;
 function apScroll(){
   if(!apReady)return;
-  const hold=window.__apHold||0,b=apSec.getBoundingClientRect(),span=Math.max(1,b.height-innerHeight-hold),p=clamp((-b.top-hold)/span);
+  const hold=window.__apHold||0,b=apSec.getBoundingClientRect(),span=Math.max(1,b.height-apStickEl.getBoundingClientRect().height-hold),p=clamp((-b.top-hold)/span);
   const X=p*apTravel;apTrack.style.transform=`translate3d(${(-X).toFixed(1)}px,0,0)`;
   const headX=apX0+(apEX-apX0)*p;
   let L=0;for(const sm of apSamples){if(sm[1]<=headX+0.5)L=sm[0];else if(sm[1]>headX+0.5&&sm[0]>L)break}
