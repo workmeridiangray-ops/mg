@@ -2366,10 +2366,10 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
     <div><span class="eyebrow">MG Advantage</span><h2 id="whyH">One connected approach. Multiple capabilities. <em>A clearer direction for growth.</em></h2></div>
   </div>
   <ol class="why-grid">
-    <li class="why-i" tabindex="0"><span class="why-n">01</span><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></li>
-    <li class="why-i" tabindex="0"><span class="why-n">02</span><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></li>
-    <li class="why-i" tabindex="0"><span class="why-n">03</span><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></li>
-    <li class="why-i" tabindex="0"><span class="why-n">04</span><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></li>
+    <li class="why-i" tabindex="0"><span class="why-n">01</span><div class="why-c"><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></div></li>
+    <li class="why-i" tabindex="0"><span class="why-n">02</span><div class="why-c"><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></div></li>
+    <li class="why-i" tabindex="0"><span class="why-n">03</span><div class="why-c"><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></div></li>
+    <li class="why-i" tabindex="0"><span class="why-n">04</span><div class="why-c"><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></div></li>
   </ol>
 </section>
 <style id="why-css">
@@ -2377,21 +2377,20 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-head{display:block;margin-bottom:clamp(24px,3.4vw,42px)}
 .why-head h2{margin:10px 0 0;font-size:clamp(28px,3vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1.1;max-width:46ch}
 .why-head h2 em{color:var(--aub)}
-.why-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
-.why-i{position:relative;padding:26px clamp(16px,2vw,28px) 30px 0;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line);margin-right:clamp(16px,2vw,28px);cursor:default;transition:padding-left .35s var(--ease,ease)}
-.why-i:last-child{border-right:0;margin-right:0}
+.why-grid{list-style:none;margin:0;padding:0;max-width:72ch}
+.why-i{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:24px;padding:0 0 clamp(28px,3.2vw,40px);cursor:default}
+.why-i::before{content:"";position:absolute;left:27px;top:56px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
+.why-i:last-child{padding-bottom:0}
+.why-i:last-child::before{display:none}
 .why-i:focus-visible{outline:2px solid var(--aub);outline-offset:4px}
-.why-i::before{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--aub);transition:width .4s var(--ease,ease)}
-.why-i:hover::before,.why-i:focus-within::before{width:calc(100% - clamp(16px,2vw,28px))}
-.why-n{display:inline-block;font-size:13px;letter-spacing:.18em;color:var(--mute);font-weight:500;transition:color .3s ease,transform .3s ease}
-.why-i:hover .why-n,.why-i:focus-within .why-n{color:var(--aub);transform:scale(1.35) translateY(-2px);transform-origin:left center}
-.why-i h3{margin:0;font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.25;transition:transform .35s var(--ease,ease)}
-.why-i:hover h3,.why-i:focus-within h3{transform:translateX(4px)}
-.why-i p{margin:0;font-size:13.1px;line-height:1.6;color:var(--mute);opacity:.55;transition:opacity .35s ease}
-.why-i:hover p,.why-i:focus-within p{opacity:1}
-@media (hover:none){.why-i p{opacity:1}.why-n{color:var(--aub)}}
-@media (max-width:1000px){.why-head{grid-template-columns:minmax(0,1fr)}.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.why-i:nth-child(2){border-right:0;margin-right:0}.why-i:nth-child(n+3){border-top:1px solid var(--line)}}
-@media (max-width:600px){.why-grid{grid-template-columns:minmax(0,1fr)}.why-i{border-right:0!important;margin-right:0!important}.why-i+.why-i{border-top:1px solid var(--line)}}
+.why-n{position:relative;z-index:1;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#fff;border:2px solid var(--line);font-size:14px;letter-spacing:0;color:var(--mute);font-weight:600;transition:color .3s ease,border-color .3s ease,background .3s ease,transform .3s ease}
+.why-i:hover .why-n,.why-i:focus-within .why-n{color:#fff;background:var(--aub);border-color:var(--aub);transform:scale(1.08)}
+.why-i:hover::before,.why-i:focus-within::before{background:var(--aub)}
+.why-c{padding-top:10px;transition:transform .35s var(--ease,ease)}
+.why-i:hover .why-c,.why-i:focus-within .why-c{transform:translateX(6px)}
+.why-i h3{margin:0;font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.why-i p{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--mute);max-width:56ch}
+@media (max-width:600px){.why-i{grid-template-columns:44px minmax(0,1fr);column-gap:16px}.why-n{width:44px;height:44px;font-size:12.5px}.why-i::before{left:21px;top:44px}}
 </style>
 
 <!-- ===== 9. BUSINESS HEALTH CHECK (one click to the System Finder) ===== -->
