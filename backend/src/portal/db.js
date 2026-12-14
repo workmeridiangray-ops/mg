@@ -298,6 +298,66 @@ const SCHEMA = [
     last_read_at INTEGER NOT NULL,
     PRIMARY KEY (user_id, thread_id)
   )`,
+
+  // ---- Business Hub: leads and the team's own tasks (team-only, never shown to clients) ----
+  `CREATE TABLE IF NOT EXISTS portal_leads (
+    id TEXT PRIMARY KEY,
+    name TEXT,
+    email TEXT,
+    phone TEXT,
+    company_name TEXT,
+    city TEXT,
+    source TEXT NOT NULL DEFAULT 'manual',
+    service TEXT,
+    brief TEXT,
+    stage TEXT NOT NULL DEFAULT 'new',
+    value INTEGER,
+    currency TEXT NOT NULL DEFAULT 'INR',
+    owner_id TEXT,
+    next_step TEXT,
+    next_date TEXT,
+    lost_reason TEXT,
+    company_id TEXT,
+    created_at INTEGER NOT NULL,
+    updated_at INTEGER NOT NULL,
+    last_activity_at INTEGER NOT NULL
+  )`,
+  `CREATE INDEX IF NOT EXISTS portal_leads_stage ON portal_leads(stage, updated_at)`,
+  `CREATE INDEX IF NOT EXISTS portal_leads_email ON portal_leads(email)`,
+  // Which website submission each lead came from, so nothing is imported twice
+  // and a second submission from the same email lands on the same lead.
+  `CREATE TABLE IF NOT EXISTS portal_lead_sources (
+    source TEXT NOT NULL,
+    source_id INTEGER NOT NULL,
+    lead_id TEXT NOT NULL,
+    created_at INTEGER NOT NULL,
+    PRIMARY KEY (source, source_id)
+  )`,
+  `CREATE TABLE IF NOT EXISTS portal_lead_notes (
+    id TEXT PRIMARY KEY,
+    lead_id TEXT NOT NULL,
+    author_id TEXT,
+    kind TEXT NOT NULL DEFAULT 'note',
+    body TEXT NOT NULL,
+    created_at INTEGER NOT NULL
+  )`,
+  `CREATE INDEX IF NOT EXISTS portal_lead_notes_lead ON portal_lead_notes(lead_id, created_at)`,
+  `CREATE TABLE IF NOT EXISTS portal_tasks (
+    id TEXT PRIMARY KEY,
+    title TEXT NOT NULL,
+    notes TEXT,
+    status TEXT NOT NULL DEFAULT 'todo',
+    priority INTEGER NOT NULL DEFAULT 3,
+    due_date TEXT,
+    company_id TEXT,
+    lead_id TEXT,
+    owner_id TEXT,
+    created_by TEXT,
+    created_at INTEGER NOT NULL,
+    updated_at INTEGER NOT NULL,
+    done_at INTEGER
+  )`,
+  `CREATE INDEX IF NOT EXISTS portal_tasks_status ON portal_tasks(status, priority, due_date)`,
 ];
 
 let ready = false;

@@ -225,7 +225,7 @@ async function startSession(env, request, email, staff, { method, googleName = n
       env.DB.prepare(`DELETE FROM portal_sessions WHERE expires_at < ?`).bind(ts),
     ]);
   }
-  return redirect(request, user.is_staff ? "/admin" : "/", {
+  return redirect(request, user.is_staff ? "/admin/today" : "/", {
     "Set-Cookie": `${COOKIE}=${sid}; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=${SESSION_DAYS * 86400}`,
   });
 }

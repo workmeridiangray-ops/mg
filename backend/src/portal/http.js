@@ -137,6 +137,16 @@ export const FLASH = {
   e_self: { msg: "You can't remove yourself. Ask another Owner, or contact us.", err: true },
   e_staff: { msg: "That email belongs to the Meridian Gray team and can't be added as a client.", err: true },
   e_mail: { msg: "Saved, but the email couldn't be sent. Try Send sign-in link again in a minute.", err: true },
+  task_added: "Task added.",
+  task_deleted: "Task deleted.",
+  e_task: { msg: "Give the task a name.", err: true },
+  lead_added: "Lead added.",
+  lead_deleted: "Lead deleted. If it came from the website, it won't be imported again.",
+  e_lead: { msg: "Add a person or a company name.", err: true },
+  note_added: "Logged.",
+  e_note: { msg: "Write something to log.", err: true },
+  converted: "Client created from the lead and its contact added as Owner. No email was sent; use Send sign-in link when you're ready.",
+  converted_noperson: "Client created from the lead. Add their people below.",
 };
 
 export function flashFrom(url) {

@@ -160,6 +160,26 @@ form.inline{display:inline}
 .or{display:flex;align-items:center;gap:12px;margin:22px 0 18px;font-size:12px;color:var(--mute)}.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
 .note{font-size:12.5px;color:var(--mute);margin-top:18px;line-height:1.6}
 
+/* Business Hub: today, tasks, leads */
+.qadd{margin:0}.qrow{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}.qrow .grow{flex:1;min-width:200px}.qadd .fld{margin:0}
+.filters{margin:18px 0 16px;flex-wrap:wrap}.filters select{max-width:240px}
+.card.stat.alert .v{color:var(--red)}a.card.stat{text-decoration:none;color:inherit}a.card.stat:hover{border-color:var(--ink)}
+.board{display:grid;grid-template-columns:repeat(4,minmax(230px,1fr));gap:14px;overflow-x:auto;padding-bottom:6px}
+.board.leads{grid-template-columns:repeat(6,minmax(210px,1fr))}.board.one{grid-template-columns:minmax(260px,520px)}
+.col{border:1px solid var(--line);background:var(--panel);padding:12px 12px 14px;min-height:120px}
+.col h3{margin:0 0 4px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--mute);display:flex;align-items:center;gap:8px}
+.tcard{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--line);padding:10px 12px;margin-top:10px}
+.tcard.p1{border-left-color:var(--red)}.tcard.p2{border-left-color:var(--aub)}.tcard.lead{border-left-color:var(--ink)}
+.tcard .t{font-weight:600;text-decoration:none;letter-spacing:-.01em;line-height:1.35}.tcard .t:hover{color:var(--aub)}
+.tc-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.tcard .lnk,.tcard .who{font-size:12.5px;color:var(--mute);text-decoration:none}.tcard a.lnk:hover{color:var(--aub)}
+.tcard .val{font-family:var(--mono);font-size:12px}.tcard .src{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);font-weight:600}
+.tcard .mv{display:flex;gap:14px;margin-top:4px}.tcard .mv .linkbtn{font-size:12px}
+.pri{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--mute)}.pri.p1{color:var(--red)}.pri.p2{color:var(--aub)}.pri.p4{color:var(--faint)}
+.chip{font-family:var(--mono);font-size:11px;border:1px solid var(--line);padding:1px 6px;color:var(--mute);white-space:nowrap}.chip.today{border-color:var(--aub);color:var(--aub)}.chip.late{border-color:var(--red);color:var(--red)}
+.row.task{align-items:center;gap:12px}.row.task .t{text-decoration:none;font-weight:600}.row.task .t:hover{color:var(--aub)}.row.task.done .t{text-decoration:line-through;color:var(--faint)}
+.stages{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);width:fit-content}.stages form{display:flex}
+.stg{font:inherit;font-size:13px;padding:8px 14px;border:0;border-right:1px solid var(--line);background:#fff;cursor:pointer}.stages form:last-child .stg{border-right:0}.stg:hover{background:var(--panel)}.stg.on{background:var(--aub);color:#fff}
+.timeline{margin-top:16px;display:flex;flex-direction:column;gap:14px}.ev{border-left:2px solid var(--line);padding-left:12px}.ev-b{white-space:pre-line;margin-top:4px}
 .split{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;align-items:start}
 @media (max-width:980px){.split{grid-template-columns:1fr}}
 /* phase 2: threads, messages, meetings, minutes */
@@ -265,6 +285,11 @@ export function appPage({ title, nonce, ctx, active, crumbs = [], body, flash })
   let nav;
   if (staffView) {
     const b = ctx.badges || {};
+    const work = [
+      ["today", "/admin/today", "Today", b.tasks],
+      ["tasks", "/admin/tasks", "Tasks", 0],
+      ["leads", "/admin/leads", "Leads", b.leads],
+    ];
     const items = [
       ["admin", "/admin", "Clients", 0],
       ["meetings", "/admin/meetings", "Meetings", b.meetings],
@@ -275,7 +300,8 @@ export function appPage({ title, nonce, ctx, active, crumbs = [], body, flash })
       ["settings", "/admin/settings", "Billing settings", 0],
       ["staff", "/admin/staff", "Team", 0],
     ];
-    nav = `<div class="grp">Admin</div>` + items.map(([k, h, l, c], i) => `<a href="${h}" class="${active === k ? "on" : ""}"><span class="n">${n(i + 1)}</span>${l}${c ? `<span class="nb" aria-label="${c} need attention">${c}</span>` : ""}</a>`).join("");
+    nav = `<div class="grp">Work</div>` + work.map(([k, h, l, c], i) => `<a href="${h}" class="${active === k ? "on" : ""}"><span class="n">${n(i + 1)}</span>${l}${c ? `<span class="nb" aria-label="${c} need attention">${c}</span>` : ""}</a>`).join("") +
+      `<div class="grp">Clients</div>` + items.map(([k, h, l, c], i) => `<a href="${h}" class="${active === k ? "on" : ""}"><span class="n">${n(i + work.length + 1)}</span>${l}${c ? `<span class="nb" aria-label="${c} need attention">${c}</span>` : ""}</a>`).join("");
   } else {
     const work = [
       ["home", "/", "Home", false],
@@ -321,7 +347,7 @@ export function appPage({ title, nonce, ctx, active, crumbs = [], body, flash })
   const flashHtml = flash ? `<div class="flash${flash.err ? " err" : ""}" role="status">${esc(flash.msg)}</div>` : "";
 
   return `${docHead(title, nonce)}<body><a class="skip" href="#content">Skip to content</a>
-<div class="shell"><aside class="side" id="side">${LOGO(staffView ? "/admin" : "/", staffView ? "Team admin" : "Client portal")}${coBlock}<nav class="nav" aria-label="Portal">${nav}</nav>
+<div class="shell"><aside class="side" id="side">${LOGO(staffView ? "/admin/today" : "/", staffView ? "Team admin" : "Client portal")}${coBlock}<nav class="nav" aria-label="Portal">${nav}</nav>
 <div class="side-foot"><div class="me"><span class="av${user.is_staff ? " blue" : ""}">${esc(initials(user.name, user.email))}</span><span><b>${esc(user.name || "Your account")}</b><small>${esc(user.email)}</small></span></div>
 <a href="/account" style="margin-right:14px">Account</a><form method="post" action="/logout" class="inline"><button class="linkbtn">Sign out</button></form></div></aside>
 <div class="main">${viewBar}<div class="top"><div class="crumbs">${crumbHtml}</div><button class="btn sm pri menu-btn" type="button" data-menu aria-controls="side" aria-expanded="false">Menu</button></div>

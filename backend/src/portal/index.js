@@ -12,6 +12,7 @@ import { clientMessagesRoute, adminMessagesRoute, unreadCount } from "./messages
 import { clientBillingRoute, adminBillingRoute, handleRazorpayWebhook } from "./billing.js";
 import { clientAgreementsRoute, adminAgreementsRoute } from "./agreements.js";
 import { settingsRoute } from "./settings.js";
+import { workRoute, workBadges } from "./work.js";
 
 export const PORTAL_HOSTS = [CLIENT_HOST, ADMIN_HOST];
 
@@ -44,6 +45,7 @@ async function badges(env, ctx) {
       .first();
     b.meetings = r?.c || 0;
     b.agreements = (await env.DB.prepare(`SELECT COUNT(*) AS c FROM portal_agreements a JOIN portal_companies c ON c.id = a.company_id WHERE c.status = 'active' AND a.status = 'declined'`).first())?.c || 0;
+    Object.assign(b, await workBadges(env));
   } else if (ctx.company && !ctx.viewAs) {
     const r = await env.DB.prepare(`SELECT COUNT(*) AS c FROM portal_minutes WHERE company_id = ? AND status = 'published'`).bind(ctx.company.id).first();
     b.meetings = r?.c || 0;
@@ -91,7 +93,7 @@ export async function handlePortal(request, env, deps) {
   const ctx = await loadContext(request, env);
   if (!ctx) return redirect(request, "/login");
   // Team on the client address → the team address, and the other way round.
-  if (scope === "client" && ctx.user.is_staff) return redirect(request, `${adminOrigin(request)}/admin`);
+  if (scope === "client" && ctx.user.is_staff) return redirect(request, `${adminOrigin(request)}/admin/today`);
   if (scope === "admin" && !ctx.user.is_staff) return redirect(request, `${portalOrigin(request)}/`);
 
   // Generous ceiling on writes per connection, against runaway scripts.
@@ -112,11 +114,12 @@ export async function handlePortal(request, env, deps) {
     if (path.startsWith("/admin/billing")) return (await adminBillingRoute(request, env, ctx, mail, path)) || notFound(request);
     if (path.startsWith("/admin/agreements")) return (await adminAgreementsRoute(request, env, ctx, mail, path)) || notFound(request);
     if (path === "/admin/settings") return (await settingsRoute(request, env, ctx, path)) || notFound(request);
+    if (path === "/admin/today" || /^\/admin\/(tasks|leads)(\/|$)/.test(path)) return (await workRoute(request, env, ctx, mail, path)) || notFound(request);
     return (await adminRoute(request, env, ctx, mail, path)) || notFound(request);
   }
 
   if (ctx.user.is_staff && !ctx.viewAs) {
-    return path === "/" ? redirect(request, "/admin") : notFound(request);
+    return path === "/" ? redirect(request, "/admin/today") : notFound(request);
   }
 
   if (path === "/meetings" || path.startsWith("/meetings/")) return (await clientMeetingsRoute(request, env, ctx, mail, path)) || notFound(request);
