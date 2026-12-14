@@ -14,6 +14,7 @@ export async function companyRecipients(env, companyId, exceptUserId = null, rol
 }
 
 // roles: limit to e.g. ["owner", "finance"] for money matters.
+// Returns how many emails went out (0 when nobody could be emailed or every send failed).
 export async function emailCompany(env, mail, companyId, { subject, html, exceptUserId = null, roles = null }) {
   const people = await companyRecipients(env, companyId, exceptUserId, roles);
   let sent = 0;

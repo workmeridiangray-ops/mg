@@ -47,7 +47,7 @@ export async function postMessage(env, mail, request, ctx, thread, body, { linkP
   const origin = portalOrigin(request);
   const who = ctx.user.name || ctx.user.email;
   if (staff) {
-    await emailCompany(env, mail, thread.company_id, {
+    return emailCompany(env, mail, thread.company_id, {
       subject: `New message from Meridian Gray: ${thread.subject}`,
       html: p(`<b>${esc(who)}</b> from Meridian Gray wrote in <b>${esc(thread.subject)}</b>:`) + quote(body) + mail.button("Reply in the portal", origin + linkPathClient) + muted("Reply in the portal so the conversation stays with the work."),
     });
@@ -233,9 +233,9 @@ export async function adminMessagesRoute(request, env, ctx, mail, path) {
       if (!company || !subject || !String(f.body || "").trim()) return redirect(request, "/admin/messages?m=e_msg");
       const id = await createThread(env, ctx, company.id, { subject });
       const thread = await env.DB.prepare(`SELECT * FROM portal_threads WHERE id = ?`).bind(id).first();
-      await postMessage(env, mail, request, ctx, thread, f.body, { linkPathClient: `/messages/${id}`, linkPathAdmin: `/admin/messages/${id}` });
+      const sent = await postMessage(env, mail, request, ctx, thread, f.body, { linkPathClient: `/messages/${id}`, linkPathAdmin: `/admin/messages/${id}` });
       await audit(env, ctx, { companyId: company.id, action: "message.thread", summary: `Started a conversation: ${subject}`, ip: clientIp(request) });
-      return redirect(request, `/admin/messages/${id}?m=sent`);
+      return redirect(request, `/admin/messages/${id}?m=${sent ? "sent" : "sent_nomail"}`);
     }
     const client = url.searchParams.get("client") || null;
     const threads = await listThreads(env, ctx, { companyId: client, limit: 200 });
@@ -260,8 +260,8 @@ export async function adminMessagesRoute(request, env, ctx, mail, path) {
     if (thread.meeting_id) return redirect(request, `/admin/meetings/${thread.meeting_id}#discussion`);
     if (request.method === "POST") {
       const f = await readForm(request);
-      await postMessage(env, mail, request, ctx, thread, f.body, { linkPathClient: `/messages/${thread.id}`, linkPathAdmin: path });
-      return redirect(request, `${path}?m=sent#end`);
+      const sent = await postMessage(env, mail, request, ctx, thread, f.body, { linkPathClient: `/messages/${thread.id}`, linkPathAdmin: path });
+      return redirect(request, `${path}?m=${sent ? "sent" : "sent_nomail"}#end`);
     }
     await markRead(env, ctx.user.id, thread.id);
     if (ctx.badges) ctx.badges.messages = await unreadCount(env, ctx);

@@ -84,10 +84,14 @@ async function saveLinesFromForm(env, invoiceId, f) {
   const count = Math.min(parseInt(f.ln_count || "0", 10) || 0, 40);
   const stmts = [env.DB.prepare(`DELETE FROM portal_invoice_lines WHERE invoice_id = ?`).bind(invoiceId)];
   let sort = 0;
+  let skipped = 0;
   for (let i = 0; i < count; i++) {
     const desc = String(f[`ln_desc_${i}`] || "").trim().slice(0, 500);
     const rate = parseAmount(f[`ln_rate_${i}`]);
-    if (!desc || rate == null) continue;
+    if (!desc && !String(f[`ln_rate_${i}`] || "").trim()) continue;
+    // A line with something typed in but no usable amount (a minus sign, "Rs 500/-",
+    // a missing description) used to vanish silently. Count it so the page can say so.
+    if (!desc || rate == null) { skipped++; continue; }
     const qty = Math.max(0, Math.min(100000, parseFloat(f[`ln_qty_${i}`] || "1") || 1));
     const tax = Math.max(0, Math.min(28, parseFloat(f[`ln_tax_${i}`] || "0") || 0));
     stmts.push(
@@ -97,7 +101,7 @@ async function saveLinesFromForm(env, invoiceId, f) {
     );
   }
   await env.DB.batch(stmts);
-  return sort;
+  return { saved: sort, skipped };
 }
 
 // ---------- invoice document ----------
@@ -519,16 +523,16 @@ export async function adminBillingRoute(request, env, ctx, mail, path) {
     if (request.method === "POST") {
       const f = await readForm(request);
       const company = companies.find((c) => c.id === f.company_id);
-      if (!company || !/^\d{4}-\d{2}-\d{2}$/.test(f.issue_date || "") || !/^\d{4}-\d{2}-\d{2}$/.test(f.due_date || "")) return redirect(request, "/admin/billing/invoices/new?m=e_invoice");
+      if (!company || !/^\d{4}-\d{2}-\d{2}$/.test(f.issue_date || "") || !/^\d{4}-\d{2}-\d{2}$/.test(f.due_date || "") || f.due_date < f.issue_date) return redirect(request, "/admin/billing/invoices/new?m=e_invoice");
       const id = newId("inv");
       const ts = now();
       await env.DB.prepare(`INSERT INTO portal_invoices (id, company_id, status, currency, supply_type, issue_date, due_date, notes, created_by, created_at, updated_at) VALUES (?,?, 'draft', ?, 'intra', ?,?,?,?,?,?)`)
         .bind(id, company.id, company.currency, f.issue_date, f.due_date, String(f.notes || "").trim().slice(0, 1000) || null, ctx.user.id, ts, ts)
         .run();
-      await saveLinesFromForm(env, id, f);
+      const lines = await saveLinesFromForm(env, id, f);
       await recalc(env, await getInvoice(env, id), company, settings);
       await audit(env, ctx, { companyId: company.id, action: "invoice.draft", summary: "Created a draft invoice", ip });
-      return redirect(request, `/admin/billing/invoices/${id}?m=saved`);
+      return redirect(request, `/admin/billing/invoices/${id}?m=${lines.skipped ? "e_lines" : "saved"}`);
     }
     const pre = companies.find((c) => c.id === url.searchParams.get("client")) || null;
     return page({
@@ -689,11 +693,11 @@ export async function adminBillingRoute(request, env, ctx, mail, path) {
     if (inv.status !== "draft") return redirect(request, base);
     if (request.method === "POST") {
       const f = await readForm(request);
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(f.issue_date || "") || !/^\d{4}-\d{2}-\d{2}$/.test(f.due_date || "")) return redirect(request, `${base}/edit?m=e_invoice`);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(f.issue_date || "") || !/^\d{4}-\d{2}-\d{2}$/.test(f.due_date || "") || f.due_date < f.issue_date) return redirect(request, `${base}/edit?m=e_invoice`);
       await env.DB.prepare(`UPDATE portal_invoices SET issue_date = ?, due_date = ?, notes = ?, updated_at = ? WHERE id = ?`).bind(f.issue_date, f.due_date, String(f.notes || "").trim().slice(0, 1000) || null, now(), inv.id).run();
-      await saveLinesFromForm(env, inv.id, f);
+      const lines = await saveLinesFromForm(env, inv.id, f);
       await recalc(env, await getInvoice(env, inv.id), company, settings);
-      return redirect(request, `${base}?m=saved`);
+      return redirect(request, `${base}?m=${lines.skipped ? "e_lines" : "saved"}`);
     }
     return page({ title: "Edit draft", active: "billing", crumbs: [["Admin", "/admin"], ["Billing", "/admin/billing"], ["Draft", base], ["Edit"]], body: `${pageHead({ eyebrow: `${company.name} · Draft invoice`, title: `Edit <em>draft.</em>` })}${await draftForm(env, { inv, company, settings, action: `${base}/edit` })}` });
   }
@@ -722,20 +726,23 @@ export async function adminBillingRoute(request, env, ctx, mail, path) {
       .bind(number, JSON.stringify(sellerFrom(settings)), JSON.stringify(buyerFrom(company)), now(), ctx.user.id, now(), inv.id)
       .run();
     await audit(env, ctx, { companyId: inv.company_id, action: "invoice.issue", summary: `Issued invoice ${number} for ${fmtMoney(fresh.total, fresh.currency)}`, ip });
-    await invoiceEmail(env, mail, request, await getInvoice(env, inv.id), false);
-    return redirect(request, `${base}?m=issued`);
+    const sent = await invoiceEmail(env, mail, request, await getInvoice(env, inv.id), false);
+    return redirect(request, `${base}?m=${sent ? "issued" : "issued_nomail"}`);
   }
 
   if (sub === "/remind" && inv.status === "issued") {
-    await invoiceEmail(env, mail, request, inv, true);
+    const sent = await invoiceEmail(env, mail, request, inv, true);
     await audit(env, ctx, { companyId: inv.company_id, action: "invoice.remind", summary: `Sent a payment reminder for ${inv.number}`, ip });
-    return redirect(request, `${base}?m=reminded`);
+    return redirect(request, `${base}?m=${sent ? "reminded" : "e_nomail"}`);
   }
 
   if (sub === "/payment" && inv.status === "issued") {
     const amount = parseAmount(f.amount) ?? 0;
     const tds = parseAmount(f.tds) ?? 0;
     if (amount + tds <= 0) return redirect(request, `${base}?m=e_amount`);
+    // Never record more than is still owed: a full amount plus TDS on top would
+    // mark the invoice paid with money that never arrived.
+    if (amount + tds > balanceOf(inv)) return redirect(request, `${base}?m=e_over`);
     const method = METHODS[f.method] && f.method !== "razorpay" ? f.method : "other";
     await recordPayment(env, inv, { amount, tds, method, reference: String(f.reference || "").trim().slice(0, 100) || null, receivedOn: /^\d{4}-\d{2}-\d{2}$/.test(f.received_on || "") ? f.received_on : todayIST(), byUserId: ctx.user.id });
     await audit(env, ctx, { companyId: inv.company_id, action: "payment.record", summary: `Recorded ${fmtMoney(amount, inv.currency)}${tds ? ` + ${fmtMoney(tds, inv.currency)} TDS` : ""} (${METHODS[method]}) on ${inv.number}`, ip });
@@ -767,7 +774,7 @@ async function invoiceEmail(env, mail, request, inv, reminder) {
   const origin = portalOrigin(request);
   const bal = balanceOf(inv);
   const overdue = inv.due_date < todayIST();
-  await emailCompany(env, mail, inv.company_id, {
+  return emailCompany(env, mail, inv.company_id, {
     roles: MONEY_ROLES,
     subject: reminder ? `${overdue ? "Overdue" : "Reminder"}: invoice ${inv.number} · ${fmtMoney(bal, inv.currency)}` : `Invoice ${inv.number} from Meridian Gray · ${fmtMoney(inv.total, inv.currency)}`,
     html:

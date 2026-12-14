@@ -290,11 +290,12 @@ export async function adminAgreementsRoute(request, env, ctx, mail, path) {
       if (a.replaces) await env.DB.prepare(`UPDATE portal_agreements SET status = 'superseded', replaced_by = ?, updated_at = ? WHERE id = ? AND status IN ('sent','declined','signed')`).bind(a.id, now(), a.replaces).run();
       await audit(env, ctx, { companyId: a.company_id, action: "agreement.send", summary: `Sent “${a.title}” for signature`, detail: { hash }, ip });
     } else await audit(env, ctx, { companyId: a.company_id, action: "agreement.remind", summary: `Sent a signature reminder for “${a.title}”`, ip });
-    await emailCompany(env, mail, a.company_id, {
+    const sent = await emailCompany(env, mail, a.company_id, {
       roles: MONEY_ROLES,
       subject: `${sub === "/remind" ? "Reminder: " : ""}Please review and sign: ${a.title}`,
       html: p(`${sub === "/remind" ? "A reminder that" : "Meridian Gray has sent"} <b>${esc(a.title)}</b> (${esc(KINDS[a.kind])}) ${sub === "/remind" ? "is waiting for your signature" : "for your review and signature"}.`) + mail.button("Read and sign", `${origin}/agreements/${a.id}`) + muted("Signing takes a minute: read it in the portal, type your name and confirm. If something needs to change, use Decline or ask for changes and tell us what."),
     });
+    if (!sent) return redirect(request, `${base}?m=${sub === "/send" ? "agr_sent_nomail" : "e_nomail"}`);
     return redirect(request, `${base}?m=${sub === "/send" ? "agr_sent" : "reminded"}`);
   }
   if (sub === "/void" && a.status === "sent") {
