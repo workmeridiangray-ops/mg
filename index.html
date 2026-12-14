@@ -2373,6 +2373,16 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
       <li class="why-i" tabindex="0"><span class="why-n">04</span><div class="why-c"><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></div></li>
     </ol>
     <a class="why-cta" href="/where-you-stand#ws-finder">
+      <div class="why-cta-visual" aria-hidden="true">
+        <span class="wcv-ring wcv-ring-1"></span>
+        <span class="wcv-ring wcv-ring-2"></span>
+        <span class="wcv-ring wcv-ring-3"></span>
+        <span class="wcv-node wcv-node-1"></span>
+        <span class="wcv-node wcv-node-2"></span>
+        <span class="wcv-node wcv-node-3"></span>
+        <span class="wcv-node wcv-node-4"></span>
+        <span class="wcv-core"><b>92<i>%</i></b><small>Avg. clarity score</small></span>
+      </div>
       <span class="why-cta-k">MG Business Assessment</span>
       <h3>See exactly where your business stands.</h3>
       <p>Answer a few short questions and get a clear score across sales, operations, systems and marketing &mdash; plus the fixes worth making first.</p>
@@ -2400,8 +2410,25 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-i h3{margin:0;font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
 .why-i p{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--mute);max-width:56ch}
 @media (max-width:600px){.why-i{grid-template-columns:44px minmax(0,1fr);column-gap:16px}.why-n{width:44px;height:44px;font-size:12.5px}.why-i::before{left:21px;top:44px}}
-.why-cta{position:sticky;top:120px;display:flex;flex-direction:column;gap:10px;padding:clamp(28px,3vw,36px);background:#0D0E11;color:#fff;border:1px solid #1E2029;text-decoration:none;transition:transform .35s var(--ease,ease),box-shadow .35s ease}
+.why-cta{position:sticky;top:120px;display:flex;flex-direction:column;gap:10px;padding:clamp(28px,3vw,36px);background:#0D0E11;color:#fff;border:1px solid #1E2029;text-decoration:none;transition:transform .35s var(--ease,ease),box-shadow .35s ease;overflow:hidden}
 .why-cta:hover,.why-cta:focus-visible{transform:translateY(-4px);box-shadow:0 24px 48px -24px rgba(13,14,17,.45)}
+.why-cta-visual{position:relative;display:grid;place-items:center;height:clamp(180px,20vw,240px);margin:-4px -4px 8px;border-radius:14px;background:radial-gradient(60% 60% at 50% 45%,rgba(36,75,219,.22),transparent 72%)}
+.wcv-ring{position:absolute;border:1px solid rgba(159,180,255,.28);border-radius:50%;animation:wcv-pulse 4.5s ease-out infinite}
+.wcv-ring-1{width:64px;height:64px;animation-delay:0s}
+.wcv-ring-2{width:64px;height:64px;animation-delay:1.5s}
+.wcv-ring-3{width:64px;height:64px;animation-delay:3s}
+@keyframes wcv-pulse{0%{width:64px;height:64px;opacity:.7}100%{width:200px;height:200px;opacity:0}}
+.wcv-core{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:2px;width:112px;height:112px;border-radius:50%;background:#12131a;border:1px solid #262838;box-shadow:0 0 0 6px rgba(13,14,17,.9)}
+.wcv-core b{font-size:26px;font-weight:600;letter-spacing:-.03em;color:#fff;line-height:1}
+.wcv-core b i{font-style:normal;font-size:13px;color:#9FB4FF;margin-left:1px}
+.wcv-core small{font-size:9px;letter-spacing:.04em;color:rgba(255,255,255,.5);text-align:center;max-width:76px;line-height:1.3}
+.wcv-node{position:absolute;width:9px;height:9px;border-radius:50%;background:#9FB4FF;box-shadow:0 0 0 3px rgba(159,180,255,.18);animation:wcv-orbit 9s linear infinite}
+.wcv-node-1{top:14%;left:22%;animation-duration:7s}
+.wcv-node-2{top:20%;right:18%;animation-duration:8.5s;animation-direction:reverse}
+.wcv-node-3{bottom:16%;left:18%;animation-duration:10s;animation-direction:reverse}
+.wcv-node-4{bottom:12%;right:24%;animation-duration:6.5s}
+@keyframes wcv-orbit{0%{transform:translateY(0) scale(1);opacity:.85}50%{transform:translateY(-10px) scale(1.25);opacity:1}100%{transform:translateY(0) scale(1);opacity:.85}}
+@media (prefers-reduced-motion:reduce){.wcv-ring,.wcv-node{animation:none}}
 .why-cta-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#9FB4FF}
 .why-cta h3{margin:4px 0 0;font-size:clamp(20px,1.8vw,24px);font-weight:600;letter-spacing:-.02em;line-height:1.25;color:#fff}
 .why-cta p{margin:0;font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.65)}
