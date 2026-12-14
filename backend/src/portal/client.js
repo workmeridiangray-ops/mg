@@ -11,6 +11,7 @@ import { fmtWhen, fmtDay, todayIST, relTime } from "./time.js";
 import { openInvoices, balanceOf, fmtDate as fmtBillDate } from "./billing.js";
 import { pendingAgreements, KINDS } from "./agreements.js";
 import { fmtMoney } from "./money.js";
+import { homeProjects, homeTickets } from "./delivery.js";
 
 const SOON = {
   projects: ["Projects", "Milestones, deliverables and <em>where things stand.</em>", "Each project's phases, what's been delivered and what's next, with a clear timeline."],
@@ -39,11 +40,13 @@ export async function clientRoute(request, env, ctx, mail, path) {
   if (path === "/" && method === "GET") {
     const people = await peopleOf(env, company.id);
     const first = (ctx.user.name || "").split(/\s+/)[0];
-    const [pend, acts, next, threads] = await Promise.all([
+    const [pend, acts, next, threads, projs, waitingTickets] = await Promise.all([
       pendingMinutes(env, company.id),
       openClientActions(env, company.id, 8),
       nextMeeting(env, company.id),
       threadsForCompany(env, ctx, company.id, 4),
+      homeProjects(env, company.id),
+      homeTickets(env, company.id),
     ]);
     const unread = threads.filter((t) => t.unread);
     const today = todayIST();
@@ -59,6 +62,9 @@ export async function clientRoute(request, env, ctx, mail, path) {
     }
     for (const mi of pend) {
       needs.push(`<div class="row"><span class="bdg blue">Confirm</span><div class="grow"><b><a href="/meetings/${esc(mi.meeting_id)}">Minutes of “${esc(mi.title)}”</a></b><small>Confirm or raise a correction. Confirms automatically on ${esc(fmtWhen(mi.confirm_due_at))}.</small></div><a class="btn sm" href="/meetings/${esc(mi.meeting_id)}">Review</a></div>`);
+    }
+    for (const t of waitingTickets) {
+      needs.push(`<div class="row"><span class="bdg blue">Reply</span><div class="grow"><b><a href="/tickets/${esc(t.id)}">Ticket #${t.number} ${esc(t.title)}</a></b><small>We need something from you to carry on · ${esc(relTime(t.updated_at))}</small></div><a class="btn sm" href="/tickets/${esc(t.id)}">Open</a></div>`);
     }
     for (const t of unread) {
       needs.push(`<div class="row"><span class="bdg blue">Reply</span><div class="grow"><b><a href="${t.meeting_id ? `/meetings/${esc(t.meeting_id)}#discussion` : `/messages/${esc(t.id)}`}">${esc(t.subject)}</a></b><small>New message from Meridian Gray · ${esc(relTime(t.last_message_at))}</small></div></div>`);
@@ -85,7 +91,11 @@ export async function clientRoute(request, env, ctx, mail, path) {
             ? `<h3 style="margin-top:10px"><a href="/meetings/${esc(next.id)}" style="text-decoration:none">${esc(next.title)}</a></h3><p class="small muted" style="margin:0 0 14px"><span data-ts="${next.starts_at}">${esc(fmtWhen(next.starts_at))}</span></p><div class="actions">${next.meet_url ? `<a class="btn sm pri" href="${esc(next.meet_url)}" target="_blank" rel="noopener">Join ${ARROW}</a>` : ""}<a class="btn sm" href="/meetings/${esc(next.id)}">Agenda</a></div>`
             : `<h3 style="margin-top:10px">None scheduled</h3><p class="small muted" style="margin:0 0 14px">Ask for a time and we'll confirm it.</p><a class="btn sm" href="/meetings#request">Ask for a meeting</a>`
         }</div>
-        <div class="card"><div class="k">Projects</div><h3 style="margin-top:10px">Being set up</h3><p class="small muted" style="margin:0">Your milestones and deliverables will appear here as soon as we add them.</p></div>
+        <div class="card"><div class="k">Projects</div>${
+          projs.length
+            ? `<div class="rows" style="margin-top:6px;border-top:0">${projs.map((x) => `<div class="row" style="display:block"><a href="/projects/${esc(x.id)}" style="text-decoration:none"><b>${esc(x.name)}</b></a><div class="prog" style="margin-top:6px"><span style="width:${x.ms_total ? Math.round((x.ms_done / x.ms_total) * 100) : 0}%"></span></div><small>${x.ms_done} of ${x.ms_total} milestones done</small></div>`).join("")}</div><a class="btn sm" href="/projects">All projects</a>`
+            : `<h3 style="margin-top:10px">Being set up</h3><p class="small muted" style="margin:0">Your milestones and deliverables will appear here as soon as we add them.</p>`
+        }</div>
         ${
           canMoney
             ? `<div class="card"><div class="k">Billing · ${esc(company.currency)}</div>${

@@ -358,6 +358,73 @@ const SCHEMA = [
     done_at INTEGER
   )`,
   `CREATE INDEX IF NOT EXISTS portal_tasks_status ON portal_tasks(status, priority, due_date)`,
+  // ---- Delivery: projects, milestones, tickets, files ----
+  `CREATE TABLE IF NOT EXISTS portal_projects (
+    id TEXT PRIMARY KEY,
+    company_id TEXT NOT NULL,
+    name TEXT NOT NULL,
+    summary TEXT,
+    status TEXT NOT NULL DEFAULT 'active',
+    start_date TEXT,
+    target_date TEXT,
+    created_by TEXT,
+    created_at INTEGER NOT NULL,
+    updated_at INTEGER NOT NULL
+  )`,
+  `CREATE INDEX IF NOT EXISTS portal_projects_company ON portal_projects(company_id, status)`,
+  `CREATE TABLE IF NOT EXISTS portal_milestones (
+    id TEXT PRIMARY KEY,
+    project_id TEXT NOT NULL,
+    company_id TEXT NOT NULL,
+    title TEXT NOT NULL,
+    note TEXT,
+    due_date TEXT,
+    status TEXT NOT NULL DEFAULT 'todo',
+    done_at INTEGER,
+    sort INTEGER NOT NULL DEFAULT 0,
+    created_at INTEGER NOT NULL
+  )`,
+  `CREATE INDEX IF NOT EXISTS portal_milestones_project ON portal_milestones(project_id)`,
+  `CREATE TABLE IF NOT EXISTS portal_tickets (
+    id TEXT PRIMARY KEY,
+    company_id TEXT NOT NULL,
+    number INTEGER NOT NULL,
+    title TEXT NOT NULL,
+    body TEXT NOT NULL,
+    kind TEXT NOT NULL DEFAULT 'request',
+    priority TEXT NOT NULL DEFAULT 'normal',
+    status TEXT NOT NULL DEFAULT 'open',
+    project_id TEXT,
+    created_by TEXT,
+    created_at INTEGER NOT NULL,
+    updated_at INTEGER NOT NULL,
+    resolved_at INTEGER
+  )`,
+  `CREATE INDEX IF NOT EXISTS portal_tickets_company ON portal_tickets(company_id, status)`,
+  `CREATE TABLE IF NOT EXISTS portal_ticket_comments (
+    id TEXT PRIMARY KEY,
+    ticket_id TEXT NOT NULL,
+    company_id TEXT NOT NULL,
+    author_id TEXT,
+    author_staff INTEGER NOT NULL DEFAULT 0,
+    body TEXT NOT NULL,
+    created_at INTEGER NOT NULL
+  )`,
+  `CREATE INDEX IF NOT EXISTS portal_ticket_comments_t ON portal_ticket_comments(ticket_id, created_at)`,
+  `CREATE TABLE IF NOT EXISTS portal_files (
+    id TEXT PRIMARY KEY,
+    company_id TEXT NOT NULL,
+    project_id TEXT,
+    name TEXT NOT NULL,
+    size INTEGER NOT NULL,
+    content_type TEXT,
+    r2_key TEXT NOT NULL,
+    uploaded_by TEXT,
+    by_staff INTEGER NOT NULL DEFAULT 0,
+    created_at INTEGER NOT NULL,
+    deleted_at INTEGER
+  )`,
+  `CREATE INDEX IF NOT EXISTS portal_files_company ON portal_files(company_id, created_at)`,
 ];
 
 let ready = false;

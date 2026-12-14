@@ -160,6 +160,10 @@ form.inline{display:inline}
 .or{display:flex;align-items:center;gap:12px;margin:22px 0 18px;font-size:12px;color:var(--mute)}.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
 .note{font-size:12.5px;color:var(--mute);margin-top:18px;line-height:1.6}
 
+/* Delivery: projects */
+.prog{height:6px;background:var(--line);margin:4px 0 6px}.prog span{display:block;height:100%;background:var(--aub)}
+a.card.proj{text-decoration:none;color:inherit;display:block}a.card.proj:hover{border-color:var(--ink)}
+.row.ms{align-items:center;gap:12px}.row.ms.done b{color:var(--faint);text-decoration:line-through}
 /* Business Hub: today, tasks, leads */
 .qadd{margin:0}.qrow{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}.qrow .grow{flex:1;min-width:200px}.qadd .fld{margin:0}
 .filters{margin:18px 0 16px;flex-wrap:wrap}.filters select{max-width:240px}
@@ -292,6 +296,9 @@ export function appPage({ title, nonce, ctx, active, crumbs = [], body, flash })
     ];
     const items = [
       ["admin", "/admin", "Clients", 0],
+      ["projects", "/admin/projects", "Projects", 0],
+      ["tickets", "/admin/tickets", "Tickets", b.tickets],
+      ["files", "/admin/files", "Files", 0],
       ["meetings", "/admin/meetings", "Meetings", b.meetings],
       ["messages", "/admin/messages", "Messages", b.messages],
       ["billing", "/admin/billing", "Billing", 0],
@@ -305,11 +312,11 @@ export function appPage({ title, nonce, ctx, active, crumbs = [], body, flash })
   } else {
     const work = [
       ["home", "/", "Home", false],
-      ["projects", "/projects", "Projects", true],
+      ["projects", "/projects", "Projects", false],
       ["meetings", "/meetings", "Meetings", false],
       ["messages", "/messages", "Messages", false],
-      ["tickets", "/tickets", "Tickets", true],
-      ["files", "/files", "Files", true],
+      ["tickets", "/tickets", "Tickets", false],
+      ["files", "/files", "Files", false],
     ];
     const money = [
       ["agreements", "/agreements", "Agreements", false],

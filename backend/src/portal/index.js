@@ -13,6 +13,7 @@ import { clientBillingRoute, adminBillingRoute, handleRazorpayWebhook } from "./
 import { clientAgreementsRoute, adminAgreementsRoute } from "./agreements.js";
 import { settingsRoute } from "./settings.js";
 import { workRoute, workBadges } from "./work.js";
+import { deliveryClientRoute, deliveryAdminRoute, deliveryBadges } from "./delivery.js";
 
 export const PORTAL_HOSTS = [CLIENT_HOST, ADMIN_HOST];
 
@@ -45,10 +46,11 @@ async function badges(env, ctx) {
       .first();
     b.meetings = r?.c || 0;
     b.agreements = (await env.DB.prepare(`SELECT COUNT(*) AS c FROM portal_agreements a JOIN portal_companies c ON c.id = a.company_id WHERE c.status = 'active' AND a.status = 'declined'`).first())?.c || 0;
-    Object.assign(b, await workBadges(env));
+    Object.assign(b, await workBadges(env), await deliveryBadges(env, ctx));
   } else if (ctx.company && !ctx.viewAs) {
     const r = await env.DB.prepare(`SELECT COUNT(*) AS c FROM portal_minutes WHERE company_id = ? AND status = 'published'`).bind(ctx.company.id).first();
     b.meetings = r?.c || 0;
+    Object.assign(b, await deliveryBadges(env, ctx));
     if (["owner", "finance"].includes(ctx.role)) {
       b.agreements = (await env.DB.prepare(`SELECT COUNT(*) AS c FROM portal_agreements WHERE company_id = ? AND status = 'sent'`).bind(ctx.company.id).first())?.c || 0;
       b.billing = (await env.DB.prepare(`SELECT COUNT(*) AS c FROM portal_invoices WHERE company_id = ? AND status = 'issued'`).bind(ctx.company.id).first())?.c || 0;
@@ -115,6 +117,7 @@ export async function handlePortal(request, env, deps) {
     if (path.startsWith("/admin/agreements")) return (await adminAgreementsRoute(request, env, ctx, mail, path)) || notFound(request);
     if (path === "/admin/settings") return (await settingsRoute(request, env, ctx, path)) || notFound(request);
     if (path === "/admin/today" || /^\/admin\/(tasks|leads)(\/|$)/.test(path)) return (await workRoute(request, env, ctx, mail, path)) || notFound(request);
+    if (/^\/admin\/(projects|tickets|files)(\/|$)/.test(path)) return (await deliveryAdminRoute(request, env, ctx, mail, path)) || notFound(request);
     return (await adminRoute(request, env, ctx, mail, path)) || notFound(request);
   }
 
@@ -122,6 +125,7 @@ export async function handlePortal(request, env, deps) {
     return path === "/" ? redirect(request, "/admin/today") : notFound(request);
   }
 
+  if (/^\/(projects|tickets|files)(\/|$)/.test(path)) return (await deliveryClientRoute(request, env, ctx, mail, path)) || notFound(request);
   if (path === "/meetings" || path.startsWith("/meetings/")) return (await clientMeetingsRoute(request, env, ctx, mail, path)) || notFound(request);
   if (path === "/messages" || path.startsWith("/messages/")) return (await clientMessagesRoute(request, env, ctx, mail, path)) || notFound(request);
   const money = ctx.viewAs || ["owner", "finance"].includes(ctx.role);
