@@ -592,13 +592,11 @@ border:1px solid var(--line);border-radius:0;box-shadow:0 30px 60px -36px rgba(1
 }
 .approach{position:relative;z-index:1;background:var(--bg)}
 .ap-stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr);padding-top:calc(96px + env(safe-area-inset-top,0px));padding-bottom:4vh}
-.ap-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:2vh}
-.ap-head h2{margin:8px 0 0;font-size:clamp(34px,4vw,64px);font-weight:400;letter-spacing:-.045em;line-height:1}
+.ap-head{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:2vh}
+.ap-head h2{margin:2px 0 0;font-size:clamp(34px,4vw,64px);font-weight:400;letter-spacing:-.045em;line-height:1}
 .ap-head h2 em{font-family:var(--serif);font-weight:300}
-.ap-head .r{display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right}
-.ap-head .r p{margin:0;max-width:340px;color:var(--mute);line-height:1.6;font-size:13.5px}
-#how .ap-head .r{align-items:flex-start;text-align:left}#how .ap-head .r p{max-width:78ch}
-.ap-count{font-family:var(--label);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);font-variant-numeric:tabular-nums}
+.ap-lead{margin:4px 0 0;max-width:62ch;color:var(--mute);line-height:1.6;font-size:14px}
+.ap-count{margin-top:2px;font-family:var(--label);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);font-variant-numeric:tabular-nums}
 .ap-view{position:relative;min-height:0}
 .ap-track{position:absolute;top:0;bottom:0;left:0;display:flex;align-items:center;gap:var(--apg);padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:var(--apEnd);will-change:transform;--apg:clamp(90px,9vw,150px);--apEnd:38vw}
 .ap-svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
@@ -623,8 +621,8 @@ border:1px solid var(--line);border-radius:0;box-shadow:0 30px 60px -36px rgba(1
 .ap-end{position:absolute;display:flex;align-items:center;gap:12px;font-family:var(--label);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);transform:translate(-100%,-50%);white-space:nowrap;transition:color .5s}
 .ap-end b{font-family:var(--sans);font-size:clamp(22px,2vw,30px);letter-spacing:-.03em;text-transform:none;color:var(--ink);font-weight:500}
 .ap-end.on{color:var(--aub)}
-@media (max-height:780px) and (min-width:861px){.ap-card{padding:18px 20px;gap:8px;max-height:72%}.ap-card .story{font-size:12.2px;line-height:1.5}.ap-card h3{font-size:clamp(30px,3vw,46px)}.ap-head .r p{display:none}}
-@media (max-width:860px){.approach{height:auto!important}.ap-stick{position:relative;height:auto;overflow:visible;padding-block:90px 70px;display:block}.ap-head .r{align-items:flex-start;text-align:left}.ap-view{margin-top:30px}.ap-track{position:relative;flex-direction:column;align-items:stretch;gap:28px;padding:0 0 0 30px;transform:none!important}.ap-track::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:1px;background:var(--aub);opacity:.5}.ap-svg,.ap-end{display:none}.ap-card{width:auto;max-height:none;opacity:1;transform:none!important}.ap-card::before{content:"";position:absolute;left:-28px;top:30px;width:11px;height:11px;border-radius:50%;background:var(--aub)}.ap-card{overflow:visible}}
+@media (max-height:780px) and (min-width:861px){.ap-card{padding:18px 20px;gap:8px;max-height:72%}.ap-card .story{font-size:12.2px;line-height:1.5}.ap-card h3{font-size:clamp(30px,3vw,46px)}.ap-lead{display:none}}
+@media (max-width:860px){.approach{height:auto!important}.ap-stick{position:relative;height:auto;overflow:visible;padding-block:90px 70px;display:block}.ap-view{margin-top:30px}.ap-track{position:relative;flex-direction:column;align-items:stretch;gap:28px;padding:0 0 0 30px;transform:none!important}.ap-track::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:1px;background:var(--aub);opacity:.5}.ap-svg,.ap-end{display:none}.ap-card{width:auto;max-height:none;opacity:1;transform:none!important}.ap-card::before{content:"";position:absolute;left:-28px;top:30px;width:11px;height:11px;border-radius:50%;background:var(--aub)}.ap-card{overflow:visible}}
 @media (prefers-reduced-motion:reduce){.ap-card{transition:none}}
 .ap-head h2,.ap-card h3{font-weight:700!important;letter-spacing:-.03em!important}
 .ap-head h2 em{font-weight:400!important;letter-spacing:-.01em}
@@ -2083,8 +2081,10 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 <section class="approach" id="how" aria-labelledby="ap-title">
     <div class="ap-stick">
       <div class="ap-head wrap">
-        <div><p class="label">MG Approach</p><h2 id="ap-title">We understand your business <em>before defining what it needs.</em></h2></div>
-        <div class="r"><p>Every business operates differently. We study how your business attracts customers, manages operations and uses technology to identify gaps, uncover opportunities and define the right solutions. From strategy to implementation, we bring the right capabilities together to create connected business systems.</p><span class="ap-count" id="ap-count">01 / 05 · Research &amp; Understand</span></div>
+        <p class="label">MG Approach</p>
+        <h2 id="ap-title">We understand your business <em>before defining what it needs.</em></h2>
+        <p class="ap-lead">Every business operates differently. We study how your business attracts customers, manages operations and uses technology to identify gaps, uncover opportunities and define the right solutions. From strategy to implementation, we bring the right capabilities together to create connected business systems.</p>
+        <span class="ap-count" id="ap-count">01 / 05 · Research &amp; Understand</span>
       </div>
       <div class="ap-view">
         <div class="ap-track" id="ap-track">
