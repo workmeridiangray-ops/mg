@@ -2372,23 +2372,9 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
       <li class="why-i" tabindex="0"><span class="why-n">03</span><div class="why-c"><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></div></li>
       <li class="why-i" tabindex="0"><span class="why-n">04</span><div class="why-c"><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></div></li>
     </ol>
-    <div class="why-img" role="img" aria-label="Illustration of four connected business capabilities meeting at one central point">
-      <svg class="why-img-svg" viewBox="0 0 400 460" fill="none" aria-hidden="true">
-        <circle cx="200" cy="230" r="150" class="wig-ring wig-ring-a"/>
-        <circle cx="200" cy="230" r="108" class="wig-ring wig-ring-b"/>
-        <path class="wig-line" d="M78 110 200 230"/>
-        <path class="wig-line" d="M322 110 200 230"/>
-        <path class="wig-line" d="M78 350 200 230"/>
-        <path class="wig-line" d="M322 350 200 230"/>
-        <g class="wig-node"><circle cx="78" cy="110" r="30"/><text x="78" y="106">01</text><text x="78" y="122" class="wig-sub">Strategy</text></g>
-        <g class="wig-node"><circle cx="322" cy="110" r="30"/><text x="322" y="106">02</text><text x="322" y="122" class="wig-sub">Technology</text></g>
-        <g class="wig-node"><circle cx="78" cy="350" r="30"/><text x="78" y="346">03</text><text x="78" y="362" class="wig-sub">Automation</text></g>
-        <g class="wig-node"><circle cx="322" cy="350" r="30"/><text x="322" y="346">04</text><text x="322" y="362" class="wig-sub">Marketing</text></g>
-        <circle cx="200" cy="230" r="46" class="wig-core"/>
-        <text x="200" y="226" class="wig-core-t1">MG</text>
-        <text x="200" y="242" class="wig-core-t2">CORE</text>
-      </svg>
-    </div>
+    <figure class="why-img">
+      <img src="/assets/why-advantage.jpg" alt="Meridian Gray &mdash; a connected approach to business" loading="lazy" onerror="this.parentElement.classList.add('ph')">
+    </figure>
   </div>
 </section>
 <style id="why-css">
@@ -2398,18 +2384,11 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-head h2 em{color:var(--aub)}
 .why-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:stretch}
 .why-grid{list-style:none;margin:0;padding:0;max-width:72ch}
-.why-img{position:relative;min-height:100%;border-radius:4px;overflow:hidden;background:radial-gradient(120% 100% at 50% 0%,#13162a,#0D0E11 65%);display:grid;place-items:center;padding:clamp(24px,3vw,40px)}
-.why-img::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px;-webkit-mask-image:radial-gradient(70% 70% at 50% 45%,#000,transparent);mask-image:radial-gradient(70% 70% at 50% 45%,#000,transparent)}
-.why-img-svg{position:relative;z-index:1;width:100%;max-width:400px;height:auto}
-.wig-ring{stroke:rgba(159,180,255,.18);fill:none}
-.wig-ring-b{stroke:rgba(159,180,255,.28)}
-.wig-line{stroke:rgba(255,255,255,.16);stroke-width:1.4}
-.wig-node circle{fill:#15161d;stroke:#262838;stroke-width:1.4}
-.wig-node text{font:700 13px/1 "Inter",system-ui,sans-serif;fill:#fff;text-anchor:middle}
-.wig-node .wig-sub{font:600 9px/1 "Inter",system-ui,sans-serif;fill:rgba(255,255,255,.5);letter-spacing:.03em}
-.wig-core{fill:#1b2550;stroke:#9FB4FF;stroke-width:1.6}
-.wig-core-t1{font:700 15px/1 "Inter",system-ui,sans-serif;fill:#fff;text-anchor:middle}
-.wig-core-t2{font:700 10px/1 "Inter",system-ui,sans-serif;fill:#9FB4FF;text-anchor:middle;letter-spacing:.08em}
+.why-img{position:relative;margin:0;min-height:100%;overflow:hidden;background:#15161a}
+.why-img img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.05)}
+.why-img.ph img{display:none}
+.why-img.ph::before{content:"";position:absolute;inset:0;background:linear-gradient(165deg,#2a2d35,#0D0E11 75%)}
+.why-img.ph::after{content:"";position:absolute;left:8%;right:8%;bottom:0;height:72%;background:#1b1d23;clip-path:polygon(50% 0%,100% 100%,0% 100%);opacity:.92}
 @media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}.why-img{min-height:320px}}
 .why-i{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:24px;padding:0 0 clamp(28px,3.2vw,40px);cursor:default}
 .why-i::before{content:"";position:absolute;left:27px;top:56px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
