@@ -2365,18 +2365,27 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
   <div class="why-head">
     <div><span class="eyebrow">MG Advantage</span><h2 id="whyH">One connected approach. Multiple capabilities. <em>A clearer direction for growth.</em></h2></div>
   </div>
-  <ol class="why-grid">
-    <li class="why-i" tabindex="0"><span class="why-n">01</span><div class="why-c"><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></div></li>
-    <li class="why-i" tabindex="0"><span class="why-n">02</span><div class="why-c"><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></div></li>
-    <li class="why-i" tabindex="0"><span class="why-n">03</span><div class="why-c"><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></div></li>
-    <li class="why-i" tabindex="0"><span class="why-n">04</span><div class="why-c"><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></div></li>
-  </ol>
+  <div class="why-body">
+    <ol class="why-grid">
+      <li class="why-i" tabindex="0"><span class="why-n">01</span><div class="why-c"><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></div></li>
+      <li class="why-i" tabindex="0"><span class="why-n">02</span><div class="why-c"><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></div></li>
+      <li class="why-i" tabindex="0"><span class="why-n">03</span><div class="why-c"><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></div></li>
+      <li class="why-i" tabindex="0"><span class="why-n">04</span><div class="why-c"><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></div></li>
+    </ol>
+    <a class="why-cta" href="/where-you-stand#ws-finder">
+      <span class="why-cta-k">MG Business Assessment</span>
+      <h3>See exactly where your business stands.</h3>
+      <p>Answer a few short questions and get a clear score across sales, operations, systems and marketing &mdash; plus the fixes worth making first.</p>
+      <span class="btn btn-solid why-cta-btn">Take the Business Health Check <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+    </a>
+  </div>
 </section>
 <style id="why-css">
 .why{padding-block:clamp(40px,5.5vw,76px);border-bottom:1px solid var(--line)}
 .why-head{display:block;margin-bottom:clamp(24px,3.4vw,42px)}
 .why-head h2{margin:10px 0 0;font-size:clamp(28px,3vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1.1;max-width:46ch}
 .why-head h2 em{color:var(--aub)}
+.why-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.9fr);gap:clamp(32px,5vw,72px);align-items:start}
 .why-grid{list-style:none;margin:0;padding:0;max-width:72ch}
 .why-i{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:24px;padding:0 0 clamp(28px,3.2vw,40px);cursor:default}
 .why-i::before{content:"";position:absolute;left:27px;top:56px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
@@ -2391,6 +2400,13 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-i h3{margin:0;font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
 .why-i p{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--mute);max-width:56ch}
 @media (max-width:600px){.why-i{grid-template-columns:44px minmax(0,1fr);column-gap:16px}.why-n{width:44px;height:44px;font-size:12.5px}.why-i::before{left:21px;top:44px}}
+.why-cta{position:sticky;top:120px;display:flex;flex-direction:column;gap:10px;padding:clamp(28px,3vw,36px);background:#0D0E11;color:#fff;border:1px solid #1E2029;text-decoration:none;transition:transform .35s var(--ease,ease),box-shadow .35s ease}
+.why-cta:hover,.why-cta:focus-visible{transform:translateY(-4px);box-shadow:0 24px 48px -24px rgba(13,14,17,.45)}
+.why-cta-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#9FB4FF}
+.why-cta h3{margin:4px 0 0;font-size:clamp(20px,1.8vw,24px);font-weight:600;letter-spacing:-.02em;line-height:1.25;color:#fff}
+.why-cta p{margin:0;font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.65)}
+.why-cta-btn{margin-top:10px;display:inline-flex;align-items:center;gap:10px;align-self:flex-start;background:var(--aub);color:#fff;border-color:var(--aub);pointer-events:none}
+@media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}.why-cta{position:static}}
 </style>
 
 <!-- ===== 9. BUSINESS HEALTH CHECK (one click to the System Finder) ===== -->
