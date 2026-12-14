@@ -2372,9 +2372,43 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
       <li class="why-i" tabindex="0"><span class="why-n">03</span><div class="why-c"><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></div></li>
       <li class="why-i" tabindex="0"><span class="why-n">04</span><div class="why-c"><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></div></li>
     </ol>
-    <figure class="why-img">
-      <img src="/assets/why-advantage.jpg" alt="Meridian Gray &mdash; a connected approach to business" loading="lazy" onerror="this.parentElement.classList.add('ph')">
-    </figure>
+    <div class="why-img" role="img" aria-label="Animated diagram showing business inputs connecting through one core system to client-facing outcomes">
+      <svg class="wia-svg" viewBox="0 0 520 460" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <pattern id="wiaGrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1"/></pattern>
+        </defs>
+        <rect x="0" y="0" width="520" height="460" fill="url(#wiaGrid)"/>
+        <path class="wia-path" d="M70 60 C180 60 160 170 246 196"/>
+        <path class="wia-path" d="M70 150 C180 150 170 180 246 204"/>
+        <path class="wia-path" d="M70 260 C180 260 170 240 246 224"/>
+        <path class="wia-path" d="M70 360 C180 360 170 250 246 232"/>
+        <path class="wia-path" d="M322 196 C380 196 380 90 450 70"/>
+        <path class="wia-path" d="M322 214 C380 214 380 214 450 214"/>
+        <path class="wia-path" d="M322 232 C380 232 380 340 450 362"/>
+        <g class="wia-box">
+          <rect x="14" y="36" width="112" height="48" rx="6"/><text x="70" y="55">Strategy</text><text x="70" y="70" class="wia-sub">Business direction</text>
+          <rect x="14" y="126" width="112" height="48" rx="6"/><text x="70" y="145">Technology</text><text x="70" y="160" class="wia-sub">Systems &amp; data</text>
+          <rect x="14" y="236" width="112" height="48" rx="6"/><text x="70" y="255">Automation</text><text x="70" y="270" class="wia-sub">Less manual work</text>
+          <rect x="14" y="336" width="112" height="48" rx="6"/><text x="70" y="355">Marketing</text><text x="70" y="370" class="wia-sub">Demand &amp; growth</text>
+        </g>
+        <rect class="wia-core" x="246" y="176" width="76" height="80" rx="10"/>
+        <text class="wia-core-t1" x="284" y="208">MG</text>
+        <text class="wia-core-t2" x="284" y="226">CORE</text>
+        <text class="wia-core-t3" x="284" y="244">One system</text>
+        <g class="wia-box wia-box-r">
+          <rect x="450" y="46" width="58" height="48" rx="6"/><text x="479" y="68">Clarity</text>
+          <rect x="450" y="190" width="58" height="48" rx="6"/><text x="479" y="212">Growth</text>
+          <rect x="450" y="338" width="58" height="48" rx="6"/><text x="479" y="360">Results</text>
+        </g>
+        <circle class="wia-dot" r="3.4"><animateMotion dur="3.4s" repeatCount="indefinite" path="M70 60 C180 60 160 170 246 196"/></circle>
+        <circle class="wia-dot" r="3.4"><animateMotion dur="4s" begin=".6s" repeatCount="indefinite" path="M70 150 C180 150 170 180 246 204"/></circle>
+        <circle class="wia-dot" r="3.4"><animateMotion dur="3.7s" begin="1.1s" repeatCount="indefinite" path="M70 260 C180 260 170 240 246 224"/></circle>
+        <circle class="wia-dot" r="3.4"><animateMotion dur="4.3s" begin="1.7s" repeatCount="indefinite" path="M70 360 C180 360 170 250 246 232"/></circle>
+        <circle class="wia-dot wia-dot-b" r="3.4"><animateMotion dur="3s" begin=".3s" repeatCount="indefinite" path="M322 196 C380 196 380 90 450 70"/></circle>
+        <circle class="wia-dot wia-dot-b" r="3.4"><animateMotion dur="2.7s" begin=".9s" repeatCount="indefinite" path="M322 214 C380 214 380 214 450 214"/></circle>
+        <circle class="wia-dot wia-dot-b" r="3.4"><animateMotion dur="3.3s" begin="1.4s" repeatCount="indefinite" path="M322 232 C380 232 380 340 450 362"/></circle>
+      </svg>
+    </div>
   </div>
 </section>
 <style id="why-css">
@@ -2384,12 +2418,21 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-head h2 em{color:var(--aub)}
 .why-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:stretch}
 .why-grid{list-style:none;margin:0;padding:0;max-width:72ch}
-.why-img{position:relative;margin:0;min-height:100%;overflow:hidden;background:#15161a}
-.why-img img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.05)}
-.why-img.ph img{display:none}
-.why-img.ph::before{content:"";position:absolute;inset:0;background:linear-gradient(165deg,#2a2d35,#0D0E11 75%)}
-.why-img.ph::after{content:"";position:absolute;left:8%;right:8%;bottom:0;height:72%;background:#1b1d23;clip-path:polygon(50% 0%,100% 100%,0% 100%);opacity:.92}
-@media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}.why-img{min-height:320px}}
+.why-img{position:relative;margin:0;min-height:100%;overflow:hidden;background:radial-gradient(90% 90% at 30% 20%,#14151c,#0B0C10 70%)}
+.wia-svg{position:absolute;inset:0;width:100%;height:100%}
+.wia-path{stroke:rgba(255,255,255,.14);stroke-width:1.2;fill:none}
+.wia-box rect{fill:#191a22;stroke:#272934;stroke-width:1}
+.wia-box text{font:600 11px/1 "Inter",system-ui,sans-serif;fill:rgba(255,255,255,.8);text-anchor:middle}
+.wia-box .wia-sub{font:500 8.5px/1 "Inter",system-ui,sans-serif;fill:rgba(255,255,255,.4)}
+.wia-box-r rect{fill:#15161d}
+.wia-core{fill:#1b2550;stroke:#9FB4FF;stroke-width:1.6}
+.wia-core-t1{font:700 15px/1 "Inter",system-ui,sans-serif;fill:#fff;text-anchor:middle}
+.wia-core-t2{font:700 10px/1 "Inter",system-ui,sans-serif;fill:#9FB4FF;text-anchor:middle;letter-spacing:.08em}
+.wia-core-t3{font:500 9px/1 "Inter",system-ui,sans-serif;fill:rgba(255,255,255,.45);text-anchor:middle}
+.wia-dot{fill:#9FB4FF}
+.wia-dot-b{fill:#fff}
+@media (prefers-reduced-motion:reduce){.wia-dot{display:none}}
+@media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}.why-img{min-height:420px}}
 .why-i{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:24px;padding:0 0 clamp(28px,3.2vw,40px);cursor:default}
 .why-i::before{content:"";position:absolute;left:27px;top:56px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
 .why-i:last-child{padding-bottom:0}
