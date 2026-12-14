@@ -73,8 +73,8 @@ padding:8px max(var(--gut),env(safe-area-inset-right,0px)) calc(32px + env(safe-
 @media (max-width:980px){.nav{display:none}.burger{display:inline-flex}}
 @media (min-width:981px){.drawer{display:none!important}}
 html.locked body{overflow:hidden}
-.sec{border-bottom:1px solid var(--line);padding-block:clamp(64px,9vw,120px)}
-.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center;padding-block:clamp(56px,8vw,112px) clamp(56px,7vw,96px);border-bottom:1px solid var(--line)}
+.sec{border-bottom:1px solid var(--line);padding-block:clamp(40px,6vw,80px)}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(36px,5.5vw,72px) clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
 .hero h1{margin:18px 0 0;max-width:16ch;font-size:clamp(28px,3.2vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.2;text-wrap:balance}
 .hero h1 .w{display:inline-block;animation:rise .8s var(--ease) both;animation-delay:calc(.25s + var(--i)*.055s)}
 .hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.03em;color:var(--aub)}
@@ -148,7 +148,7 @@ html.locked body{overflow:hidden}
 .bk .so b{font-weight:500;font-size:13.5px;line-height:1.2}
 .bk .so>i{align-self:flex-start;font-style:normal;font-size:10px;background:var(--aub);color:#fff;border-radius:0;padding:3px 9px}
 @media (max-height:920px) and (min-width:861px){.k{margin-bottom:6px}}
-@media (max-width:860px),(max-height:620px){.services{height:auto;padding-block:90px 70px}}
+@media (max-width:860px),(max-height:620px){.services{height:auto;padding-block:56px 44px}}
 @keyframes blink{50%{opacity:.2}}
 @keyframes row{0%{opacity:0;transform:translateY(6px)}6%,90%{opacity:1;transform:none}97%,100%{opacity:0}}
 @keyframes bar{0%,5%{transform:scaleX(0)}15%,100%{transform:scaleX(var(--f))}}
@@ -391,19 +391,19 @@ h1 em,h2 em,h3 em,.d4-cap h3 em,.nf-head em,.about blockquote em{font-family:var
 .ap-card.on .line{color:var(--ink)!important}
 :root{--gut:max(24px,6vw);--measure:1240px}
 .wrap{padding-left:max(var(--gut),calc((100vw - var(--measure))/2),env(safe-area-inset-left,0px))!important;padding-right:max(var(--gut),calc((100vw - var(--measure))/2),env(safe-area-inset-right,0px))!important}
-.sec{padding-block:clamp(110px,13vw,200px)!important;border-bottom:0!important}
+.sec{padding-block:clamp(56px,7vw,96px)!important;border-bottom:0!important}
 .d4-cap p{line-height:1.75!important}
 body{line-height:1.6}
 .services,.approach,#work{border-bottom:0!important}
 #work{border-top:0!important}
-.nf{padding-top:clamp(96px,11vw,170px)!important}
-.nf-rule{margin-top:clamp(64px,7vw,110px)!important}
-@media (max-width:760px){.sec{padding-block:96px!important}}
-:root{--sgap:clamp(110px,11vw,170px)}
+.nf{padding-top:clamp(48px,6vw,88px)!important}
+.nf-rule{margin-top:clamp(32px,4vw,56px)!important}
+@media (max-width:760px){.sec{padding-block:56px!important}}
+:root{--sgap:clamp(48px,5.5vw,84px)}
 main>section{margin:0!important}
 .sec{padding-block:0!important}
 main>section+section,main>section~footer,main+footer,footer.nf{margin-top:var(--sgap)!important}
-@media (max-width:760px){:root{--sgap:88px}}
+@media (max-width:760px){:root{--sgap:48px}}
 :root{--hh:68px}
 .site-head{background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
 .site-head.scrolled{border-bottom-color:var(--line);background:rgba(255,255,255,.9)}
@@ -614,7 +614,7 @@ h1 em,h2 em,h3 em{color:var(--aub)!important;font-style:normal!important;font-we
 .nf-soc2 a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;color:#fff;transition:background .25s,border-color .25s}
 .nf-soc2 a svg{width:19px;height:19px}
 .nf-soc2 a:hover{background:#244BDB;border-color:#244BDB}
-.nf{padding-top:clamp(56px,6vw,96px)!important}
+.nf{padding-top:clamp(40px,4.5vw,64px)!important}
 .nf-top{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:clamp(36px,4vw,56px)!important}
 .nf-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap}
 .nf-head .nf-cta{margin-top:0!important}
