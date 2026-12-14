@@ -2374,14 +2374,36 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
     </ol>
     <a class="why-cta" href="/where-you-stand#ws-finder">
       <div class="why-cta-visual" aria-hidden="true">
-        <span class="wcv-ring wcv-ring-1"></span>
-        <span class="wcv-ring wcv-ring-2"></span>
-        <span class="wcv-ring wcv-ring-3"></span>
-        <span class="wcv-node wcv-node-1"></span>
-        <span class="wcv-node wcv-node-2"></span>
-        <span class="wcv-node wcv-node-3"></span>
-        <span class="wcv-node wcv-node-4"></span>
-        <span class="wcv-core"><b>92<i>%</i></b><small>Avg. clarity score</small></span>
+        <svg class="wcv-svg" viewBox="0 0 420 240" fill="none">
+          <path class="wcv-path" d="M60 34 C150 34 140 100 196 112"/>
+          <path class="wcv-path" d="M60 84 C150 84 140 104 196 118"/>
+          <path class="wcv-path" d="M60 156 C150 156 140 128 196 122"/>
+          <path class="wcv-path" d="M60 206 C150 206 140 134 196 128"/>
+          <path class="wcv-path" d="M268 120 C310 120 310 60 360 52"/>
+          <path class="wcv-path" d="M268 123 C310 123 310 120 360 120"/>
+          <path class="wcv-path" d="M268 126 C310 126 310 188 360 196"/>
+          <g class="wcv-in">
+            <rect x="12" y="20" width="96" height="28" rx="6"/><text x="60" y="38">Strategy</text>
+            <rect x="12" y="70" width="96" height="28" rx="6"/><text x="60" y="88">Technology</text>
+            <rect x="12" y="142" width="96" height="28" rx="6"/><text x="60" y="160">Automation</text>
+            <rect x="12" y="192" width="96" height="28" rx="6"/><text x="60" y="210">Marketing</text>
+          </g>
+          <rect class="wcv-core-r" x="196" y="96" width="72" height="54" rx="8"/>
+          <text class="wcv-core-t1" x="232" y="117">MG</text>
+          <text class="wcv-core-t2" x="232" y="133">CORE</text>
+          <g class="wcv-out">
+            <rect x="360" y="38" width="48" height="28" rx="6"/><text x="384" y="56">Clarity</text>
+            <rect x="360" y="106" width="48" height="28" rx="6"/><text x="384" y="124">Growth</text>
+            <rect x="360" y="182" width="48" height="28" rx="6"/><text x="384" y="200">Results</text>
+          </g>
+          <circle class="wcv-dot" r="3"><animateMotion dur="3.6s" repeatCount="indefinite" path="M60 34 C150 34 140 100 196 112"/></circle>
+          <circle class="wcv-dot" r="3"><animateMotion dur="4.2s" begin="0.5s" repeatCount="indefinite" path="M60 84 C150 84 140 104 196 118"/></circle>
+          <circle class="wcv-dot" r="3"><animateMotion dur="3.8s" begin="1s" repeatCount="indefinite" path="M60 156 C150 156 140 128 196 122"/></circle>
+          <circle class="wcv-dot" r="3"><animateMotion dur="4.4s" begin="1.6s" repeatCount="indefinite" path="M60 206 C150 206 140 134 196 128"/></circle>
+          <circle class="wcv-dot wcv-dot-b" r="3"><animateMotion dur="3.2s" begin="0.3s" repeatCount="indefinite" path="M268 120 C310 120 310 60 360 52"/></circle>
+          <circle class="wcv-dot wcv-dot-b" r="3"><animateMotion dur="2.8s" begin="0.9s" repeatCount="indefinite" path="M268 123 C310 123 310 120 360 120"/></circle>
+          <circle class="wcv-dot wcv-dot-b" r="3"><animateMotion dur="3.5s" begin="1.4s" repeatCount="indefinite" path="M268 126 C310 126 310 188 360 196"/></circle>
+        </svg>
       </div>
       <span class="why-cta-k">MG Business Assessment</span>
       <h3>See exactly where your business stands.</h3>
@@ -2395,7 +2417,7 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-head{display:block;margin-bottom:clamp(24px,3.4vw,42px)}
 .why-head h2{margin:10px 0 0;font-size:clamp(28px,3vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1.1;max-width:46ch}
 .why-head h2 em{color:var(--aub)}
-.why-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.9fr);gap:clamp(32px,5vw,72px);align-items:start}
+.why-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
 .why-grid{list-style:none;margin:0;padding:0;max-width:72ch}
 .why-i{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:24px;padding:0 0 clamp(28px,3.2vw,40px);cursor:default}
 .why-i::before{content:"";position:absolute;left:27px;top:56px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
@@ -2412,23 +2434,17 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 @media (max-width:600px){.why-i{grid-template-columns:44px minmax(0,1fr);column-gap:16px}.why-n{width:44px;height:44px;font-size:12.5px}.why-i::before{left:21px;top:44px}}
 .why-cta{position:sticky;top:120px;display:flex;flex-direction:column;gap:10px;padding:clamp(28px,3vw,36px);background:#0D0E11;color:#fff;border:1px solid #1E2029;text-decoration:none;transition:transform .35s var(--ease,ease),box-shadow .35s ease;overflow:hidden}
 .why-cta:hover,.why-cta:focus-visible{transform:translateY(-4px);box-shadow:0 24px 48px -24px rgba(13,14,17,.45)}
-.why-cta-visual{position:relative;display:grid;place-items:center;height:clamp(180px,20vw,240px);margin:-4px -4px 8px;border-radius:14px;background:radial-gradient(60% 60% at 50% 45%,rgba(36,75,219,.22),transparent 72%)}
-.wcv-ring{position:absolute;border:1px solid rgba(159,180,255,.28);border-radius:50%;animation:wcv-pulse 4.5s ease-out infinite}
-.wcv-ring-1{width:64px;height:64px;animation-delay:0s}
-.wcv-ring-2{width:64px;height:64px;animation-delay:1.5s}
-.wcv-ring-3{width:64px;height:64px;animation-delay:3s}
-@keyframes wcv-pulse{0%{width:64px;height:64px;opacity:.7}100%{width:200px;height:200px;opacity:0}}
-.wcv-core{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:2px;width:112px;height:112px;border-radius:50%;background:#12131a;border:1px solid #262838;box-shadow:0 0 0 6px rgba(13,14,17,.9)}
-.wcv-core b{font-size:26px;font-weight:600;letter-spacing:-.03em;color:#fff;line-height:1}
-.wcv-core b i{font-style:normal;font-size:13px;color:#9FB4FF;margin-left:1px}
-.wcv-core small{font-size:9px;letter-spacing:.04em;color:rgba(255,255,255,.5);text-align:center;max-width:76px;line-height:1.3}
-.wcv-node{position:absolute;width:9px;height:9px;border-radius:50%;background:#9FB4FF;box-shadow:0 0 0 3px rgba(159,180,255,.18);animation:wcv-orbit 9s linear infinite}
-.wcv-node-1{top:14%;left:22%;animation-duration:7s}
-.wcv-node-2{top:20%;right:18%;animation-duration:8.5s;animation-direction:reverse}
-.wcv-node-3{bottom:16%;left:18%;animation-duration:10s;animation-direction:reverse}
-.wcv-node-4{bottom:12%;right:24%;animation-duration:6.5s}
-@keyframes wcv-orbit{0%{transform:translateY(0) scale(1);opacity:.85}50%{transform:translateY(-10px) scale(1.25);opacity:1}100%{transform:translateY(0) scale(1);opacity:.85}}
-@media (prefers-reduced-motion:reduce){.wcv-ring,.wcv-node{animation:none}}
+.why-cta-visual{position:relative;margin:-4px -4px 10px;padding:14px 6px 4px;border-radius:14px;background:radial-gradient(70% 70% at 50% 40%,rgba(36,75,219,.18),transparent 75%)}
+.wcv-svg{width:100%;height:auto;display:block;overflow:visible}
+.wcv-path{stroke:rgba(255,255,255,.14);stroke-width:1.2;fill:none}
+.wcv-in rect,.wcv-out rect{fill:#15161d;stroke:#262838;stroke-width:1}
+.wcv-in text,.wcv-out text{font:600 9px/1 "Inter",system-ui,sans-serif;fill:rgba(255,255,255,.72);text-anchor:middle;dominant-baseline:middle}
+.wcv-core-r{fill:#1b2550;stroke:#9FB4FF;stroke-width:1.4}
+.wcv-core-t1{font:700 13px/1 "Inter",system-ui,sans-serif;fill:#fff;text-anchor:middle}
+.wcv-core-t2{font:700 10px/1 "Inter",system-ui,sans-serif;fill:#9FB4FF;text-anchor:middle;letter-spacing:.08em}
+.wcv-dot{fill:#9FB4FF}
+.wcv-dot-b{fill:#fff}
+@media (prefers-reduced-motion:reduce){.wcv-dot{display:none}}
 .why-cta-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#9FB4FF}
 .why-cta h3{margin:4px 0 0;font-size:clamp(20px,1.8vw,24px);font-weight:600;letter-spacing:-.02em;line-height:1.25;color:#fff}
 .why-cta p{margin:0;font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.65)}
