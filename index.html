@@ -2365,10 +2365,10 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
     <div><span class="eyebrow">Why Meridian Gray</span><h2 id="whyH">One connected approach. Multiple capabilities. <em>A clearer direction for growth.</em></h2></div>
   </div>
   <ol class="why-grid">
-    <li class="why-i"><span class="why-n">01</span><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></li>
-    <li class="why-i"><span class="why-n">02</span><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></li>
-    <li class="why-i"><span class="why-n">03</span><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></li>
-    <li class="why-i"><span class="why-n">04</span><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></li>
+    <li class="why-i" tabindex="0"><span class="why-n">01</span><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></li>
+    <li class="why-i" tabindex="0"><span class="why-n">02</span><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></li>
+    <li class="why-i" tabindex="0"><span class="why-n">03</span><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></li>
+    <li class="why-i" tabindex="0"><span class="why-n">04</span><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></li>
   </ol>
   <div class="why-cta">
     <p>See exactly where your business stands.</p>
@@ -2381,11 +2381,18 @@ html body .wkick:not(#_),html body .wt-k:not(#_),html body #fit .eyebrow:not(#_)
 .why-head h2{margin:10px 0 0;font-size:clamp(28px,3vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1.1;max-width:46ch}
 .why-head h2 em{color:var(--aub)}
 .why-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
-.why-i{padding:26px clamp(16px,2vw,28px) 30px 0;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line);margin-right:clamp(16px,2vw,28px)}
+.why-i{position:relative;padding:26px clamp(16px,2vw,28px) 30px 0;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line);margin-right:clamp(16px,2vw,28px);cursor:default;transition:padding-left .35s var(--ease,ease)}
 .why-i:last-child{border-right:0;margin-right:0}
-.why-n{font-size:13px;letter-spacing:.18em;color:var(--aub);font-weight:500}
-.why-i h3{margin:0;font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
-.why-i p{margin:0;font-size:13.1px;line-height:1.6;color:var(--mute)}
+.why-i:focus-visible{outline:2px solid var(--aub);outline-offset:4px}
+.why-i::before{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--aub);transition:width .4s var(--ease,ease)}
+.why-i:hover::before,.why-i:focus-within::before{width:calc(100% - clamp(16px,2vw,28px))}
+.why-n{display:inline-block;font-size:13px;letter-spacing:.18em;color:var(--mute);font-weight:500;transition:color .3s ease,transform .3s ease}
+.why-i:hover .why-n,.why-i:focus-within .why-n{color:var(--aub);transform:scale(1.35) translateY(-2px);transform-origin:left center}
+.why-i h3{margin:0;font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.25;transition:transform .35s var(--ease,ease)}
+.why-i:hover h3,.why-i:focus-within h3{transform:translateX(4px)}
+.why-i p{margin:0;font-size:13.1px;line-height:1.6;color:var(--mute);opacity:.55;transition:opacity .35s ease}
+.why-i:hover p,.why-i:focus-within p{opacity:1}
+@media (hover:none){.why-i p{opacity:1}.why-n{color:var(--aub)}}
 .why-cta{margin-top:clamp(32px,4vw,56px);padding:clamp(22px,3vw,32px) clamp(22px,3vw,36px);background:#F4F5F8;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .why-cta p{margin:0;font-size:clamp(18px,1.6vw,22px);font-weight:600;letter-spacing:-.02em}
 @media (max-width:1000px){.why-head{grid-template-columns:minmax(0,1fr)}.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.why-i:nth-child(2){border-right:0;margin-right:0}.why-i:nth-child(n+3){border-top:1px solid var(--line)}}
