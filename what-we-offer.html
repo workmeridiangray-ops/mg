@@ -1694,20 +1694,20 @@ html body .sva-r .sva-list li{flex:1 1 0;align-items:center}
 #sv-integrated .igo{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);gap:clamp(24px,3vw,48px);align-items:center}
 #sv-integrated .igo-h{margin-top:14px}
 html body #sv-integrated .igo-p{margin-top:22px;max-width:34ch;font-size:clamp(15px,1.2vw,18px)!important;line-height:1.6!important;text-align:left!important}
-#sv-integrated .igo-stage{position:relative;aspect-ratio:1.45/1;min-height:440px}
+#sv-integrated .igo-stage{position:relative;height:clamp(560px,42vw,620px)}
 #sv-integrated .igo-glow{position:absolute;inset:-6% -4%;border-radius:50%;background:radial-gradient(closest-side,rgba(36,75,219,.10),rgba(36,75,219,.04) 60%,transparent 75%);pointer-events:none}
-#sv-integrated .igo-ring{position:absolute;left:10%;right:10%;top:13%;bottom:8%;border-radius:50%;border:2px solid rgba(36,75,219,.45);box-shadow:0 0 0 18px rgba(36,75,219,.03),0 0 0 46px rgba(36,75,219,.025)}
+#sv-integrated .igo-ring{position:absolute;left:9%;right:9%;top:12%;bottom:9%;border-radius:50%;border:2px solid rgba(36,75,219,.45);box-shadow:0 0 0 18px rgba(36,75,219,.03),0 0 0 46px rgba(36,75,219,.025)}
 #sv-integrated .igo-ring i{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--aub,#244BDB);box-shadow:0 0 0 4px rgba(36,75,219,.18)}
 #sv-integrated .igo-ring .d1{left:11%;top:12%}#sv-integrated .igo-ring .d2{right:11%;top:12%}#sv-integrated .igo-ring .d3{left:calc(50% - 6px);bottom:-7px}
-#sv-integrated .igo-orb{position:absolute;left:50%;top:53%;width:clamp(150px,13vw,200px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at 34% 28%,#7f9bff 0%,#3d63f0 30%,#244BDB 58%,#1a35a6 100%);box-shadow:0 0 0 14px rgba(36,75,219,.07),0 0 70px rgba(36,75,219,.45),inset 0 -10px 30px rgba(10,20,80,.25);animation:igoPulse 4.5s ease-in-out infinite}
-#sv-integrated .igo-orb b{position:relative;z-index:1;color:#fff;font-size:clamp(15px,1.35vw,19px);font-weight:500;line-height:1.3;letter-spacing:-.01em}
-#sv-integrated .igo-orbit{position:absolute;left:-28%;right:-28%;top:32%;bottom:32%;border:1.5px solid rgba(110,140,255,.55);border-radius:50%;transform:rotate(-14deg);pointer-events:none}
+#sv-integrated .igo-orb{position:absolute;z-index:1;left:50%;top:47%;width:clamp(140px,11vw,176px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at 34% 28%,#7f9bff 0%,#3d63f0 30%,#244BDB 58%,#1a35a6 100%);box-shadow:0 0 0 14px rgba(36,75,219,.07),0 0 70px rgba(36,75,219,.45),inset 0 -10px 30px rgba(10,20,80,.25);animation:igoPulse 4.5s ease-in-out infinite}
+#sv-integrated .igo-orb b{position:relative;z-index:1;color:#fff;font-size:clamp(14px,1.15vw,17px);font-weight:500;line-height:1.3;letter-spacing:-.01em}
+#sv-integrated .igo-orbit{position:absolute;z-index:0;left:-20%;right:-20%;top:80%;bottom:-4%;border:1.5px solid rgba(140,165,255,.55);border-radius:50%;transform:rotate(-6deg);pointer-events:none}
 @keyframes igoPulse{0%,100%{box-shadow:0 0 0 14px rgba(36,75,219,.07),0 0 60px rgba(36,75,219,.4),inset 0 -10px 30px rgba(10,20,80,.25)}50%{box-shadow:0 0 0 22px rgba(36,75,219,.05),0 0 90px rgba(36,75,219,.5),inset 0 -10px 30px rgba(10,20,80,.25)}}
 #sv-integrated .igo-cards{list-style:none;margin:0;padding:0}
-#sv-integrated .igo-c{position:absolute;z-index:2;display:flex;gap:16px;align-items:flex-start;width:min(46%,330px);padding:20px 22px;background:#fff;border:1px solid rgba(36,75,219,.08);border-radius:22px;box-shadow:0 18px 40px rgba(36,75,219,.12),0 2px 6px rgba(17,17,17,.04)}
+#sv-integrated .igo-c{position:absolute;z-index:2;display:flex;gap:16px;align-items:flex-start;width:min(42%,330px);padding:20px 22px;background:#fff;border:1px solid rgba(36,75,219,.08);border-radius:22px;box-shadow:0 18px 40px rgba(36,75,219,.12),0 2px 6px rgba(17,17,17,.04)}
 #sv-integrated .igo-c.c1{left:50%;top:0;transform:translateX(-50%)}
-#sv-integrated .igo-c.c2{left:0;top:58%}
-#sv-integrated .igo-c.c3{right:0;top:58%}
+#sv-integrated .igo-c.c2{left:0;bottom:0}
+#sv-integrated .igo-c.c3{right:0;bottom:0}
 #sv-integrated .igo-i{flex:none;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;color:var(--aub,#244BDB);background:linear-gradient(180deg,#fff,#EEF2FD);box-shadow:0 6px 14px rgba(36,75,219,.12)}
 #sv-integrated .igo-i svg{width:26px;height:26px}
 #sv-integrated .igo-n{display:block;font-size:13.5px;font-weight:500;color:var(--aub,#244BDB)}
@@ -1728,8 +1728,9 @@ html body #sv-integrated .igo-p{margin-top:22px;max-width:34ch;font-size:clamp(1
 #sv-integrated .igo-stage{aspect-ratio:auto;min-height:0;display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:8px}
 #sv-integrated .igo-glow,#sv-integrated .igo-ring{display:none}
 #sv-integrated .igo-orb{position:relative;left:auto;top:auto;transform:none;width:160px;margin:18px 0 22px}
+#sv-integrated .igo-stage{height:auto}
 #sv-integrated .igo-cards{width:100%;display:grid;gap:12px}
-#sv-integrated .igo-c{position:relative;left:auto!important;right:auto!important;top:auto!important;transform:none!important;width:100%;border-radius:18px;padding:18px}
+#sv-integrated .igo-c{position:relative;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;width:100%;border-radius:18px;padding:18px}
 #sv-integrated .igo-res{grid-template-columns:minmax(0,1fr);gap:16px;border-radius:18px}
 #sv-integrated .igo-res-h{padding:0 0 14px;border-right:0;border-bottom:1px solid rgba(36,75,219,.3)}
 #sv-integrated .igo-res ul{grid-template-columns:minmax(0,1fr);gap:12px}
