@@ -22,6 +22,9 @@
 		// ever needed again, belong in the Cloudflare dashboard -- never in this repo.
 		"GATE_ENABLED": "false"
 	},
+	// Needed by `npx wrangler preview`, which Workers Builds runs for non-main
+	// branches. Empty on purpose: assets and settings above still apply.
+	"previews": {},
 	"assets": {
 		"directory": ".",
 		"binding": "ASSETS",
