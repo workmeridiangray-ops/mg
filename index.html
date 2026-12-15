@@ -3332,7 +3332,7 @@ const ARW='<svg viewBox="0 0 10 9" aria-hidden="true"><path d="M5.47372 8.652V6.
 function wbtnHTML(label){return`<span class="ul" aria-hidden="true"></span><span class="ar l" aria-hidden="true">${ARW}</span><span class="wd" aria-hidden="true">${[...label].map((c,i)=>`<span style="--i:${i}">${c===' '?' ':c}</span>`).join('')}</span><span class="ar r" aria-hidden="true">${ARW}</span>`}
 const W_AC=['#244BDB','#0E9F6E','#E8590C','#7C3AED','#0891B2','#DB2777','#B45309','#DC2626'];
 function wFrame(c,i){const a=W_AC[i%W_AC.length],u=(c.title||'').toLowerCase().replace(/[^a-z0-9]+/g,'')+'.app';
-  const body=c.img?`<img class="wcover" src="${c.img}" alt="" width="1600" height="840" loading="lazy" decoding="async">`:`<div class="mk" style="--a:${a}"><div class="sd"><i></i><i></i><i></i><i></i><i></i></div><div class="mn"><div class="kp"><i></i><i></i><i></i></div><div class="ch">${[45,70,52,86,64,92,74].map(h=>`<i style="height:${h}%"></i>`).join('')}</div></div></div>`;
+  const body=c.img?`<img class="wcover" src="${c.img}" alt="${(c.title||'')+' — case study website screenshot'}" width="1600" height="840" loading="lazy" decoding="async">`:`<div class="mk" style="--a:${a}"><div class="sd"><i></i><i></i><i></i><i></i><i></i></div><div class="mn"><div class="kp"><i></i><i></i><i></i></div><div class="ch">${[45,70,52,86,64,92,74].map(h=>`<i style="height:${h}%"></i>`).join('')}</div></div></div>`;
   return`<div class="wfr" aria-hidden="true"><div class="wtb"><em></em><em></em><em></em><b>${u}</b></div>${body}</div>`}
 function chainSvg(ch,seed){
   const w=670,h=460,n=ch.length,pts=ch.map((c,i)=>[120+i*(w-240)/(n-1),210+Math.sin(i*1.7+seed)*58]);
@@ -3979,6 +3979,37 @@ html body .cl-grid .cl-open{padding:7px 11px!important;font-size:11px!important}
 @media (min-width:1101px){html body .cl-grid{margin-right:auto!important}}
 @media (max-width:1024px){html body .cl-grid>li{height:160px!important}}
 @media (max-width:640px){html body .cl-grid>li{height:150px!important}html body .cl-grid .cl-f,html body .cl-grid .cl-b{padding:14px 14px 12px!important}html body .cl-grid .cl-name{font-size:18px!important}html body .cl-grid .cl-more{font-size:11.5px!important}html body .cl-grid .cl-more svg{width:24px!important;height:24px!important;padding:7px!important}}
+</style>
+<style id="audit-fixes">
+/* 1. testimonial card aligned to page gutter */
+html body #testimonials .cq{margin-left:0!important;margin-right:0!important;max-width:100%!important;box-sizing:border-box}
+/* 2. testimonial quote in brand font */
+html body #testimonials .cq-body p{font-family:var(--sans,'Plus Jakarta Sans',sans-serif)!important;font-style:normal!important;font-size:clamp(15px,1.15vw,17px)!important;line-height:1.75!important;color:var(--ink)!important}
+/* 4. hidden cost aligned to gutter */
+html body #hidden-cost.bk{padding-left:0!important;padding-right:0!important}
+/* 3. consistent section rhythm */
+html body #sectors .sx-head{margin-bottom:0!important;padding-bottom:clamp(24px,2.6vw,36px)!important}
+html body #offerings.wd{padding-bottom:clamp(40px,4.4vw,64px)!important}
+html body main>#work,html body main>#clients,html body main>#testimonials,html body main>#why{margin-top:clamp(56px,6.6vw,96px)!important}
+html body main>#system{margin-top:0!important}
+@media (min-width:861px){html body main>#offerings{margin-top:0!important}}
+/* 5. body text scale: 12 caption / 13.5 card / 14 body / 16 lead */
+html body #hero .hs-note{font-size:12px!important}
+html body #hero .hs-lead{font-size:13.5px!important;line-height:1.6!important}
+html body #offerings .wd-face p,html body #how .ap-card .line,html body #system .xdesc,html body #sectors .sec-card p,html body #fit .fk2-fix p,html body #fit .fk2-note{font-size:13.5px!important;line-height:1.6!important}
+html body #offerings .wd-lead,html body #system .xoc{font-size:16px!important;line-height:1.65!important}
+/* 6. clients strip: solid dividers, tablet layout, hover */
+html body .cw-grid{gap:0!important}
+html body .cw-card{box-shadow:inset -1px 0 0 #DCDFE6,inset 1px 0 0 #DCDFE6;transition:background .3s ease}
+html body .cw-card .cw-num{transition:color .3s ease}
+html body .cw-card:hover{background:#F7F8FA}
+html body .cw-card:hover .cw-num{color:rgba(36,75,219,.18)}
+@media (max-width:1100px) and (min-width:701px){html body .cw-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}html body .cw-card{grid-column:span 2}html body .cw-card:nth-child(n+4){grid-column:span 3;border-top:1px solid #DCDFE6}}
+@media (max-width:700px){html body .cw-card{border-bottom:1px solid #DCDFE6}html body .cw-card:last-child{border-bottom:0}}
+/* 7. sector cards hover lift */
+html body #sectors .sec-card{transition:background .3s,transform .3s ease,box-shadow .3s ease}
+html body #sectors .sec-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(17,17,17,.25)}
+@media (prefers-reduced-motion:reduce){html body #sectors .sec-card:hover{transform:none}}
 </style>
 </body>
 </html>
