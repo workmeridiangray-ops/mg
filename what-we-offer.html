@@ -1574,7 +1574,42 @@ html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not
 <main id="main" class="ab sv svc">
 
 <!-- ===== HERO ===== -->
+<style id="pb-blue-css">
+html body #sv-top.pb{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding-top:clamp(32px,4vw,64px)!important;min-height:calc(100svh - var(--hh,69px))!important;padding-bottom:clamp(40px,5vw,80px)!important;margin-top:0!important;overflow:hidden}
+html body #sv-top .pb-in{position:relative;z-index:2;width:100%}
+html body #sv-top .pb-grid{display:block!important}
+html body #sv-top .pb-card{max-width:calc(50% - clamp(32px,4vw,72px))!important;width:auto!important}
+html body #sv-top .pb-crumb{position:static;max-width:calc(50% - clamp(32px,4vw,72px));margin-bottom:clamp(20px,3vh,36px)!important}
+html body #sv-top .pb-blue{position:absolute;top:0;bottom:0;left:50%;right:0;z-index:1;overflow:hidden;background:linear-gradient(135deg,#2A55F2 0%,#1C3FD6 40%,#122C9E 75%,#0B1C6B 100%)}
+html body #sv-top .pbb-art{position:absolute;inset:0;width:100%;height:100%}
+html body #sv-top .pbb-orbit{transform-origin:430px 420px;animation:pbbSpin 60s linear infinite}
+@keyframes pbbSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){html body #sv-top .pbb-orbit{animation:none}}
+@media (max-width:900px){html body #sv-top.pb{min-height:0!important;display:flex;padding-bottom:0!important}html body #sv-top .pb-blue{order:2}html body #sv-top .pb-crumb{max-width:none}
+html body #sv-top .pb-card{max-width:none!important}html body #sv-top .pb-crumb{position:static}
+html body #sv-top .pb-blue{position:relative;left:auto;height:clamp(240px,60vw,380px);margin-top:clamp(32px,6vw,48px)}}
+</style>
 <section class="pb" id="sv-top" aria-labelledby="svH">
+  <div class="pb-blue" aria-hidden="true"><svg class="pbb-art" viewBox="0 0 900 800" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="pbG1" cx="30%" cy="25%" r="70%"><stop offset="0" stop-color="#5B7CFF" stop-opacity=".55"/><stop offset="1" stop-color="#5B7CFF" stop-opacity="0"/></radialGradient>
+        <radialGradient id="pbG2" cx="80%" cy="85%" r="60%"><stop offset="0" stop-color="#0A1758" stop-opacity=".9"/><stop offset="1" stop-color="#0A1758" stop-opacity="0"/></radialGradient>
+        <pattern id="pbGrid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern>
+      </defs>
+      <rect width="900" height="800" fill="url(#pbGrid)"/>
+      <rect width="900" height="800" fill="url(#pbG1)"/>
+      <rect width="900" height="800" fill="url(#pbG2)"/>
+      <g fill="none" stroke="#fff">
+        <circle cx="430" cy="420" r="120" stroke-opacity=".22"/>
+        <circle cx="430" cy="420" r="200" stroke-opacity=".16"/>
+        <circle cx="430" cy="420" r="290" stroke-opacity=".11"/>
+        <circle cx="430" cy="420" r="390" stroke-opacity=".07"/>
+        <circle cx="430" cy="420" r="500" stroke-opacity=".05"/>
+      </g>
+      <g class="pbb-orbit"><circle cx="430" cy="220" r="5" fill="#fff"/><circle cx="630" cy="420" r="4" fill="#BFD0FF"/><circle cx="430" cy="710" r="4" fill="#fff" fill-opacity=".8"/><circle cx="140" cy="420" r="5" fill="#BFD0FF"/></g>
+      <rect x="380" y="370" width="100" height="100" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".5"/>
+      <text x="430" y="428" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="26" letter-spacing="-.5">MG</text>
+    </svg></div>
   
   <div class="pb-in wrap">
     <nav class="pb-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">MG Business Solutions</span></nav>
@@ -1586,7 +1621,7 @@ html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not
       <p class="pb-ask">Let&rsquo;s understand what your business needs.</p>
       
       <div class="pb-btns"><a class="pb-cta" href="/where-to-find-us"><span>Discuss Your Business</span><i aria-hidden="true">↗</i></a><a class="pb-cta2" href="#sv-offerings"><span>Explore Our Offerings</span><i aria-hidden="true">↓</i></a></div>
-    </div><svg class="pb-map" viewBox="50 85 1040 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><text class="h" x="70" y="108">WHAT WE DO</text><text class="h" x="440" y="108">ONE ACCOUNTABLE ENGAGEMENT</text><text class="h" x="810" y="108">WHAT CHANGES</text><path class="l" d="M330,182.0 C515,182.0 515,242.0 440,242.0"/><path class="l" d="M330,182.0 C515,182.0 515,372.0 440,372.0"/><path class="l" d="M330,182.0 C515,182.0 515,502.0 440,502.0"/><path class="l" d="M330,282.0 C515,282.0 515,242.0 440,242.0"/><path class="l" d="M330,282.0 C515,282.0 515,372.0 440,372.0"/><path class="l" d="M330,282.0 C515,282.0 515,502.0 440,502.0"/><path class="l" d="M330,382.0 C515,382.0 515,242.0 440,242.0"/><path class="l" d="M330,382.0 C515,382.0 515,372.0 440,372.0"/><path class="l" d="M330,382.0 C515,382.0 515,502.0 440,502.0"/><path class="l" d="M330,482.0 C515,482.0 515,242.0 440,242.0"/><path class="l" d="M330,482.0 C515,482.0 515,372.0 440,372.0"/><path class="l" d="M330,482.0 C515,482.0 515,502.0 440,502.0"/><path class="l" d="M330,582.0 C515,582.0 515,242.0 440,242.0"/><path class="l" d="M330,582.0 C515,582.0 515,372.0 440,372.0"/><path class="l" d="M330,582.0 C515,582.0 515,502.0 440,502.0"/><path class="l" d="M700,242.0 C885,242.0 885,232.0 810,232.0"/><path class="l" d="M700,242.0 C885,242.0 885,362.0 810,362.0"/><path class="l" d="M700,242.0 C885,242.0 885,492.0 810,492.0"/><path class="l" d="M700,372.0 C885,372.0 885,232.0 810,232.0"/><path class="l" d="M700,372.0 C885,372.0 885,362.0 810,362.0"/><path class="l" d="M700,372.0 C885,372.0 885,492.0 810,492.0"/><path class="l" d="M700,502.0 C885,502.0 885,232.0 810,232.0"/><path class="l" d="M700,502.0 C885,502.0 885,362.0 810,362.0"/><path class="l" d="M700,502.0 C885,502.0 885,492.0 810,492.0"/><g><rect class="b" x="70" y="150" width="260" height="64"/><circle class="d on" cx="84" cy="172" r="3.5"/><text class="t" x="98" y="176">Research</text><text class="m" x="98" y="197">Understand before you build.</text></g><g><rect class="b" x="70" y="250" width="260" height="64"/><circle class="d on" cx="84" cy="272" r="3.5"/><text class="t" x="98" y="276">Design</text><text class="m" x="98" y="297">Turn insight into experience.</text></g><g><rect class="b" x="70" y="350" width="260" height="64"/><circle class="d on" cx="84" cy="372" r="3.5"/><text class="t" x="98" y="376">Develop</text><text class="m" x="98" y="397">Turn ideas into working solutions.</text></g><g><rect class="b" x="70" y="450" width="260" height="64"/><circle class="d on" cx="84" cy="472" r="3.5"/><text class="t" x="98" y="476">Automate</text><text class="m" x="98" y="497">Make processes work smarter.</text></g><g><rect class="b" x="70" y="550" width="260" height="64"/><circle class="d on" cx="84" cy="572" r="3.5"/><text class="t" x="98" y="576">Market</text><text class="m" x="98" y="597">Be found by the right customers.</text></g><g><rect class="b" x="440" y="210" width="260" height="64"/><circle class="d on" cx="454" cy="232" r="3.5"/><text class="t" x="468" y="236">Business thinking</text><text class="m" x="468" y="257">Start from how the business runs</text></g><g><rect class="b" x="440" y="340" width="260" height="64"/><circle class="d on" cx="454" cy="362" r="3.5"/><text class="t" x="468" y="366">Creative direction</text><text class="m" x="468" y="387">Brand, website, experience</text></g><g><rect class="b" x="440" y="470" width="260" height="64"/><circle class="d on" cx="454" cy="492" r="3.5"/><text class="t" x="468" y="496">Technology</text><text class="m" x="468" y="517">Systems that connect the steps</text></g><g><rect class="b" x="810" y="200" width="260" height="64"/><circle class="d on" cx="824" cy="222" r="3.5"/><text class="t" x="838" y="226">Customers find you</text><text class="m" x="838" y="247">Search, content, growth</text></g><g><rect class="b" x="810" y="330" width="260" height="64"/><circle class="d on" cx="824" cy="352" r="3.5"/><text class="t" x="838" y="356">Work flows between teams</text><text class="m" x="838" y="377">No re-keying, no chasing</text></g><g><rect class="b" x="810" y="460" width="260" height="64"/><circle class="d on" cx="824" cy="482" r="3.5"/><text class="t" x="838" y="486">One record, every step</text><text class="m" x="838" y="507">Enquiry to invoice, connected</text></g></svg></div>
+    </div></div>
   </div>
 </section>
 
