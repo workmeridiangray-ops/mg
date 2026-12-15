@@ -2654,7 +2654,7 @@ var h=document.getElementById('jrH'),tr=document.getElementById('jrTrack'),hb=do
 function build(){var mr=map.getBoundingClientRect();var pts=[];
  stops.forEach(function(s){var r=s.getBoundingClientRect();if(!r.width)return;var x=r.left+r.width/2-mr.left,y=r.top+r.height/2-mr.top,c=s.closest('.jr-ch');pts.push([x,y]);
   if(c){var cr=c.getBoundingClientRect();pts.push([x,cr.bottom-mr.top-40])}});
- svg.setAttribute('viewBox','0 0 '+mr.width+' '+mr.height);var d='M'+pts[0][0]+' '+(pts[0][1]-50)+' L'+pts[0][0]+' '+pts[0][1];
+ if(!pts.length)return;svg.setAttribute('viewBox','0 0 '+mr.width+' '+mr.height);var d='M'+pts[0][0]+' '+(pts[0][1]-50)+' L'+pts[0][0]+' '+pts[0][1];
  for(var i=1;i<pts.length;i++){var a=pts[i-1],b=pts[i];if(Math.abs(a[0]-b[0])<2){d+=' L'+b[0]+' '+b[1]}else{var my=((a[1]+40)+(b[1]-39))/2,r=Math.min(26,Math.abs(b[0]-a[0])/2,(my-a[1])/1.2),sx=b[0]>a[0]?1:-1;d+=' L'+a[0]+' '+(my-r)+' Q'+a[0]+' '+my+' '+(a[0]+sx*r)+' '+my+' L'+(b[0]-sx*r)+' '+my+' Q'+b[0]+' '+my+' '+b[0]+' '+(my+r)+' L'+b[0]+' '+b[1]}}
  base.setAttribute('d',d);done.setAttribute('d',d);L=done.getTotalLength();}
 function count(c){var to=parseFloat(c.dataset.to),dec=(c.dataset.to.split('.')[1]||'').length,t0=null;function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1300),v=to*(1-Math.pow(1-k,3));c.textContent=c.dataset.pre+(dec?v.toFixed(dec):Math.round(v).toLocaleString('en-IN'))+c.dataset.suf;if(k<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
@@ -2739,5 +2739,20 @@ html body .jr h2:not(#_) em:not(#_):not(.x){font-size:inherit!important}html bod
 .jr-mini>p:first-of-type{padding-right:0!important}.jr-list:not(.flip) li{display:block!important;padding:10px 0!important}.jr-list:not(.flip) b{display:block;margin-bottom:3px}.jr-list.flip{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}@media (max-width:700px){.jr-list.flip{grid-auto-columns:150px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.jr-list.flip li{scroll-snap-align:start}}@media (min-width:701px){.jr-list.flip{grid-auto-columns:calc((100% - 48px)/5)!important;justify-content:start}}@media (min-width:901px){.jr-map .jr-wrap{width:auto!important;margin:0!important;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
 html body .jr-ch,html body .jr-ch.r{max-width:none!important}
 html body .jr-ch.wide .jr-col{width:100%!important}}@media (min-width:701px){html body .jr-list.flip{grid-auto-columns:200px!important}}html body .jr-slide .jr-year.jr-mg{color:#fff!important;opacity:1!important;font-size:clamp(18px,1.8vw,24px)!important;font-weight:600;letter-spacing:-.03em}.jr-year.jr-mg i{font-style:normal;color:#9DB0FF}</style>
-<script>(function(){document.querySelectorAll(".jr-list.flip").forEach(function(ol){var ls=[].slice.call(ol.children),k=-1,vis=false;ls.forEach(function(l){l.addEventListener("click",function(){l.classList.toggle("on")})});if("IntersectionObserver"in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(ol);setInterval(function(){if(!vis||matchMedia("(prefers-reduced-motion: reduce)").matches)return;ls.forEach(function(l){l.classList.remove("auto")});k=(k+1)%(ls.length+1);if(k<ls.length)ls[k].classList.add("auto")},2400)})})()</script></body>
+<script>(function(){document.querySelectorAll(".jr-list.flip").forEach(function(ol){var ls=[].slice.call(ol.children),k=-1,vis=false;ls.forEach(function(l){l.addEventListener("click",function(){l.classList.toggle("on")})});if("IntersectionObserver"in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(ol);setInterval(function(){if(!vis||matchMedia("(prefers-reduced-motion: reduce)").matches)return;ls.forEach(function(l){l.classList.remove("auto")});k=(k+1)%(ls.length+1);if(k<ls.length)ls[k].classList.add("auto")},2400)})})()</script><style id="jr-split">
+html body .jr-ch.wide .jr-list.flip{display:block!important;list-style:none!important;margin:18px 0 0!important;padding:0!important;border-top:1px solid #E2E4EA;counter-reset:jrn}
+html body .jr-ch.wide .jr-list.flip li{aspect-ratio:auto!important;perspective:none!important;cursor:default!important;display:grid!important;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start!important;padding:16px 0!important;margin:0!important;background:none!important;border:0!important;border-bottom:1px solid #E2E4EA!important;border-radius:0!important;counter-increment:jrn}
+html body .jr-ch.wide .jr-list.flip li::before{content:counter(jrn,decimal-leading-zero);font-size:12px;font-weight:700;letter-spacing:.04em;color:#244BDB;padding-top:4px;align-self:start}
+html body .jr-ch.wide .jr-list.flip .fl-in{transform:none!important;transition:none!important;height:auto!important;width:auto!important;transform-style:flat!important}
+html body .jr-ch.wide .jr-list.flip .fl-f,html body .jr-ch.wide .jr-list.flip .fl-b{position:static!important;inset:auto!important;display:block!important;padding:0!important;background:none!important;border:0!important;border-radius:0!important;transform:none!important;-webkit-backface-visibility:visible!important;backface-visibility:visible!important;text-align:left!important}
+html body .jr-ch.wide .jr-list.flip .fl-f b{display:block!important;color:#111!important;font-size:16px!important;font-weight:600!important;line-height:1.3!important;margin:0 0 4px!important;transition:color .25s}
+html body .jr-ch.wide .jr-list.flip .fl-b p{font-size:13.5px!important;line-height:1.6!important;color:#5B606B!important;margin:0!important;text-align:left!important}
+html body .jr-ch.wide .jr-list.flip li:hover .fl-f b,html body .jr-ch.wide .jr-list.flip li:focus-visible .fl-f b{color:#244BDB!important}
+@media (min-width:861px){
+html body .jr-ch.wide .jr-card{display:grid!important;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:clamp(32px,4.4vw,64px);align-items:start}
+html body .jr-ch.wide .jr-card>*{grid-column:1}
+html body .jr-ch.wide .jr-card>ol.jr-list{grid-column:2;grid-row:1/span 20;margin-top:0!important}
+}
+</style>
+</body>
 </html>
