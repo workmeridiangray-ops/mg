@@ -1729,11 +1729,10 @@ new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.3}).obse
 
 <!-- ===== CHAPTER 04 · INDUSTRY SOLUTIONS ===== -->
 <section class="dm" id="sv-connected" aria-labelledby="dmH">
+ <div class="dm-in dm-head"><p class="dm-ey">/ MG Connected Business</p><h2 id="dmH" class="dm-st" aria-label="When all your business departments work as one, nothing gets lost, nobody re-types, and every decision starts from the same truth."><span class="rw">When</span> <span class="rw">all</span> <span class="rw">your</span> <span class="rw">business</span> <span class="rw">departments</span> <span class="rw">work</span> <span class="rw">as</span> <span class="rw">one,</span> <span class="rw hl">nothing</span> <span class="rw hl">gets</span> <span class="rw hl">lost,</span> <span class="rw">nobody</span> <span class="rw">re-types,</span> <span class="rw">and</span> <span class="rw">every</span> <span class="rw">decision</span> <span class="rw">starts</span> <span class="rw">from</span> <span class="rw">the</span> <span class="rw">same</span> <span class="rw">truth.</span></h2></div>
  <div class="dm-in">
   <div class="dm-l">
-   <p class="dm-ey">/ MG Connected Business</p>
-   <h2 id="dmH">Every department.<span>One connected business.</span></h2>
-   <p class="dm-lead">Most organisations run on the same core departments. When each one works in its own tools, work slows down at every handoff. We connect them through one shared data layer.</p>
+   <p class="dm-lead">Most organisations run on the same core departments. We connect them through one shared data layer. Select a department to see what changes.</p>
    <div class="dm-card" aria-live="polite">
     <div class="dm-ct"><span class="dm-prog"><i></i></span></div>
     <h3 class="dm-name">Leadership &amp; Management</h3>
@@ -1798,7 +1797,7 @@ html body #sv-connected h2 span{display:block;color:#7D97FF!important}
 #sv-connected .dm-note{margin:0;max-width:62ch;font-size:14px;line-height:1.6;color:#7A8299;text-align:left!important}
 #sv-connected .dm-cta{justify-self:end;display:inline-flex;align-items:center;gap:10px;background:#244BDB;color:#fff;font-size:14px;font-weight:600;padding:14px 20px;text-decoration:none;transition:background .25s}
 #sv-connected .dm-cta:hover{background:#4C72FF}#sv-connected .dm-cta svg{width:12px;height:10px}
-@media (max-width:1000px){#sv-connected .dm-in{grid-template-columns:1fr;gap:28px}#sv-connected .dm-l{display:contents}#sv-connected .dm-card{order:3;margin-top:0}#sv-connected .dm-r{order:2}#sv-connected .dm-ey,#sv-connected h2,#sv-connected .dm-lead{order:1}#sv-connected .dm-ey{margin-bottom:-12px}#sv-connected .dm-lead{margin-top:-12px}}
+@media (max-width:1000px){#sv-connected .dm-in{grid-template-columns:1fr;gap:28px}#sv-connected .dm-l{display:contents}#sv-connected .dm-card{order:3;margin-top:0}#sv-connected .dm-r{order:2}#sv-connected .dm-ey,#sv-connected h2,#sv-connected .dm-lead{order:1}}
 @media (max-width:640px){#sv-connected .dm-g{display:none}#sv-connected .dm-chips{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 #sv-connected .dm-chip{all:unset;cursor:pointer;display:flex;gap:8px;align-items:center;font-size:13px;font-weight:600;color:#9AA2B5;padding:10px 12px;border:1px solid #1E2333;background:#0C0E15}
 #sv-connected .dm-chip span{font:600 10px ui-monospace,Menlo,monospace;color:#5D6683}
@@ -1807,6 +1806,19 @@ html body #sv-connected h2 span{display:block;color:#7D97FF!important}
 #sv-connected .dm-foot{grid-template-columns:1fr;gap:16px}#sv-connected .dm-cta{grid-column:1/-1;justify-self:stretch;justify-content:center}}
 @media (prefers-reduced-motion:reduce){#sv-connected .dm-rel path,#sv-connected .dm-hub .h1{animation:none}}
 </style>
+<style id="dm-head-css">
+#sv-connected .dm-head{display:block!important;margin-bottom:clamp(24px,2.6vw,40px)}
+html body section#sv-connected h2#dmH,html body section#sv-connected h2#dmH span{font-size:clamp(30px,3.6vw,56px)!important;line-height:1.08!important;letter-spacing:-.04em!important;font-weight:600!important}
+html body section#sv-connected h2#dmH{max-width:24ch;margin:0;color:#2B2D35!important}
+html body section#sv-connected h2#dmH .rw{display:inline!important;color:#2B2D35!important;transition:color .35s ease}
+html body section#sv-connected h2#dmH .rw.on{color:#fff!important}
+html body section#sv-connected h2#dmH .rw.hl.on{color:#7D97FF!important}
+#sv-connected .dm-l .dm-lead{margin-top:0}
+@media (prefers-reduced-motion:reduce){html body section#sv-connected h2#dmH .rw{color:#fff!important}html body section#sv-connected h2#dmH .rw.hl{color:#7D97FF!important}}
+</style>
+<script id="dm-head-js">(()=>{const h=document.getElementById('dmH');if(!h)return;const W=[...h.querySelectorAll('.rw')];let raf=0;
+const go=()=>{raf=0;const r=h.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.9-r.top)/(vh*.55)));const n=Math.round(p*W.length);W.forEach((w,i)=>w.classList.toggle('on',i<n))};
+addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(go)},{passive:true});addEventListener('resize',go);go()})();</script>
 <script id="dm-js">(()=>{const S=document.getElementById('sv-connected');if(!S)return;const D=JSON.parse(document.getElementById('dm-data').textContent);
 const nodes=[...S.querySelectorAll('.dm-n')],chips=[...S.querySelectorAll('.dm-chip')],spokes=[...S.querySelectorAll('.dm-spokes line')],rel=S.querySelector('.dm-rel');
 const P=nodes.map(n=>{const c=n.querySelector('.nb');return [+c.getAttribute('cx'),+c.getAttribute('cy')]});
