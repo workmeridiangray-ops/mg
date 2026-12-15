@@ -2506,10 +2506,13 @@ html body #sites .pk-nav button:hover{background:#244BDB!important;border-color:
 html body #sites .ws-count{font:600 13px var(--sans,Inter,sans-serif);color:#5B606B;letter-spacing:.04em;font-variant-numeric:tabular-nums}
 html body #sites .ws-count b{color:#0B0A0C}
 @media (max-width:760px){html body #sites .s5-pick{margin:16px 0 0 auto!important}html body #sites .s5-ws .ba-v{aspect-ratio:4/3.2!important}}
+html body #sites .ws-in{max-width:1080px;margin:0 auto}
+html body #sites .s5-ws .ba-v{aspect-ratio:16/8.6!important;box-shadow:0 30px 60px -36px rgba(17,17,17,.35)}
+html body #sites .s5-k,html body #sites .s5-h2{text-align:left}
 </style>
 <script id="ws-nav-js">(()=>{const T=document.getElementById('s5Tabs'),B=document.getElementById('s5Ba'),S=document.getElementById('sites');if(!T||!B||!S)return;
 const H=S.querySelector('.s5-h2');
-function place(){}H.after(T);
+function place(){}H.after(T);if(!S.querySelector('.ws-in')){const w=document.createElement('div');w.className='ws-in';while(S.firstChild)w.appendChild(S.firstChild);S.appendChild(w)}
 let c=T.querySelector('.ws-count');
 function upd(){const all=[...T.querySelectorAll('[data-i]')],i=all.findIndex(b=>b.getAttribute('aria-selected')==='true');if(!c){c=document.createElement('span');c.className='ws-count';T.insertBefore(c,T.querySelector('.pk-nav'))}c.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b> / '+String(all.length).padStart(2,'0')}
 new MutationObserver(upd).observe(B,{childList:true});
