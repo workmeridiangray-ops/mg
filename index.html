@@ -2463,6 +2463,7 @@ html body #testimonials .tq-lead{margin:0;font-family:var(--sans,'Plus Jakarta S
 #whyMap .colhd{font:600 12.5px 'Plus Jakarta Sans',sans-serif;fill:#5B606B;letter-spacing:.1em;text-transform:uppercase}
 #whyMap .card rect{fill:#F5F6F8;stroke:#E2E4EA}
 #whyMap .card .t{font:600 15px 'Plus Jakarta Sans',sans-serif;fill:#111}
+#whyMap .card .t,#whyMap .card .s{text-anchor:middle}
 #whyMap .card .s{font:400 12px ui-monospace,Menlo,monospace;fill:#5B606B;transition:opacity .4s}
 #whyMap .card .b{fill:#5B606B}
 #whyMap .hub rect.main{fill:#EEF2FD;stroke:#244BDB;stroke-width:1.2}
@@ -2521,16 +2522,16 @@ cols.forEach((c,ci)=>{
   el('text',{x:c.x,y:30,class:'colhd'},gN).textContent=c.hd;
   const gap=84,top=56;
   c.n.forEach((d,i)=>{const y=top+i*gap;const g=el('g',{class:'card'},gN);
-    el('rect',{x:c.x,y,width:W,height:H},g);el('circle',{cx:c.x+14,cy:y+18,r:3.2,class:'b'},g);
-    el('text',{x:c.x+26,y:y+23,class:'t'},g).textContent=d[0];
-    const s=el('text',{x:c.x+14,y:y+41,class:'s'},g);s.textContent=d[2];
+    el('rect',{x:c.x,y,width:W,height:H},g);
+    el('text',{x:c.x+W/2,y:y+23,class:'t'},g).textContent=d[0];
+    const s=el('text',{x:c.x+W/2,y:y+41,class:'s'},g);s.textContent=d[2];
     nodes.push({ci,i,x:c.x,y,s,d});});
 });
 el('text',{x:HX,y:184,class:'colhd hub'},gN).textContent="Single core";
 hub.forEach((h,i)=>{const g=el('g',{class:'card hub'},gN),y=HY[i];
   el('rect',{x:HX-4,y:y-4,width:HW+8,height:H+8,class:'halo'},g);
-  el('rect',{x:HX,y,width:HW,height:H,class:'main'},g);el('circle',{cx:HX+14,cy:y+18,r:3.6,class:'b'},g);
-  el('text',{x:HX+26,y:y+23,class:'t'},g).textContent=h[0];el('text',{x:HX+14,y:y+41,class:'s'},g).textContent=h[1];
+  el('rect',{x:HX,y,width:HW,height:H,class:'main'},g);
+  el('text',{x:HX+HW/2,y:y+23,class:'t'},g).textContent=h[0];el('text',{x:HX+HW/2,y:y+41,class:'s'},g).textContent=h[1];
   if(i<2)el('line',{x1:HX+HW/2,y1:y+H,x2:HX+HW/2,y2:HY[i+1],class:'e sm'},gE);});
 const curve=(x1,y1,x2,y2)=>{const m=(x1+x2)/2;return `M${x1},${y1} C${m},${y1} ${m},${y2} ${x2},${y2}`};
 const paths=[];
@@ -2546,8 +2547,8 @@ for(let j=0;j<10;j++){const c=rnd()<.5?0:1,A=by(c)[rnd()*6|0],B=by(c)[rnd()*6|0]
   const s=c?A.x:A.x+W,bx=c?s-50-rnd()*70:s+50+rnd()*70;addPath(`M${s},${mid(A)} C${bx},${mid(A)} ${bx},${mid(B)} ${s},${mid(B)}`,'cx')}
 const silos=[["Excel · stock v7_final",236,64],["Tally",560,112],["Legacy MRP",470,180],["WhatsApp groups",240,246],["Plant WMS",540,318],["Email approvals",250,398],["3PL portal",500,450],["Marketplace panel",300,508]];
 const gS=el('g',{class:'cx silo'},gN);
-silos.forEach(([t,x,y])=>{const w=t.length*6.7+24;el('rect',{x,y,width:w,height:24},gS);
-  el('circle',{cx:x+10,cy:y+12,r:2.5,fill:'#D13B3B'},gS);el('text',{x:x+18,y:y+16},gS).textContent=t});
+silos.forEach(([t,x,y])=>{const w=t.length*6.7+20;el('rect',{x,y,width:w,height:24},gS);
+  el('text',{x:x+w/2,y:y+16,'text-anchor':'middle'},gS).textContent=t});
 silos.forEach(([,x,y])=>{for(let k=0;k<2;k++){const N=nodes[rnd()*nodes.length|0],nx=N.ci===0?N.x+W:N.x;
   addPath(`M${x+40},${y+12} C${(x+nx)/2},${y+12+(rnd()-.5)*160} ${(x+nx)/2},${mid(N)} ${nx},${mid(N)}`,'cx')}});
 const parts=[],reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let cxN=0;
