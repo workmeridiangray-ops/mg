@@ -3343,6 +3343,55 @@ html body #sv-integrated .igo-res li svg{width:26px!important;height:26px!import
 }
 @media (min-width:1101px) and (prefers-reduced-motion:reduce){html body #sv-integrated .igo-c p{max-height:none;opacity:1;margin-top:5px!important}}
 </style>
+<style id="igo-anim">
+@media (min-width:1101px){
+html body #sv-integrated .igo-stage{position:relative}
+#sv-integrated .igo-beams{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:visible}
+#sv-integrated .igo-beams .bl{fill:none;stroke:#C9D4F6;stroke-width:1.2;stroke-dasharray:3 5}
+#sv-integrated .igo-beams .bp{fill:none;stroke:url(#igoBeamG);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:46 600;stroke-dashoffset:646;opacity:.35;animation:igoFlow 2.4s linear infinite}
+#sv-integrated .igo-beams .bp.on{opacity:1;stroke-width:3;animation-duration:1.3s}
+@keyframes igoFlow{to{stroke-dashoffset:0}}
+html body #sv-integrated .igo-orb,html body #sv-integrated .igo-cards{z-index:2}
+#sv-integrated .igo-sweep{position:absolute;inset:-2px;border-radius:50%;background:conic-gradient(from 0deg,rgba(36,75,219,0) 0 72%,rgba(36,75,219,.15) 86%,rgba(36,75,219,.9) 100%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));animation:igoSweep 7s linear infinite}
+@keyframes igoSweep{to{transform:rotate(360deg)}}
+#sv-integrated .igo-orb .igo-ping{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(36,75,219,.5);pointer-events:none;opacity:0}
+#sv-integrated .igo-orb.ping .igo-ping{animation:igoPing 1.1s cubic-bezier(.2,.7,.2,1)}
+@keyframes igoPing{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
+#sv-integrated .igo-orb{transition:box-shadow .4s}
+#sv-integrated .igo-orb.ping{box-shadow:0 0 0 10px rgba(36,75,219,.1),0 20px 50px -10px rgba(36,75,219,.55)}
+html body #sv-integrated .igo-c{overflow:hidden}
+#sv-integrated .igo-c::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:#244BDB;transform:scaleX(0);transform-origin:left}
+#sv-integrated .igo-c.on::after{animation:igoBar 2.8s linear forwards}
+#sv-integrated .igo-stage.hold .igo-c.on::after{animation:none;transform:scaleX(1)}
+@keyframes igoBar{to{transform:scaleX(1)}}
+#sv-integrated .igo-stage .igo-c,#sv-integrated .igo-stage .igo-ring,#sv-integrated .igo-stage .igo-beams{transition:opacity .7s ease,scale .8s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s}
+#sv-integrated .igo-stage:not(.in) .igo-c{opacity:0;scale:.6}
+#sv-integrated .igo-stage:not(.in) .igo-ring{opacity:0;scale:.85}
+#sv-integrated .igo-stage:not(.in) .igo-beams{opacity:0}
+#sv-integrated .igo-stage.in .igo-c.c2{transition-delay:.12s,.12s,0s,0s}#sv-integrated .igo-stage.in .igo-c.c3{transition-delay:.24s,.24s,0s,0s}
+}
+@media (prefers-reduced-motion:reduce){#sv-integrated .igo-sweep,#sv-integrated .igo-beams .bp{animation:none!important}#sv-integrated .igo-stage .igo-c,#sv-integrated .igo-stage .igo-ring{opacity:1!important;scale:1!important}}
+</style>
+<script id="igo-anim-js">(()=>{const st=document.querySelector('#sv-integrated .igo-stage');if(!st)return;
+const NS='http://www.w3.org/2000/svg',orb=st.querySelector('.igo-orb'),ring=st.querySelector('.igo-ring'),cs=[...st.querySelectorAll('.igo-c')];
+const sw=document.createElement('span');sw.className='igo-sweep';ring.appendChild(sw);
+const pg=document.createElement('span');pg.className='igo-ping';orb.appendChild(pg);
+const svg=document.createElementNS(NS,'svg');svg.setAttribute('class','igo-beams');svg.setAttribute('aria-hidden','true');
+svg.innerHTML='<defs><linearGradient id="igoBeamG" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#244BDB" stop-opacity="0"/><stop offset="1" stop-color="#244BDB"/></linearGradient></defs>';
+st.insertBefore(svg,st.firstChild);const bl=[],bp=[];
+cs.forEach(()=>{const a=document.createElementNS(NS,'path');a.setAttribute('class','bl');const b=document.createElementNS(NS,'path');b.setAttribute('class','bp');svg.append(a,b);bl.push(a);bp.push(b)});
+function lay(){const S=st.getBoundingClientRect(),o=orb.getBoundingClientRect(),ox=o.left+o.width/2-S.left,oy=o.top+o.height/2-S.top,r=o.width/2;
+svg.setAttribute('viewBox','0 0 '+S.width+' '+S.height);
+cs.forEach((c,k)=>{const q=c.getBoundingClientRect();let x=q.left+q.width/2-S.left,y=q.top+q.height/2-S.top;
+ if(y<oy-r)y=q.bottom-S.top;else{ x=x<ox?q.right-S.left:q.left-S.left }
+ const dx=ox-x,dy=oy-y,L=Math.hypot(dx,dy),ex=ox-dx/L*r,ey=oy-dy/L*r;
+ const d='M'+x.toFixed(1)+' '+y.toFixed(1)+' L'+ex.toFixed(1)+' '+ey.toFixed(1);bl[k].setAttribute('d',d);bp[k].setAttribute('d',d)})}
+let last=-1;const sync=()=>{const k=cs.findIndex(c=>c.classList.contains('on'));bp.forEach((p,j)=>p.classList.toggle('on',j===k));
+ if(k!==last&&k>-1){last=k;orb.classList.remove('ping');void orb.offsetWidth;orb.classList.add('ping')}};
+new MutationObserver(sync).observe(st,{subtree:true,attributes:true,attributeFilter:['class']});
+cs.forEach(c=>{c.addEventListener('mouseenter',()=>st.classList.add('hold'));c.addEventListener('mouseleave',()=>st.classList.remove('hold'))});
+new IntersectionObserver(e=>{if(e[0].isIntersecting){st.classList.add('in');setTimeout(lay,900)}},{threshold:.25}).observe(st);
+addEventListener('resize',lay);setTimeout(lay,300);lay();sync()})();</script>
 <script id="igo-cycle">(()=>{const st=document.querySelector('#sv-integrated .igo-stage');if(!st)return;
 const cs=[...st.querySelectorAll('.igo-c')],ds=[...st.querySelectorAll('.igo-ring i')];if(!cs.length)return;
 const map=[2,0,1];/* c1 top, c2 bottom-left, c3 bottom-right -> nearest ring dot */
@@ -3353,7 +3402,7 @@ cs.forEach((c,j)=>{c.addEventListener('mouseenter',()=>{hover=true;show(j);run()
 show(0);new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.3}).observe(st);mq.addEventListener&&mq.addEventListener('change',run);
 })();</script>
 <style id="igo-left">
-html body #sv-integrated .igo-h{max-width:22ch}
+html body #sv-integrated .igo-h{max-width:none}html body #sv-integrated .igo-h em{display:block}
 html body #sv-integrated .igo-p{max-width:46ch!important;margin-top:14px!important;font-size:14.5px!important;line-height:1.65!important}
 .igo-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
 .igo-rk{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#244BDB;margin-right:6px}
