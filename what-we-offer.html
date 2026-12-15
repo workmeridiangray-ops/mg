@@ -2820,5 +2820,40 @@ html body #sv-clients .cl-f .cl-tag{background:#EEF2FD!important;color:#244BDB!i
 /* text scale */
 html body .svc-block .ab-p,html body .svc-top-p{font-size:14px!important;line-height:1.65!important}
 </style>
+<style id="igo-compact">
+@media (min-width:1101px){
+html body #sv-integrated .igo{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important}
+html body #sv-integrated .igo-stage{height:clamp(380px,29vw,430px)!important}
+html body #sv-integrated .igo-ring{left:12%;right:12%;top:15%;bottom:13%}
+html body #sv-integrated .igo-orb{width:clamp(112px,8.4vw,132px)!important;padding:16px!important}
+html body #sv-integrated .igo-orb b{font-size:clamp(12.5px,.95vw,14px)!important}
+html body #sv-integrated .igo-c{width:min(40%,270px)!important;padding:12px 14px!important;gap:12px!important;border-radius:16px!important;transition:border-color .35s,box-shadow .35s,transform .35s}
+html body #sv-integrated .igo-c.c1{transform:translateX(-50%)}
+html body #sv-integrated .igo-i{width:40px!important;height:40px!important;border-radius:11px!important;transition:background .35s,color .35s}
+html body #sv-integrated .igo-i svg{width:20px!important;height:20px!important}
+html body #sv-integrated .igo-n{font-size:12px!important}
+html body #sv-integrated .igo-c h3{margin-top:3px!important;font-size:14.5px!important}
+html body #sv-integrated .igo-c p{max-height:0;opacity:0;margin-top:0!important;overflow:hidden;transition:max-height .4s ease,opacity .35s ease,margin .35s ease}
+html body #sv-integrated .igo-c.on{border-color:rgba(36,75,219,.55)!important;box-shadow:0 18px 40px -14px rgba(36,75,219,.35)!important}
+html body #sv-integrated .igo-c.on .igo-i{background:#244BDB!important;color:#fff!important}
+html body #sv-integrated .igo-c.on p{max-height:40px;opacity:1;margin-top:5px!important}
+html body #sv-integrated .igo-ring i{transition:transform .35s,box-shadow .35s}
+html body #sv-integrated .igo-ring i.on{transform:scale(1.5);box-shadow:0 0 0 6px rgba(36,75,219,.22)}
+html body #sv-integrated .igo-res{margin-top:clamp(18px,2vw,26px)!important;padding:16px clamp(18px,2.4vw,32px)!important}
+html body #sv-integrated .igo-res-h b{font-size:18px!important}
+html body #sv-integrated .igo-res li{font-size:13.5px!important;gap:12px!important}
+html body #sv-integrated .igo-res li svg{width:26px!important;height:26px!important}
+}
+@media (min-width:1101px) and (prefers-reduced-motion:reduce){html body #sv-integrated .igo-c p{max-height:none;opacity:1;margin-top:5px!important}}
+</style>
+<script id="igo-cycle">(()=>{const st=document.querySelector('#sv-integrated .igo-stage');if(!st)return;
+const cs=[...st.querySelectorAll('.igo-c')],ds=[...st.querySelectorAll('.igo-ring i')];if(!cs.length)return;
+const map=[2,0,1];/* c1 top, c2 bottom-left, c3 bottom-right -> nearest ring dot */
+let i=0,timer=null,vis=false,hover=false;const mq=matchMedia('(min-width:1101px)'),rm=matchMedia('(prefers-reduced-motion: reduce)');
+function show(k){i=k;cs.forEach((c,j)=>c.classList.toggle('on',j===k))}
+function run(){clearInterval(timer);timer=null;if(!mq.matches||rm.matches||!vis||hover)return;timer=setInterval(()=>show((i+1)%cs.length),2800)}
+cs.forEach((c,j)=>{c.addEventListener('mouseenter',()=>{hover=true;show(j);run()});c.addEventListener('mouseleave',()=>{hover=false;run()})});
+show(0);new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.3}).observe(st);mq.addEventListener&&mq.addEventListener('change',run);
+})();</script>
 </body>
 </html>
