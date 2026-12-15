@@ -1831,7 +1831,12 @@ function onScroll(){let p;
   svg.style.setProperty('--fx',(1-k).toFixed(3));svg.style.setProperty('--sx',k.toFixed(3));
   if(k>.5&&mode!=='sm')set('sm');else if(k<=.5&&mode!=='cx')set('cx')}
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
-})();</script><section class="jr-ch l wide" id="jrc07"><div class="jr-col"><span class="jr-stop"></span><div class="jr-card"><span class="jr-k">Our Commitment</span><h2>We respect the effort it takes <em>to build a business.</em></h2><p class="jr-p">Every business represents years of decisions, relationships, hard work and responsibility. We understand that bringing someone into that journey requires trust.</p><p class="jr-p">We take that responsibility seriously.</p><ol class="jr-list tiles flip"><li tabindex="0"><div class="fl-in"><div class="fl-f"><b>Understanding Before Acting</b></div><div class="fl-b"><p>We listen, ask the right questions and take time to understand your business before recommending a direction.</p></div></div></li><li tabindex="0"><div class="fl-in"><div class="fl-f"><b>Clarity in What We Deliver</b></div><div class="fl-b"><p>We establish clear expectations, responsibilities, scope and deliverables so everyone understands what the engagement involves.</p></div></div></li><li tabindex="0"><div class="fl-in"><div class="fl-f"><b>Thoughtful Execution</b></div><div class="fl-b"><p>We approach every assignment with care, attention to detail and a focus on delivering work that serves its intended purpose.</p></div></div></li><li tabindex="0"><div class="fl-in"><div class="fl-f"><b>A Relationship Beyond Delivery</b></div><div class="fl-b"><p>We value long-term working relationships built on communication, accountability and a continued understanding of the business.</p></div></div></li></ol><p class="jr-big">Our responsibility doesn&rsquo;t end with delivering a solution. <em>It begins with understanding why it matters.</em></p></div></div></section></div>
+})();</script><section class="jr-ch l wide" id="jrc07"><div class="jr-col"><span class="jr-stop"></span><div class="jr-card jr-next"><span class="jr-k">Where to next</span><h2>See how we can help <em>your business grow.</em></h2>
+<div class="jn-grid">
+<a class="jn" href="/what-we-offer"><span class="jn-n">01</span><b>MG Business Solutions</b><span class="jn-d">Strategy, brand, systems and growth solutions built around how your business works.</span><span class="jn-go">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+<a class="jn" href="/services"><span class="jn-n">02</span><b>MG Capabilities</b><span class="jn-d">Research, design, development, automation and marketing in one accountable team.</span><span class="jn-go">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+<a class="jn" href="/what-weve-done"><span class="jn-n">03</span><b>MG Projects</b><span class="jn-d">Real systems we have built for real businesses, and the results they delivered.</span><span class="jn-go">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+</div></div></div></section></div>
 </div>
 </main>
 
@@ -2906,6 +2911,22 @@ html body .jr-ch.wide .jr-card{display:grid!important;grid-template-columns:minm
 html body .jr-ch.wide .jr-card>*{grid-column:1}
 html body .jr-ch.wide .jr-card>ol.jr-list{grid-column:2;grid-row:1/span 20;margin-top:0!important}
 }
+</style>
+<style id="jr-next-css">
+html body .jr-ch.wide .jr-card.jr-next{display:block!important}
+.jr-next h2{margin:8px 0 0}
+.jn-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(20px,2.4vw,30px)}
+.jn{display:flex;flex-direction:column;gap:8px;padding:22px 22px 20px;border:1px solid #E2E4EA;background:#F7F8FA;color:#111;text-decoration:none;transition:background .3s,border-color .3s,transform .3s,box-shadow .3s}
+.jn-n{font-size:12px;font-weight:700;color:#244BDB;letter-spacing:.04em}
+.jn b{font-size:18px;font-weight:600;letter-spacing:-.02em}
+.jn-d{font-size:13.5px;line-height:1.6;color:#5B606B;flex:1}
+.jn-go{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-size:13px;font-weight:600;color:#244BDB}
+.jn-go svg{width:10px;height:10px;transition:transform .25s}
+.jn:hover,.jn:focus-visible{background:#244BDB;border-color:#244BDB;transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(36,75,219,.6)}
+.jn:hover .jn-n,.jn:hover b,.jn:hover .jn-d,.jn:hover .jn-go,.jn:focus-visible .jn-n,.jn:focus-visible b,.jn:focus-visible .jn-d,.jn:focus-visible .jn-go{color:#fff}
+.jn:hover .jn-go svg{transform:translate(2px,-2px)}
+@media (max-width:860px){.jn-grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.jn:hover{transform:none}}
 </style>
 </body>
 </html>
