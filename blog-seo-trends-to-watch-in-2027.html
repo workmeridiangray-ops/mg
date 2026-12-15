@@ -125,6 +125,21 @@ html body :is(.csb-k,.wt-sub .s5-k,.mg-help-k):not(#_){color:#9FB4FF!important}
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- ===== 1. HEADER ===== -->
+<style id="head-dark">
+html body .site-head{transition:background .35s ease,border-color .35s ease!important}
+html:not(.locked) body .site-head.scrolled{background:#0B0A0C!important;border-bottom-color:#1E2029!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html:not(.locked) body .site-head .logo::before,html:not(.locked) body .site-head .logo .wm,html:not(.locked) body .site-head .logo .wm span,html:not(.locked) body .site-head .logo .wm i,html:not(.locked) body .site-head .logo .tag{transition:color .35s ease,background .35s ease}
+html:not(.locked) body .site-head.scrolled .logo::before{background:#4C72FF!important}
+html:not(.locked) body .site-head.scrolled .logo .wm{color:#fff!important}
+html:not(.locked) body .site-head.scrolled .logo .wm span{color:rgba(255,255,255,.55)!important}
+html:not(.locked) body .site-head.scrolled .logo .wm i{color:#7C98FF!important}
+html:not(.locked) body .site-head.scrolled .logo .tag{color:rgba(255,255,255,.55)!important}
+html:not(.locked) body .site-head.scrolled .nav-contact{color:#fff!important}
+html:not(.locked) body .site-head.scrolled .nav-contact:hover{color:#9FB4FF!important}
+html:not(.locked) body .site-head.scrolled .burger:hover{background:#fff!important;color:#111!important}
+html:not(.locked) body .site-head.scrolled .burger:hover .lines{background:rgba(17,17,17,.1)!important}
+html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not(.locked) body .site-head.scrolled .burger:hover .lines::after{background:#111!important}
+</style>
 <header class="site-head" id="top">
   <div class="bar wrap">
     <a class="logo" href="/" aria-label="Meridian Gray, home">
@@ -309,8 +324,8 @@ main.svc.st5>section,main.svc.st5>section+section,main.svc.st5>section:not(:firs
   const byId=id=>PILLARS.find(p=>p.id===id);
 
   /* ---------- Header menus ---------- */
-  if(document.getElementById('pillarsDesk'))document.getElementById('pillarsDesk').innerHTML=PILLARS.map((p,i)=>`<li><a href="/services#sv-systems" data-pillar="${p.id}"><span class="n">${pad(i)}</span><b>${esc(p.name)}</b><small>${esc(p.cat)}</small></a></li>`).join('');
-  if(document.getElementById('footSvc'))document.getElementById('footSvc').innerHTML=PILLARS.map(p=>`<li><a href="/services#sv-systems" data-pillar="${p.id}">${esc(p.name)}</a></li>`).join('');
+  if(document.getElementById('pillarsDesk'))document.getElementById('pillarsDesk').innerHTML=PILLARS.map((p,i)=>`<li><a href="/services#sv-disciplines" data-pillar="${p.id}"><span class="n">${pad(i)}</span><b>${esc(p.name)}</b><small>${esc(p.cat)}</small></a></li>`).join('');
+  if(document.getElementById('footSvc'))document.getElementById('footSvc').innerHTML=PILLARS.map(p=>`<li><a href="/services#sv-disciplines" data-pillar="${p.id}">${esc(p.name)}</a></li>`).join('');
   if(document.getElementById('fArea'))document.getElementById('fArea').insertAdjacentHTML('beforeend',PILLARS.map(p=>`<option value="${esc(p.name)}">${esc(p.name)}</option>`).join(''));
 
   const root=document.documentElement;
@@ -628,7 +643,7 @@ onS();
 /* full-screen menu: services list */
 (()=>{const box=document.getElementById('ovSvc');if(!box)return;
  const S=['Strategy & Brand','Digital Experience','Search & Visibility','Demand Generation','Revenue Operations','Customer Experience & Retention'];
- box.innerHTML=S.map((s,i)=>`<li><a href="/services#sv-systems"><span>/0${i+1}</span>${s.replace('&','&amp;')}</a></li>`).join('');
+ box.innerHTML=S.map((s,i)=>`<li><a href="/services#sv-disciplines"><span>/0${i+1}</span>${s.replace('&','&amp;')}</a></li>`).join('');
  const dr=document.getElementById('drawer'),bg=document.getElementById('burger');
 })();
 
