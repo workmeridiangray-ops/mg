@@ -2519,7 +2519,7 @@ const el=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const k in a)e
 const gE=el('g',{}),gP=el('g',{}),gN=el('g',{});
 const nodes=[];
 cols.forEach((c,ci)=>{
-  el('text',{x:c.x,y:30,class:'colhd'},gN).textContent=c.hd;
+  el('text',{x:c.x+W/2,y:30,class:'colhd','text-anchor':'middle'},gN).textContent=c.hd;
   const gap=84,top=56;
   c.n.forEach((d,i)=>{const y=top+i*gap;const g=el('g',{class:'card'},gN);
     el('rect',{x:c.x,y,width:W,height:H},g);
@@ -2527,7 +2527,7 @@ cols.forEach((c,ci)=>{
     const s=el('text',{x:c.x+W/2,y:y+41,class:'s'},g);s.textContent=d[2];
     nodes.push({ci,i,x:c.x,y,s,d});});
 });
-el('text',{x:HX,y:184,class:'colhd hub'},gN).textContent="Single core";
+el('text',{x:HX+HW/2,y:184,class:'colhd hub','text-anchor':'middle'},gN).textContent="Single core";
 hub.forEach((h,i)=>{const g=el('g',{class:'card hub'},gN),y=HY[i];
   el('rect',{x:HX-4,y:y-4,width:HW+8,height:H+8,class:'halo'},g);
   el('rect',{x:HX,y,width:HW,height:H,class:'main'},g);
