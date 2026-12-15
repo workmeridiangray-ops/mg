@@ -2019,26 +2019,167 @@ html body main>section#explore-mg{margin-top:clamp(56px,6.6vw,96px)!important;pa
 
 
 <!-- 04 Approach (same scroll path as the homepage's Our Approach) -->
-<section class="approach wd-ap" id="approach" aria-labelledby="s5Ap" style="scroll-margin-top:calc(var(--hh) + 16px)">
-    <div class="ap-stick">
-      <div class="ap-head wrap">
-        <div><span class="s5-k">MG Approach</span><h2 id="s5Ap" class="s5-h2">From understanding the problem to <em>building the solution.</em></h2></div>
-        <div class="r"><p class="a">We follow a structured process that connects business understanding with practical execution.</p><p>Every engagement begins with understanding the requirement. The solution may involve one discipline, several services or a complete connected system. Our process helps establish what is needed and how it should be delivered.</p><span class="ap-count" id="wdApCount">01 / 06 · Understand</span></div>
-      </div>
-      <div class="ap-view">
-        <div class="ap-track" id="wdApTrack">
-          <svg class="ap-svg" id="wdApSvg" aria-hidden="true"></svg>
-          <article class="ap-card" data-i="0"><span class="big" aria-hidden="true">01</span><span class="num">Step 01</span><h3>Understand<span class="red">.</span></h3><p class="line">We learn about your business, objectives, challenges, customers and existing infrastructure.</p></article>
-          <article class="ap-card" data-i="1"><span class="big" aria-hidden="true">02</span><span class="num">Step 02</span><h3>Research<span class="red">.</span></h3><p class="line">We examine the market, competitors, workflows and available opportunities to identify what needs attention.</p></article>
-          <article class="ap-card" data-i="2"><span class="big" aria-hidden="true">03</span><span class="num">Step 03</span><h3>Strategise &amp; Design<span class="red">.</span></h3><p class="line">We define the solution, structure the experience and plan how the required systems and services should work.</p></article>
-          <article class="ap-card" data-i="3"><span class="big" aria-hidden="true">04</span><span class="num">Step 04</span><h3>Develop<span class="red">.</span></h3><p class="line">We build the websites, applications, platforms and digital infrastructure required to bring the solution to life.</p></article>
-          <article class="ap-card" data-i="4"><span class="big" aria-hidden="true">05</span><span class="num">Step 05</span><h3>Automate &amp; Integrate<span class="red">.</span></h3><p class="line">We connect relevant tools, streamline workflows and automate processes wherever it creates practical value.</p></article>
-          <article class="ap-card" data-i="5"><span class="big" aria-hidden="true">06</span><span class="num">Step 06</span><h3>Market &amp; Improve<span class="red">.</span></h3><p class="line">We strengthen digital visibility, support customer acquisition, measure performance and identify opportunities for continuous improvement.</p></article>
-          <div class="ap-end" id="wdApEnd" aria-hidden="true">Understand &rarr; Build &rarr; Improve <b>✓</b></div>
-        </div>
-      </div>
+<style id="why-css">
+.why{position:relative;padding:0;border:0}
+.why-stage{position:relative}
+.why-l{background:#F7F8FA;border-right:1px solid #E6E8EE;padding:clamp(32px,3.6vw,56px) clamp(24px,3.4vw,56px);display:flex;flex-direction:column;justify-content:center}
+.why-head{display:block;margin-bottom:clamp(22px,3vw,38px)}
+.why-head h2{margin:10px 0 0;font-size:clamp(24px,2.2vw,34px);font-weight:600;letter-spacing:-.035em;line-height:1.12;max-width:22ch}
+.why-head h2 em{color:var(--aub)}
+.why-body{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:0;align-items:stretch}
+.why-grid{list-style:none;margin:0;padding:0;max-width:72ch}
+.why-img{position:relative;margin:0;min-height:100%;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center;padding:clamp(18px,2vw,28px) clamp(14px,1.6vw,24px) 52px}
+.why-img::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#DDE0E7 1.2px,transparent 1.4px) 0 0/22px 22px;opacity:.7;pointer-events:none}
+#whyMap{position:relative;width:100%;height:100%;max-height:640px;display:block;overflow:visible;--fx:1;--sx:0}
+#whyMap .colhd{font:600 12.5px 'Plus Jakarta Sans',sans-serif;fill:#5B606B;letter-spacing:.1em;text-transform:uppercase}
+#whyMap .card rect{fill:#F5F6F8;stroke:#E2E4EA}
+#whyMap .card .t{font:600 15px 'Plus Jakarta Sans',sans-serif;fill:#111}
+#whyMap .card .t,#whyMap .card .s{text-anchor:middle}
+#whyMap .card .s{font:400 12px ui-monospace,Menlo,monospace;fill:#5B606B;transition:opacity .4s}
+#whyMap .card .b{fill:#5B606B}
+#whyMap .hub rect.main{fill:#EEF2FD;stroke:#244BDB;stroke-width:1.2}
+#whyMap .hub rect.halo{fill:none;stroke:#244BDB;stroke-opacity:.18;stroke-width:6}
+#whyMap .hub .b{fill:#244BDB}
+#whyMap .e{fill:none;stroke-width:1}
+#whyMap .cx{opacity:var(--fx)} #whyMap .sm,#whyMap .hub{opacity:var(--sx)}
+#whyMap .e.cx{stroke:#D13B3B;stroke-opacity:.45;stroke-dasharray:3 3}
+#whyMap .e.sm{stroke:#5B606B;stroke-opacity:.55}
+#whyMap .e.ch{stroke:#5B606B;stroke-opacity:.5}
+#whyMap .p.cx{fill:#D13B3B} #whyMap .p.sm,#whyMap .p.ch{fill:#244BDB}
+#whyMap .silo rect{fill:#fff;stroke:#D13B3B;stroke-dasharray:3 2}
+#whyMap .silo text{font:400 11px ui-monospace,Menlo,monospace;fill:#D13B3B}
+.wm-state{position:absolute;left:clamp(16px,2vw,24px);bottom:16px;z-index:2;display:inline-flex;align-items:center;gap:8px;font-size:12px;color:#5B606B;letter-spacing:.01em}
+.wm-state i{width:7px;height:7px;border-radius:50%;background:#D13B3B;transition:background .4s}
+.wm-state b{font-weight:600;color:#111}
+.wm-state.on i{background:#244BDB}
+@media (min-width:861px){.why{height:230vh}.why-stage{position:sticky;top:var(--hh,76px);height:calc(100vh - var(--hh,76px));height:calc(100svh - var(--hh,76px))}.why-body{height:100%}.why-l{overflow:hidden}}
+@media (min-width:861px) and (max-height:820px){.why-i{padding-bottom:16px}.why-i p{font-size:13px;line-height:1.5}.why-i h3{font-size:17px}.why-head h2{font-size:clamp(22px,2vw,30px)}.why-head{margin-bottom:20px}.why-l{padding-block:24px}}
+@media (min-width:861px) and (max-width:1180px){.why-body{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}}
+@media (max-width:860px){.why-body{grid-template-columns:minmax(0,1fr)}.why-img{min-height:0;aspect-ratio:900/660}}
+.why-i{position:relative;display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:18px;padding:0 0 clamp(20px,2.4vw,28px);cursor:default}
+.why-i::before{content:"";position:absolute;left:22px;top:46px;bottom:-4px;width:2px;background:var(--line);transition:background .3s ease}
+.why-i:last-child{padding-bottom:0}
+.why-i:last-child::before{display:none}
+.why-i:focus-visible{outline:2px solid var(--aub);outline-offset:4px}
+.why-n{position:relative;z-index:1;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;border:2px solid var(--line);font-size:14px;letter-spacing:0;color:var(--mute);font-weight:600;transition:color .3s ease,border-color .3s ease,background .3s ease,transform .3s ease}
+.why-i:hover .why-n,.why-i:focus-within .why-n{color:#fff;background:var(--aub);border-color:var(--aub);transform:scale(1.08)}
+.why-i:hover::before,.why-i:focus-within::before{background:var(--aub)}
+.why-c{padding-top:6px;transition:transform .35s var(--ease,ease)}
+.why-i:hover .why-c,.why-i:focus-within .why-c{transform:translateX(6px)}
+.why-i h3{margin:0;font-size:18px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.why-i p{margin:5px 0 0;font-size:13.5px;line-height:1.55;color:var(--mute);max-width:56ch}
+@media (max-width:600px){.why-i{grid-template-columns:44px minmax(0,1fr);column-gap:16px}.why-n{width:44px;height:44px;font-size:12.5px}.why-i::before{left:21px;top:44px}}
+</style>
+<style id="why-wd">
+html body main>section#why{margin-top:clamp(56px,6.6vw,96px)!important;height:auto!important}
+html body #why .why-stage{position:relative!important;top:auto!important;height:auto!important}
+html body #why .why-more{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:13.5px;font-weight:600;color:#244BDB;text-decoration:none}
+html body #why .why-more b{font-weight:600;color:#5B606B}
+html body #why .why-more:hover{text-decoration:underline}
+</style>
+<section class="why" id="why" aria-labelledby="whyH">
+ <div class="why-stage">
+  <div class="why-body">
+   <div class="why-l">
+    <div class="why-head">
+      <span class="eyebrow">MG Advantage</span><h2 id="whyH">One connected approach. Multiple capabilities. <em>A clearer direction for growth.</em></h2>
     </div>
+    <ol class="why-grid">
+      <li class="why-i" tabindex="0"><span class="why-n">01</span><div class="why-c"><h3>Business-First Thinking</h3><p>We understand your business, its objectives and existing challenges before defining the solutions it needs.</p></div></li>
+      <li class="why-i" tabindex="0"><span class="why-n">02</span><div class="why-c"><h3>Connected Capabilities</h3><p>We bring together business strategy, technology, automation and marketing to address different business requirements through a connected approach.</p></div></li>
+      <li class="why-i" tabindex="0"><span class="why-n">03</span><div class="why-c"><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></div></li>
+      <li class="why-i" tabindex="0"><span class="why-n">04</span><div class="why-c"><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></div></li>
+    </ol><a class="why-more" href="/#how"><b>Our approach:</b> Understand → Build → Improve <span aria-hidden="true">↗</span></a>
+   </div>
+    <div class="why-img" id="whyMapBox">
+      <svg id="whyMap" viewBox="0 0 900 548" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Flowchart: disconnected tools and spreadsheets become one connected system through a single core"></svg>
+      <span class="wm-state" id="wmState"><i></i><b>Disconnected</b> · scroll to connect</span>
+    </div>
+  </div>
+ </div>
 </section>
+<script id="why-map-js">(()=>{
+const NS="http://www.w3.org/2000/svg",svg=document.getElementById('whyMap'),box=document.getElementById('whyMapBox'),st=document.getElementById('wmState');if(!svg||!box)return;
+const W=200,H=52;
+const cols=[
+ {x:10,hd:"Plan · make · release",chain:1,n:[
+  ["Demand & S&OP","Plan from live orders","Forecast monthly"],["MRP & purchasing","PO at reorder level","PO on gut feel"],
+  ["Inbound QC","Lot accepted","Lot pending sign-off"],["Production batch","Batch B-0412 · 2 lines","Batch log on clipboard"],
+  ["Quality lab","Batch released","Release by email"],["Packing & labelling","Batch & expiry printed","Labels re-keyed"]]},
+ {x:690,hd:"Warehouse → customers",n:[
+  ["Plant warehouse","FEFO picking","Stock count weekly"],["Regional DCs ×4","Stock visible by batch","Stock in WMS silo"],
+  ["3PL hubs","EDI in sync","CSV upload nightly"],["Distributors","Order via portal","Order by phone"],
+  ["Marketplaces","Order synced","Separate seller panel"],["Returns centre","Restock or scrap","Returns pile up"]]}
+];
+const hub=[["ERP core","Orders, stock & batches"],["SKU master","48,210 SKUs · 1 source"],["Control tower","Plan vs actual, live"]];
+const HX=350,HW=200,HY=[200,282,364];
+const el=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const gE=el('g',{}),gP=el('g',{}),gN=el('g',{});
+const nodes=[];
+cols.forEach((c,ci)=>{
+  el('text',{x:c.x+W/2,y:30,class:'colhd','text-anchor':'middle'},gN).textContent=c.hd;
+  const gap=84,top=56;
+  c.n.forEach((d,i)=>{const y=top+i*gap;const g=el('g',{class:'card'},gN);
+    el('rect',{x:c.x,y,width:W,height:H},g);
+    el('text',{x:c.x+W/2,y:y+23,class:'t'},g).textContent=d[0];
+    const s=el('text',{x:c.x+W/2,y:y+41,class:'s'},g);s.textContent=d[2];
+    nodes.push({ci,i,x:c.x,y,s,d});});
+});
+el('text',{x:HX+HW/2,y:184,class:'colhd hub','text-anchor':'middle'},gN).textContent="Single core";
+hub.forEach((h,i)=>{const g=el('g',{class:'card hub'},gN),y=HY[i];
+  el('rect',{x:HX-4,y:y-4,width:HW+8,height:H+8,class:'halo'},g);
+  el('rect',{x:HX,y,width:HW,height:H,class:'main'},g);
+  el('text',{x:HX+HW/2,y:y+23,class:'t'},g).textContent=h[0];el('text',{x:HX+HW/2,y:y+41,class:'s'},g).textContent=h[1];
+  if(i<2)el('line',{x1:HX+HW/2,y1:y+H,x2:HX+HW/2,y2:HY[i+1],class:'e sm'},gE);});
+const curve=(x1,y1,x2,y2)=>{const m=(x1+x2)/2;return `M${x1},${y1} C${m},${y1} ${m},${y2} ${x2},${y2}`};
+const paths=[];
+const addPath=(d,cls)=>{const p=el('path',{d,class:'e '+cls},gE);paths.push({p,cls,len:p.getTotalLength()})};
+const by=ci=>nodes.filter(n=>n.ci===ci),mid=n=>n.y+H/2;
+by(0).forEach((n,i,a)=>{if(i<a.length-1)addPath(`M${n.x+W/2},${n.y+H} L${n.x+W/2},${a[i+1].y}`,'ch')});
+by(0).forEach(n=>addPath(curve(n.x+W,mid(n),HX,HY[0]+H/2),'sm'));
+by(1).forEach((n,i)=>addPath(curve(HX+HW,HY[i<3?1:2]+H/2,n.x,mid(n)),'sm'));
+let seed=11;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+for(let j=0;j<46;j++){const A=by(0)[rnd()*6|0],B=by(1)[rnd()*6|0],off=(rnd()-.5)*360;
+  addPath(`M${A.x+W},${mid(A)} C${A.x+W+150},${mid(A)+off} ${B.x-150},${mid(B)-off} ${B.x},${mid(B)}`,'cx')}
+for(let j=0;j<10;j++){const c=rnd()<.5?0:1,A=by(c)[rnd()*6|0],B=by(c)[rnd()*6|0];if(A===B)continue;
+  const s=c?A.x:A.x+W,bx=c?s-50-rnd()*70:s+50+rnd()*70;addPath(`M${s},${mid(A)} C${bx},${mid(A)} ${bx},${mid(B)} ${s},${mid(B)}`,'cx')}
+const silos=[["Excel · stock v7_final",236,64],["Tally",560,112],["Legacy MRP",470,180],["WhatsApp groups",240,246],["Plant WMS",540,318],["Email approvals",250,398],["3PL portal",500,450],["Marketplace panel",300,508]];
+const gS=el('g',{class:'cx silo'},gN);
+silos.forEach(([t,x,y])=>{const w=t.length*6.7+20;el('rect',{x,y,width:w,height:24},gS);
+  el('text',{x:x+w/2,y:y+16,'text-anchor':'middle'},gS).textContent=t});
+silos.forEach(([,x,y])=>{for(let k=0;k<2;k++){const N=nodes[rnd()*nodes.length|0],nx=N.ci===0?N.x+W:N.x;
+  addPath(`M${x+40},${y+12} C${(x+nx)/2},${y+12+(rnd()-.5)*160} ${(x+nx)/2},${mid(N)} ${nx},${mid(N)}`,'cx')}});
+const parts=[],reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let cxN=0;
+paths.forEach(o=>{const n=(o.p.getAttribute('d').match(/-?[\d.]+/g)||[]).map(Number);o.cv=n.length>=8?n:[n[0],n[1],n[0],n[1],n[2],n[3],n[2],n[3]];
+  if(o.cls==='cx'&&(cxN++%2))return;
+  const k=o.cls==='cx'?1:2;for(let m=0;m<k;m++){const c=el('circle',{r:2.6,class:'p '+o.cls},gP);
+  parts.push({o,c,t:Math.random(),v:(o.cls==='cx'?.05:.18)*(.6+Math.random()*.8)*(220/Math.max(o.len,80))})}});
+let mode='cx',last=performance.now(),onScreen=false,running=false;
+function showMode(){for(const q of parts){q.vis=q.o.cls==='ch'||q.o.cls===mode;q.c.style.display=q.vis?'':'none'}}
+showMode();
+function place(q){const t=q.t,u=1-t,a=q.o.cv,b0=u*u*u,b1=3*u*u*t,b2=3*u*t*t,b3=t*t*t;
+  q.c.setAttribute('cx',(b0*a[0]+b1*a[2]+b2*a[4]+b3*a[6]).toFixed(1));q.c.setAttribute('cy',(b0*a[1]+b1*a[3]+b2*a[5]+b3*a[7]).toFixed(1))}
+parts.forEach(place);
+function frame(now){if(!onScreen||document.hidden){running=false;return}
+  if(now-last<32){requestAnimationFrame(frame);return}
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  for(const q of parts){if(!q.vis)continue;q.t=(q.t+q.v*dt)%1;place(q)}
+  requestAnimationFrame(frame)}
+function start(){if(reduce||running||!onScreen||document.hidden)return;running=true;last=performance.now();requestAnimationFrame(frame)}
+new IntersectionObserver(es=>{onScreen=es[0].isIntersecting;start()}).observe(box);
+document.addEventListener('visibilitychange',start);
+function set(m){if(m===mode)return;mode=m;showMode();
+  if(st){st.classList.toggle('on',m==='sm');st.innerHTML=m==='sm'?'<i></i><b>Connected</b> · one system, every node':'<i></i><b>Disconnected</b> · scroll to connect'}
+  nodes.forEach(n=>{n.s.style.opacity=0;setTimeout(()=>{n.s.textContent=m==='sm'?n.d[1]:n.d[2];n.s.style.opacity=1},250)})}
+const sec=document.getElementById('why'),stage=sec&&sec.querySelector('.why-stage');
+function onScroll(){let p;
+  if(stage&&getComputedStyle(stage).position==='sticky'){const r=sec.getBoundingClientRect(),span=Math.max(1,r.height-stage.offsetHeight);p=Math.min(1,Math.max(0,((parseFloat(getComputedStyle(stage).top)||0)-r.top)/span))}
+  else{const r=box.getBoundingClientRect(),c=r.top+r.height/2;p=Math.min(1,Math.max(0,(innerHeight*.75-c)/(innerHeight*.4)))}
+  const k=reduce?(p>.5?1:0):Math.min(1,Math.max(0,(p-.3)/.4));
+  svg.style.setProperty('--fx',(1-k).toFixed(3));svg.style.setProperty('--sx',k.toFixed(3));
+  if(k>.5&&mode!=='sm')set('sm');else if(k<=.5&&mode!=='cx')set('cx')}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+})();</script>
 
 <!-- 06 Client experiences -->
 <style id="cw-grid-css">
