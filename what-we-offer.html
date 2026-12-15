@@ -1717,7 +1717,9 @@ html body .sva-r .sva-list li{flex:1 1 0;align-items:center}
       <span class="sv-ch">MG Connected Approach</span>
       <h2 id="svIgH" class="svc-h igo-h">Three capabilities. <em>One connected business system.</em></h2>
       <p class="ab-p igo-p">We bring business strategy, customer growth and technology together to improve how your business works and grows.</p>
+      <ol class="igo-list"><li><button type="button" class="igo-li" data-k="0"><span class="il-n">01</span><span class="il-b"><span class="il-c">Strategy</span><b>Business Strategy &amp; Improvement</b><span class="il-d">Find where the business loses time and money, then set a clear direction to fix it.</span></span><i class="il-bar" aria-hidden="true"></i></button></li><li><button type="button" class="igo-li" data-k="1"><span class="il-n">02</span><span class="il-b"><span class="il-c">Growth</span><b>Brand, Marketing &amp; Customer Growth</b><span class="il-d">Build a brand and marketing engine that brings in the right customers, consistently.</span></span><i class="il-bar" aria-hidden="true"></i></button></li><li><button type="button" class="igo-li" data-k="2"><span class="il-n">03</span><span class="il-b"><span class="il-c">Technology</span><b>Digital Systems &amp; Business Automation</b><span class="il-d">Connect your tools and automate the busywork so the business runs on one record.</span></span><i class="il-bar" aria-hidden="true"></i></button></li></ol>
       <div class="igo-chips"><span class="igo-rk">The result</span><span class="igo-chip">Better customer growth</span><span class="igo-chip">More operational efficiency</span><span class="igo-chip">Informed decisions</span></div>
+      <a class="igo-cta" href="/where-to-find-us">Plan your connected system<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
     </div>
     <div class="igo-stage">
       <div class="igo-glow" aria-hidden="true"></div>
@@ -3402,6 +3404,42 @@ function run(){clearInterval(timer);timer=null;if(!mq.matches||rm.matches||!vis|
 cs.forEach((c,j)=>{c.addEventListener('mouseenter',()=>{hover=true;show(j);run()});c.addEventListener('mouseleave',()=>{hover=false;run()})});
 show(0);new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.3}).observe(st);mq.addEventListener&&mq.addEventListener('change',run);
 })();</script>
+<style id="igo-list-css">
+#sv-integrated .igo-list{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid #E6E8EE;max-width:560px}
+#sv-integrated .igo-list li{border-bottom:1px solid #E6E8EE}
+#sv-integrated .igo-li{all:unset;box-sizing:border-box;position:relative;display:grid;grid-template-columns:44px 1fr;gap:0;width:100%;padding:14px 4px;cursor:pointer}
+#sv-integrated .il-n{font-size:12px;font-weight:700;color:#9AA0AE;padding-top:3px;transition:color .35s}
+#sv-integrated .il-b{display:flex;flex-direction:column}
+#sv-integrated .il-c{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9AA0AE;transition:color .35s}
+#sv-integrated .igo-li b{font-size:16px;font-weight:600;color:#5B606B;letter-spacing:-.01em;margin-top:2px;transition:color .35s}
+#sv-integrated .il-d{text-align:left!important;word-spacing:normal!important;font-size:14px;line-height:1.55;color:#5B606B;max-height:0;opacity:0;overflow:hidden;transition:max-height .45s ease,opacity .35s ease,margin .35s}
+#sv-integrated .il-bar{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#244BDB;transform:scaleX(0);transform-origin:left}
+#sv-integrated .igo-li.on .il-n,#sv-integrated .igo-li.on .il-c{color:#244BDB}
+#sv-integrated .igo-li.on b{color:#0B0A0C}
+#sv-integrated .igo-li.on .il-d{max-height:60px;opacity:1;margin-top:6px}
+#sv-integrated .igo-li.on .il-bar{animation:igoBar 2.8s linear forwards}
+#sv-integrated .igo-l.hold .igo-li.on .il-bar{animation:none;transform:scaleX(1)}
+#sv-integrated .igo-li:hover b{color:#0B0A0C}
+#sv-integrated .igo-li:focus-visible{outline:2px solid #244BDB;outline-offset:2px}
+html body #sv-integrated .igo-chips{margin-top:22px}
+#sv-integrated .igo-cta{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:#244BDB;color:#fff;font-size:14px;font-weight:600;padding:13px 20px;text-decoration:none;transition:background .3s}
+#sv-integrated .igo-cta:hover{background:#1A3BB8}
+#sv-integrated .igo-cta svg{width:12px;height:10px;transition:transform .3s}#sv-integrated .igo-cta:hover svg{transform:translateX(4px)}
+@keyframes igoBar{to{transform:scaleX(1)}}
+@media (max-width:1100px){#sv-integrated .igo-li{cursor:default}#sv-integrated .il-d{max-height:none;opacity:1;margin-top:6px}#sv-integrated .igo-li b{color:#0B0A0C}#sv-integrated .il-n,#sv-integrated .il-c{color:#244BDB}#sv-integrated .il-bar{display:none}}
+@media (prefers-reduced-motion:reduce){#sv-integrated .igo-li.on .il-bar{animation:none;transform:scaleX(1)}}
+</style>
+<script id="igo-list-js">(()=>{const L=document.querySelector('#sv-integrated .igo-l'),st=document.querySelector('#sv-integrated .igo-stage');if(!L||!st)return;
+const rows=[...L.querySelectorAll('.igo-li')],cs=[...st.querySelectorAll('.igo-c')];
+const sync=()=>{const k=cs.findIndex(c=>c.classList.contains('on'));rows.forEach((r,j)=>{const on=j===k;if(on&&!r.classList.contains('on')){r.classList.remove('on');void r.offsetWidth}r.classList.toggle('on',on)})};
+cs.forEach(c=>new MutationObserver(sync).observe(c,{attributes:true,attributeFilter:['class']}));
+rows.forEach((r,j)=>{const c=cs[j];if(!c)return;
+ r.addEventListener('mouseenter',()=>{L.classList.add('hold');st.classList.add('hold');c.dispatchEvent(new Event('mouseenter'))});
+ r.addEventListener('mouseleave',()=>{L.classList.remove('hold');st.classList.remove('hold');c.dispatchEvent(new Event('mouseleave'))});
+ r.addEventListener('click',()=>{c.dispatchEvent(new Event('mouseenter'));});
+ r.addEventListener('focus',()=>c.dispatchEvent(new Event('mouseenter')));r.addEventListener('blur',()=>c.dispatchEvent(new Event('mouseleave')))});
+sync()})();</script>
+
 <style id="igo-left">
 html body #sv-integrated .igo-h{max-width:none}html body #sv-integrated .igo-h em{display:block}
 html body #sv-integrated .igo-p{max-width:46ch!important;margin-top:14px!important;font-size:14.5px!important;line-height:1.65!important}
