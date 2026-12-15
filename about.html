@@ -1729,12 +1729,15 @@ html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not
 .why-i p{margin:5px 0 0;font-size:13.5px;line-height:1.55;color:var(--mute);max-width:56ch}
 @media (max-width:600px){.why-i{grid-template-columns:44px minmax(0,1fr);column-gap:16px}.why-n{width:44px;height:44px;font-size:12.5px}.why-i::before{left:21px;top:44px}}
 </style><style id="why-embed">
-html body .jr-map section.why{position:relative;z-index:6;background:#fff;width:100vw;margin-left:calc(50% - 50vw);margin-top:clamp(56px,6.6vw,96px);margin-bottom:clamp(56px,6.6vw,96px);text-align:left}
+html body .jr-ch.wide .jr-card.jr-adv{display:block!important}
+html body .jr-adv .why-body{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);align-items:center;height:auto!important}
+html body .jr-adv .why-l{background:none!important;padding:0!important;border:0!important;overflow:visible!important}
+html body .jr-adv .why-head h2{font-size:clamp(22px,2vw,30px)}
+html body .jr-adv .why-n{background:#fff}
+html body .jr-adv .why-img{min-height:0!important;height:auto;aspect-ratio:900/640;padding:12px 8px 44px!important;border:1px solid #E2E4EA;background:#fff}
+@media (max-width:860px){html body .jr-adv .why-body{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="why" id="why" aria-labelledby="whyH">
- <div class="why-stage">
-  <div class="why-body">
-   <div class="why-l">
+<section class="jr-ch r wide" id="jrc05"><div class="jr-col"><span class="jr-stop"></span><div class="jr-card jr-adv"><div class="why-body"><div class="why-l">
     <div class="why-head">
       <span class="eyebrow">MG Advantage</span><h2 id="whyH">One connected approach. Multiple capabilities. <em>A clearer direction for growth.</em></h2>
     </div>
@@ -1744,14 +1747,10 @@ html body .jr-map section.why{position:relative;z-index:6;background:#fff;width:
       <li class="why-i" tabindex="0"><span class="why-n">03</span><div class="why-c"><h3>Practical Implementation</h3><p>We focus on developing and implementing solutions around your actual business needs, processes and operating environment.</p></div></li>
       <li class="why-i" tabindex="0"><span class="why-n">04</span><div class="why-c"><h3>Continuous Improvement</h3><p>Our involvement doesn&rsquo;t have to end at implementation. We support ongoing optimisation, system improvements and evolving business requirements.</p></div></li>
     </ol>
-   </div>
-    <div class="why-img" id="whyMapBox">
+   </div><div class="why-img" id="whyMapBox">
       <svg id="whyMap" viewBox="0 0 900 548" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Flowchart: disconnected tools and spreadsheets become one connected system through a single core"></svg>
       <span class="wm-state" id="wmState"><i></i><b>Disconnected</b> · scroll to connect</span>
-    </div>
-  </div>
- </div>
-</section><script id="why-map-js">(()=>{
+    </div></div></div></div></section><script id="why-map-js">(()=>{
 const NS="http://www.w3.org/2000/svg",svg=document.getElementById('whyMap'),box=document.getElementById('whyMapBox'),st=document.getElementById('wmState');if(!svg||!box)return;
 const W=200,H=52;
 const cols=[
