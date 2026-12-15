@@ -1544,7 +1544,44 @@ html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not
 <main id="main" class="ab sv svc">
 
 <!-- ===== HERO ===== -->
+<style id="pb-blue-css">
+html body #sv-top.pb{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding-top:clamp(32px,4vw,64px)!important;min-height:calc(100svh - var(--hh,69px))!important;padding-bottom:clamp(40px,5vw,80px)!important;margin-top:0!important;overflow:hidden}
+html body #sv-top .pb-in{position:relative;z-index:2;width:100%}
+html body #sv-top .pb-grid{display:block!important}
+html body #sv-top .pb-card{max-width:calc(50% - clamp(32px,4vw,72px))!important;width:auto!important}
+html body #sv-top .pb-crumb{position:static;max-width:calc(50% - clamp(32px,4vw,72px));margin-bottom:clamp(20px,3vh,36px)!important}
+html body #sv-top .pb-blue{position:absolute;top:0;bottom:0;left:50%;right:0;z-index:1;overflow:hidden;background:linear-gradient(135deg,#2A55F2 0%,#1C3FD6 40%,#122C9E 75%,#0B1C6B 100%)}
+html body #sv-top .pbb-art{position:absolute;inset:0;width:100%;height:100%}
+html body #sv-top .pbb-orbit{transform-origin:430px 420px;animation:pbbSpin 60s linear infinite}
+@keyframes pbbSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){html body #sv-top .pbb-orbit{animation:none}}
+@media (max-width:900px){html body #sv-top.pb{min-height:0!important;display:flex;padding-bottom:0!important}html body #sv-top .pb-blue{order:2}html body #sv-top .pb-crumb{max-width:none}
+html body #sv-top .pb-card{max-width:none!important}html body #sv-top .pb-crumb{position:static}
+html body #sv-top .pb-blue{position:relative;left:auto;height:clamp(240px,60vw,380px);margin-top:clamp(32px,6vw,48px)}}
+</style>
+<style id="cap-hero">html body #sv-top .pb-card{border:0!important;box-shadow:none!important;padding:0!important;background:none!important}
+html body #sv-top .pb-lead{text-align:left!important}html body #sv-top .pb-btns{flex-direction:row!important;flex-wrap:wrap;gap:10px}</style>
 <section class="pb" id="sv-top" aria-labelledby="svH">
+  <div class="pb-blue" aria-hidden="true"><svg class="pbb-art" viewBox="0 0 900 800" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="pbG1" cx="30%" cy="25%" r="70%"><stop offset="0" stop-color="#5B7CFF" stop-opacity=".55"/><stop offset="1" stop-color="#5B7CFF" stop-opacity="0"/></radialGradient>
+        <radialGradient id="pbG2" cx="80%" cy="85%" r="60%"><stop offset="0" stop-color="#0A1758" stop-opacity=".9"/><stop offset="1" stop-color="#0A1758" stop-opacity="0"/></radialGradient>
+        <pattern id="pbGrid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern>
+      </defs>
+      <rect width="900" height="800" fill="url(#pbGrid)"/>
+      <rect width="900" height="800" fill="url(#pbG1)"/>
+      <rect width="900" height="800" fill="url(#pbG2)"/>
+      <g fill="none" stroke="#fff">
+        <circle cx="430" cy="420" r="120" stroke-opacity=".22"/>
+        <circle cx="430" cy="420" r="200" stroke-opacity=".16"/>
+        <circle cx="430" cy="420" r="290" stroke-opacity=".11"/>
+        <circle cx="430" cy="420" r="390" stroke-opacity=".07"/>
+        <circle cx="430" cy="420" r="500" stroke-opacity=".05"/>
+      </g>
+      <g class="pbb-orbit"><circle cx="430" cy="220" r="5" fill="#fff"/><circle cx="630" cy="420" r="4" fill="#BFD0FF"/><circle cx="430" cy="710" r="4" fill="#fff" fill-opacity=".8"/><circle cx="140" cy="420" r="5" fill="#BFD0FF"/></g>
+      <rect x="380" y="370" width="100" height="100" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".5"/>
+      <text x="430" y="428" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="26" letter-spacing="-.5">MG</text>
+    </svg></div>
   
   <div class="pb-in wrap">
     <nav class="pb-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">MG Capabilities</span></nav>
@@ -1555,7 +1592,7 @@ html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not
       <p class="pb-lead">By connecting the right capabilities, we help businesses move beyond disconnected tools, fragmented processes and isolated solutions.</p>
       
       <div class="pb-btns"><a class="pb-cta" href="/where-to-find-us"><span>Discuss Your Business</span><i aria-hidden="true">↗</i></a><a class="pb-cta2" href="#sv-disciplines"><span>Explore Our Capabilities</span><i aria-hidden="true">↓</i></a></div>
-    </div><svg class="pb-map" viewBox="50 85 1040 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><text class="h" x="70" y="108">WHAT WE DO</text><text class="h" x="440" y="108">ONE ACCOUNTABLE ENGAGEMENT</text><text class="h" x="810" y="108">WHAT CHANGES</text><path class="l" d="M330,182.0 C515,182.0 515,242.0 440,242.0"/><path class="l" d="M330,182.0 C515,182.0 515,372.0 440,372.0"/><path class="l" d="M330,182.0 C515,182.0 515,502.0 440,502.0"/><path class="l" d="M330,282.0 C515,282.0 515,242.0 440,242.0"/><path class="l" d="M330,282.0 C515,282.0 515,372.0 440,372.0"/><path class="l" d="M330,282.0 C515,282.0 515,502.0 440,502.0"/><path class="l" d="M330,382.0 C515,382.0 515,242.0 440,242.0"/><path class="l" d="M330,382.0 C515,382.0 515,372.0 440,372.0"/><path class="l" d="M330,382.0 C515,382.0 515,502.0 440,502.0"/><path class="l" d="M330,482.0 C515,482.0 515,242.0 440,242.0"/><path class="l" d="M330,482.0 C515,482.0 515,372.0 440,372.0"/><path class="l" d="M330,482.0 C515,482.0 515,502.0 440,502.0"/><path class="l" d="M330,582.0 C515,582.0 515,242.0 440,242.0"/><path class="l" d="M330,582.0 C515,582.0 515,372.0 440,372.0"/><path class="l" d="M330,582.0 C515,582.0 515,502.0 440,502.0"/><path class="l" d="M700,242.0 C885,242.0 885,232.0 810,232.0"/><path class="l" d="M700,242.0 C885,242.0 885,362.0 810,362.0"/><path class="l" d="M700,242.0 C885,242.0 885,492.0 810,492.0"/><path class="l" d="M700,372.0 C885,372.0 885,232.0 810,232.0"/><path class="l" d="M700,372.0 C885,372.0 885,362.0 810,362.0"/><path class="l" d="M700,372.0 C885,372.0 885,492.0 810,492.0"/><path class="l" d="M700,502.0 C885,502.0 885,232.0 810,232.0"/><path class="l" d="M700,502.0 C885,502.0 885,362.0 810,362.0"/><path class="l" d="M700,502.0 C885,502.0 885,492.0 810,492.0"/><g><rect class="b" x="70" y="150" width="260" height="64"/><circle class="d on" cx="84" cy="172" r="3.5"/><text class="t" x="98" y="176">Research</text><text class="m" x="98" y="197">Understand before you build.</text></g><g><rect class="b" x="70" y="250" width="260" height="64"/><circle class="d on" cx="84" cy="272" r="3.5"/><text class="t" x="98" y="276">Design</text><text class="m" x="98" y="297">Turn insight into experience.</text></g><g><rect class="b" x="70" y="350" width="260" height="64"/><circle class="d on" cx="84" cy="372" r="3.5"/><text class="t" x="98" y="376">Develop</text><text class="m" x="98" y="397">Turn ideas into working solutions.</text></g><g><rect class="b" x="70" y="450" width="260" height="64"/><circle class="d on" cx="84" cy="472" r="3.5"/><text class="t" x="98" y="476">Automate</text><text class="m" x="98" y="497">Make processes work smarter.</text></g><g><rect class="b" x="70" y="550" width="260" height="64"/><circle class="d on" cx="84" cy="572" r="3.5"/><text class="t" x="98" y="576">Market</text><text class="m" x="98" y="597">Be found by the right customers.</text></g><g><rect class="b" x="440" y="210" width="260" height="64"/><circle class="d on" cx="454" cy="232" r="3.5"/><text class="t" x="468" y="236">Business thinking</text><text class="m" x="468" y="257">Start from how the business runs</text></g><g><rect class="b" x="440" y="340" width="260" height="64"/><circle class="d on" cx="454" cy="362" r="3.5"/><text class="t" x="468" y="366">Creative direction</text><text class="m" x="468" y="387">Brand, website, experience</text></g><g><rect class="b" x="440" y="470" width="260" height="64"/><circle class="d on" cx="454" cy="492" r="3.5"/><text class="t" x="468" y="496">Technology</text><text class="m" x="468" y="517">Systems that connect the steps</text></g><g><rect class="b" x="810" y="200" width="260" height="64"/><circle class="d on" cx="824" cy="222" r="3.5"/><text class="t" x="838" y="226">Customers find you</text><text class="m" x="838" y="247">Search, content, growth</text></g><g><rect class="b" x="810" y="330" width="260" height="64"/><circle class="d on" cx="824" cy="352" r="3.5"/><text class="t" x="838" y="356">Work flows between teams</text><text class="m" x="838" y="377">No re-keying, no chasing</text></g><g><rect class="b" x="810" y="460" width="260" height="64"/><circle class="d on" cx="824" cy="482" r="3.5"/><text class="t" x="838" y="486">One record, every step</text><text class="m" x="838" y="507">Enquiry to invoice, connected</text></g></svg></div>
+    </div></div>
   </div>
 </section>
 
@@ -1581,57 +1618,11 @@ html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not
 <!-- ===== CHAPTER 01 · OUR FIVE DISCIPLINES ===== -->
 <section class="svc-block wrap" id="sv-disciplines" aria-labelledby="svDiH">
   <div class="svc-top">
-    <div><span class="sv-ch">Chapter 01 · Our Five Disciplines</span>
+    <div><span class="sv-ch">MG Disciplines</span>
     <h2 id="svDiH" class="svc-h">Five Disciplines. <em>One Connected Approach.</em></h2></div>
     <div class="svc-top-p"><p class="ab-p"><b>Better business performance doesn&rsquo;t come from isolated solutions.</b>It comes from understanding how different parts of a business work, identifying where improvements are needed and bringing the right capabilities together.</p><p class="ab-p">At Meridian Gray, our work is built around five interconnected disciplines.</p></div>
   </div>
-  <div class="mgc-stack">
-  <article class="mgc-card" style="--i:0" id="svd-p-research">
-    <div class="mgc-l">
-      <span class="mgc-num">01</span>
-      <h3>Research<i>.</i></h3>
-      <p class="mgc-tag">Understand Before You Improve.</p>
-      <p class="mgc-p">We study your business, customers, processes and existing systems to identify challenges, opportunities and areas where meaningful improvements can be made.</p>
-    </div>
-    <div class="mgc-r mgc-r-ka"><span class="mgc-k">Research &middot; Key areas</span><ul><li><span class="mgc-i">01</span><b>Business Research</b></li><li><span class="mgc-i">02</span><b>Market Research</b></li><li><span class="mgc-i">03</span><b>Customer Understanding</b></li><li><span class="mgc-i">04</span><b>Process Analysis</b></li><li><span class="mgc-i">05</span><b>Technology Assessment</b></li></ul></div>
-  </article>
-  <article class="mgc-card mgc-blue" style="--i:1" id="svd-p-design">
-    <div class="mgc-l">
-      <span class="mgc-num">02</span>
-      <h3>Design<i>.</i></h3>
-      <p class="mgc-tag">Turn Insights into Practical Strategies and Experiences.</p>
-      <p class="mgc-p">We translate business requirements and research into clear strategies, structured processes and intuitive digital experiences that support how your business operates and serves its customers.</p>
-    </div>
-    <div class="mgc-r mgc-r-ka"><span class="mgc-k">Design &middot; Key areas</span><ul><li><span class="mgc-i">01</span><b>Business Strategy</b></li><li><span class="mgc-i">02</span><b>Experience Design</b></li><li><span class="mgc-i">03</span><b>Process Design</b></li><li><span class="mgc-i">04</span><b>Digital Strategy</b></li><li><span class="mgc-i">05</span><b>Interface Design</b></li></ul></div>
-  </article>
-  <article class="mgc-card" style="--i:2" id="svd-p-develop">
-    <div class="mgc-l">
-      <span class="mgc-num">03</span>
-      <h3>Develop<i>.</i></h3>
-      <p class="mgc-tag">Build the Digital Foundations of Your Business.</p>
-      <p class="mgc-p">We develop websites, platforms and digital solutions that help businesses connect with customers, manage information and support essential business activities.</p>
-    </div>
-    <div class="mgc-r mgc-r-ka"><span class="mgc-k">Develop &middot; Key areas</span><ul><li><span class="mgc-i">01</span><b>Website Development</b></li><li><span class="mgc-i">02</span><b>E-commerce Platforms</b></li><li><span class="mgc-i">03</span><b>Web Applications</b></li><li><span class="mgc-i">04</span><b>Business Platforms</b></li><li><span class="mgc-i">05</span><b>Custom Digital Solutions</b></li></ul></div>
-  </article>
-  <article class="mgc-card mgc-blue" style="--i:3" id="svd-p-automate">
-    <div class="mgc-l">
-      <span class="mgc-num">04</span>
-      <h3>Automate<i>.</i></h3>
-      <p class="mgc-tag">Make Business Processes Work Together.</p>
-      <p class="mgc-p">We connect systems, streamline workflows and automate repetitive activities to reduce manual coordination, improve information flow and give teams better operational visibility.</p>
-    </div>
-    <div class="mgc-r mgc-r-ka"><span class="mgc-k">Automate &middot; Key areas</span><ul><li><span class="mgc-i">01</span><b>Workflow Automation</b></li><li><span class="mgc-i">02</span><b>System Integration</b></li><li><span class="mgc-i">03</span><b>CRM &amp; Business Systems</b></li><li><span class="mgc-i">04</span><b>Data Integration</b></li><li><span class="mgc-i">05</span><b>Business Intelligence</b></li></ul></div>
-  </article>
-  <article class="mgc-card" style="--i:4" id="svd-p-market">
-    <div class="mgc-l">
-      <span class="mgc-num">05</span>
-      <h3>Market<i>.</i></h3>
-      <p class="mgc-tag">Connect Your Business with the Right Customers.</p>
-      <p class="mgc-p">We help businesses strengthen their market presence, communicate their value and improve how they attract, engage and convert customers through connected marketing activities.</p>
-    </div>
-    <div class="mgc-r mgc-r-ka"><span class="mgc-k">Market &middot; Key areas</span><ul><li><span class="mgc-i">01</span><b>Brand Strategy</b></li><li><span class="mgc-i">02</span><b>Digital Marketing</b></li><li><span class="mgc-i">03</span><b>Search Visibility</b></li><li><span class="mgc-i">04</span><b>Content &amp; Communication</b></li><li><span class="mgc-i">05</span><b>Lead Generation</b></li></ul></div>
-  </article>
-</div>
+  <div class="dtab"><div class="dt-nav" role="tablist" aria-label="Our five disciplines"><button type="button" class="dt-tab on" role="tab" id="dt-t0" aria-controls="svd-p-research" aria-selected="true" tabindex="0"><span class="dt-n">01</span><span class="dt-tb"><b>Research</b><span>Understand Before You Improve.</span></span><i class="dt-bar" aria-hidden="true"></i></button><button type="button" class="dt-tab" role="tab" id="dt-t1" aria-controls="svd-p-design" aria-selected="false" tabindex="-1"><span class="dt-n">02</span><span class="dt-tb"><b>Design</b><span>Turn Insights into Practical Strategies and Experiences.</span></span><i class="dt-bar" aria-hidden="true"></i></button><button type="button" class="dt-tab" role="tab" id="dt-t2" aria-controls="svd-p-develop" aria-selected="false" tabindex="-1"><span class="dt-n">03</span><span class="dt-tb"><b>Develop</b><span>Build the Digital Foundations of Your Business.</span></span><i class="dt-bar" aria-hidden="true"></i></button><button type="button" class="dt-tab" role="tab" id="dt-t3" aria-controls="svd-p-automate" aria-selected="false" tabindex="-1"><span class="dt-n">04</span><span class="dt-tb"><b>Automate</b><span>Make Business Processes Work Together.</span></span><i class="dt-bar" aria-hidden="true"></i></button><button type="button" class="dt-tab" role="tab" id="dt-t4" aria-controls="svd-p-market" aria-selected="false" tabindex="-1"><span class="dt-n">05</span><span class="dt-tb"><b>Market</b><span>Connect Your Business with the Right Customers.</span></span><i class="dt-bar" aria-hidden="true"></i></button></div><div class="dt-panels"><article class="dt-p on" role="tabpanel" id="svd-p-research" aria-labelledby="dt-t0"><div class="dt-pl"><span class="dt-big">01</span><h3>Research<i>.</i></h3><p class="dt-tag">Understand Before You Improve.</p><p class="dt-p-t">We study your business, customers, processes and existing systems to identify challenges, opportunities and areas where meaningful improvements can be made.</p></div><div class="dt-pr"><span class="dt-k">Research · Key areas</span><ul><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Business Research</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Market Research</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Customer Understanding</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Process Analysis</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Technology Assessment</span></li></ul></div></article><article class="dt-p" role="tabpanel" id="svd-p-design" aria-labelledby="dt-t1" hidden><div class="dt-pl"><span class="dt-big">02</span><h3>Design<i>.</i></h3><p class="dt-tag">Turn Insights into Practical Strategies and Experiences.</p><p class="dt-p-t">We translate business requirements and research into clear strategies, structured processes and intuitive digital experiences that support how your business operates and serves its customers.</p></div><div class="dt-pr"><span class="dt-k">Design · Key areas</span><ul><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Business Strategy</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Experience Design</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Process Design</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Digital Strategy</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Interface Design</span></li></ul></div></article><article class="dt-p" role="tabpanel" id="svd-p-develop" aria-labelledby="dt-t2" hidden><div class="dt-pl"><span class="dt-big">03</span><h3>Develop<i>.</i></h3><p class="dt-tag">Build the Digital Foundations of Your Business.</p><p class="dt-p-t">We develop websites, platforms and digital solutions that help businesses connect with customers, manage information and support essential business activities.</p></div><div class="dt-pr"><span class="dt-k">Develop · Key areas</span><ul><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Website Development</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>E-commerce Platforms</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Web Applications</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Business Platforms</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Custom Digital Solutions</span></li></ul></div></article><article class="dt-p" role="tabpanel" id="svd-p-automate" aria-labelledby="dt-t3" hidden><div class="dt-pl"><span class="dt-big">04</span><h3>Automate<i>.</i></h3><p class="dt-tag">Make Business Processes Work Together.</p><p class="dt-p-t">We connect systems, streamline workflows and automate repetitive activities to reduce manual coordination, improve information flow and give teams better operational visibility.</p></div><div class="dt-pr"><span class="dt-k">Automate · Key areas</span><ul><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Workflow Automation</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>System Integration</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CRM &amp; Business Systems</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Data Integration</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Business Intelligence</span></li></ul></div></article><article class="dt-p" role="tabpanel" id="svd-p-market" aria-labelledby="dt-t4" hidden><div class="dt-pl"><span class="dt-big">05</span><h3>Market<i>.</i></h3><p class="dt-tag">Connect Your Business with the Right Customers.</p><p class="dt-p-t">We help businesses strengthen their market presence, communicate their value and improve how they attract, engage and convert customers through connected marketing activities.</p></div><div class="dt-pr"><span class="dt-k">Market · Key areas</span><ul><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Brand Strategy</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Digital Marketing</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Search Visibility</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Content &amp; Communication</span></li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lead Generation</span></li></ul></div></article></div></div>
 <p class="svc-close">Each discipline has its own role, but their real value comes from working together. We bring them together based on your business priorities, requirements and opportunities.</p>
 <style id="mgc-css">
 .mgc-stack{display:grid;gap:0;margin-top:clamp(24px,3vw,40px)}
@@ -1690,26 +1681,82 @@ html body .sva-r .sva-list{flex:1;display:flex;flex-direction:column}
 html body .sva-r .sva-list li{flex:1 1 0;align-items:center}
 }</style>
 <!-- ===== CHAPTER 02 · OUR PHILOSOPHY ===== -->
+<style id="dt-css">
+#sv-disciplines .dtab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:0;margin-top:clamp(24px,3vw,40px);border:1px solid #E2E4EA;background:#fff}
+#sv-disciplines .dt-nav{display:flex;flex-direction:column;border-right:1px solid #E2E4EA;background:#F7F8FA}
+#sv-disciplines .dt-tab{all:unset;box-sizing:border-box;position:relative;display:grid;grid-template-columns:40px 1fr;align-items:start;padding:18px clamp(18px,2vw,28px);cursor:pointer;border-bottom:1px solid #E2E4EA;transition:background .3s}
+#sv-disciplines .dt-tab:last-child{border-bottom:0}
+#sv-disciplines .dt-tab:hover{background:#fff}
+#sv-disciplines .dt-tab.on{background:#fff}
+#sv-disciplines .dt-tab.on::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#244BDB}
+#sv-disciplines .dt-n{font-size:12px;font-weight:700;color:#9AA0AE;padding-top:4px;transition:color .3s}
+#sv-disciplines .dt-tb{display:flex;flex-direction:column;gap:3px}
+#sv-disciplines .dt-tb b{font-size:17px;font-weight:600;letter-spacing:-.015em;color:#5B606B;transition:color .3s}
+#sv-disciplines .dt-tb span{font-size:13px;line-height:1.45;color:#8A8F9B}
+#sv-disciplines .dt-tab.on .dt-n{color:#244BDB}#sv-disciplines .dt-tab.on .dt-tb b{color:#0B0A0C}
+#sv-disciplines .dt-bar{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#244BDB;transform:scaleX(0);transform-origin:left}
+#sv-disciplines .dtab.auto .dt-tab.on .dt-bar{animation:dtBar 6s linear forwards}
+@keyframes dtBar{to{transform:scaleX(1)}}
+#sv-disciplines .dt-tab:focus-visible{outline:2px solid #244BDB;outline-offset:-2px}
+#sv-disciplines .dt-panels{position:relative}
+#sv-disciplines .dt-p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);padding:clamp(28px,3.4vw,52px);height:100%;box-sizing:border-box;animation:dtIn .5s cubic-bezier(.2,.7,.2,1)}
+#sv-disciplines .dt-p[hidden]{display:none}
+@keyframes dtIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#sv-disciplines .dt-big{display:block;font-size:clamp(56px,5.6vw,88px);font-weight:600;line-height:.9;letter-spacing:-.05em;color:#244BDB}
+#sv-disciplines .dt-p h3{margin:16px 0 0;font-size:clamp(24px,2vw,30px);font-weight:600;letter-spacing:-.03em;color:#0B0A0C}
+#sv-disciplines .dt-p h3 i{font-style:normal;color:#244BDB}
+#sv-disciplines .dt-tag{margin:8px 0 0;font-size:16px;font-weight:600;color:#244BDB;line-height:1.4}
+#sv-disciplines .dt-p-t{margin:14px 0 0;font-size:14.5px;line-height:1.65;color:#5B606B;text-align:left!important}
+#sv-disciplines .dt-k{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5B606B;padding-bottom:12px;border-bottom:1px solid #E2E4EA}
+#sv-disciplines .dt-pr ul{list-style:none;margin:0;padding:0}
+#sv-disciplines .dt-pr li{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #EEF0F4;font-size:15px;font-weight:600;color:#111;opacity:0;animation:dtIn .45s cubic-bezier(.2,.7,.2,1) forwards}
+#sv-disciplines .dt-pr li:nth-child(2){animation-delay:.05s}#sv-disciplines .dt-pr li:nth-child(3){animation-delay:.1s}#sv-disciplines .dt-pr li:nth-child(4){animation-delay:.15s}#sv-disciplines .dt-pr li:nth-child(5){animation-delay:.2s}
+#sv-disciplines .dt-pr li svg{flex:none;width:22px;height:22px;padding:4px;box-sizing:border-box;background:#EEF2FD;color:#244BDB}
+@media (max-width:900px){#sv-disciplines .dtab{grid-template-columns:1fr}#sv-disciplines .dt-nav{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid #E2E4EA;scrollbar-width:none}#sv-disciplines .dt-nav::-webkit-scrollbar{display:none}#sv-disciplines .dt-tab{flex:none;grid-template-columns:auto;gap:2px;border-bottom:0;border-right:1px solid #E2E4EA;padding:12px 16px}#sv-disciplines .dt-tb span{display:none}#sv-disciplines .dt-tab.on::before{top:auto;bottom:0;right:0;width:auto;height:3px}#sv-disciplines .dt-p{grid-template-columns:1fr;padding:24px 20px}}
+@media (prefers-reduced-motion:reduce){#sv-disciplines .dt-p,#sv-disciplines .dt-pr li{animation:none;opacity:1}}
+</style>
+<script id="dt-js">(()=>{const R=document.querySelector('#sv-disciplines .dtab');if(!R)return;const T=[...R.querySelectorAll('.dt-tab')],P=[...R.querySelectorAll('.dt-p')];let i=0,tm=null,user=false,vis=false;
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show(k,f){i=k;T.forEach((b,j)=>{const on=j===k;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on){const bar=b.querySelector('.dt-bar');bar.style.animation='none';void bar.offsetWidth;bar.style.animation=''}});P.forEach((p,j)=>{p.hidden=j!==k;p.classList.toggle('on',j===k)});if(f)T[k].focus();if(innerWidth<=900)T[k].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})}
+function run(){clearInterval(tm);R.classList.toggle('auto',!user&&vis&&!rm);if(user||!vis||rm)return;tm=setInterval(()=>show((i+1)%T.length),6000)}
+T.forEach((b,j)=>{b.addEventListener('click',()=>{user=true;show(j);run()});b.addEventListener('keydown',e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();user=true;show((i+d+T.length)%T.length,true);run()})});
+R.addEventListener('mouseenter',()=>{if(!user){clearInterval(tm);R.classList.remove('auto')}});R.addEventListener('mouseleave',run);
+const h=location.hash?P.findIndex(p=>'#'+p.id===location.hash):-1;if(h>-1){user=true;show(h)}
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.3}).observe(R)})();</script>
 <section class="svc-block wrap" id="sv-philosophy" aria-labelledby="svPhH">
   <div class="svc-top">
-    <div><span class="sv-ch">Chapter 02 · Our Philosophy</span>
+    <div><span class="sv-ch">MG Philosophy</span>
     <h2 id="svPhH" class="svc-h">We Start with the Business, <em>Not the Technology.</em></h2></div>
     <div class="svc-top-p"><p class="ab-p"><b>Every business has different challenges, priorities and ways of working.</b>A solution that works for one organisation may not work for another.</p><p class="ab-p">That&rsquo;s why we don&rsquo;t begin with a predefined service or technology. We first understand how your business operates, where things are disconnected and what needs to improve. Our thinking is guided by three principles.</p></div>
   </div>
   <div class="svc-split svc-split-2">
-    <ol class="svc-probs br-pts ph-pts"><li><div><b>Understand the Bigger Picture</b><span>We look beyond individual problems to understand how customers, teams, processes, information and technology influence one another.</span></div></li><li><div><b>Solve the Right Problems</b><span>We focus on improvements that matter to your business rather than introducing technology or services without a clear purpose.</span></div></li><li><div><b>Build for Long-Term Value</b><span>We develop solutions that can work together, adapt as your business evolves and support its future growth.</span></div></li></ol>
+    <ol class="svc-probs br-pts ph-pts" style="counter-reset:ph"><li><div><b>Understand the Bigger Picture</b><span>We look beyond individual problems to understand how customers, teams, processes, information and technology influence one another.</span></div></li><li><div><b>Solve the Right Problems</b><span>We focus on improvements that matter to your business rather than introducing technology or services without a clear purpose.</span></div></li><li><div><b>Build for Long-Term Value</b><span>We develop solutions that can work together, adapt as your business evolves and support its future growth.</span></div></li></ol>
     <div class="svc-beyond">
       <p class="svc-sub">The objective is not to add more tools or complexity.</p>
       <p class="ab-p">It&rsquo;s to make your business work better as <em>a connected system.</em></p>
     </div>
   </div>
-  <style id="ph-css">#sv-philosophy .ph-pts{grid-template-columns:minmax(0,1fr)!important}#sv-philosophy .br-pts li b{display:block;font-weight:600;color:var(--ink);margin-bottom:4px}#sv-philosophy .br-pts li span{display:block;font-size:13.5px;line-height:1.6;color:var(--mute);font-weight:400}#sv-philosophy .svc-beyond{align-self:start}</style>
+  <style id="ph2-css">
+html body #sv-philosophy .svc-split{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;margin-top:clamp(24px,3vw,40px)!important}
+html body #sv-philosophy .ph-pts{display:contents!important}
+html body #sv-philosophy .ph-pts li{counter-increment:ph;list-style:none;margin:0!important;padding:clamp(22px,2.2vw,32px)!important;background:#F7F8FA!important;border:1px solid #E6E8EE!important;transition:transform .3s,box-shadow .3s,border-color .3s}
+html body #sv-philosophy .ph-pts li:hover{transform:translateY(-3px);border-color:rgba(36,75,219,.35)!important;box-shadow:0 18px 36px -22px rgba(17,17,17,.3)}
+html body #sv-philosophy .ph-pts li::before{content:"0" counter(ph);display:block!important;position:static!important;font-size:12px;font-weight:700;color:#244BDB;margin-bottom:16px}
+html body #sv-philosophy .ph-pts li b{font-size:18px!important;letter-spacing:-.015em;margin-bottom:8px!important}
+html body #sv-philosophy .ph-pts li span{font-size:14px!important;text-align:left!important}
+html body #sv-philosophy .svc-beyond{grid-column:1/-1;display:flex!important;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:0!important;padding:clamp(22px,2.4vw,34px) clamp(22px,2.6vw,40px)!important;background:#244BDB!important;border:0!important}
+html body #sv-philosophy .svc-beyond .svc-sub{margin:0!important;color:#fff!important;font-size:clamp(18px,1.6vw,24px)!important}
+html body #sv-philosophy .svc-beyond .ab-p{margin:0!important;color:rgba(255,255,255,.8)!important;font-size:15px!important}
+html body #sv-philosophy .svc-beyond .ab-p em{color:#fff!important;font-style:normal;font-weight:600}
+@media (max-width:900px){html body #sv-philosophy .svc-split{grid-template-columns:1fr!important}}
+</style>
+<style id="ph-css">#sv-philosophy .ph-pts{grid-template-columns:minmax(0,1fr)!important}#sv-philosophy .br-pts li b{display:block;font-weight:600;color:var(--ink);margin-bottom:4px}#sv-philosophy .br-pts li span{display:block;font-size:13.5px;line-height:1.6;color:var(--mute);font-weight:400}#sv-philosophy .svc-beyond{align-self:start}</style>
 </section>
 
 <!-- ===== CHAPTER 03 · CONNECTED BUSINESS SYSTEMS ===== -->
 <section class="svc-block wrap" id="sv-systems" aria-labelledby="svSyH">
   <div class="svc-top">
-    <div><span class="sv-ch">Chapter 03 · Connected Business Systems</span>
+    <div><span class="sv-ch">MG Connected Systems</span>
     <h2 id="svSyH" class="svc-h">Your Business Should Work as <em>One Connected System.</em></h2></div>
     <div class="svc-top-p"><p class="ab-p"><b>Your website, marketing, sales, customer management, operations and business software should not function as separate parts of your organisation.</b>When systems operate independently, information gets scattered, teams rely on manual coordination and decision-making becomes difficult.</p><p class="ab-p">We help bring these elements together through connected digital platforms, integrated systems and automated workflows.</p></div>
   </div>
@@ -1720,44 +1767,71 @@ html body .sva-r .sva-list li{flex:1 1 0;align-items:center}
 <!-- ===== CHAPTER 04 · INDUSTRY SOLUTIONS ===== -->
 <section class="svc-block wrap" id="sv-industries" aria-labelledby="svInH">
   <div class="svc-top">
-    <div><span class="sv-ch">Chapter 04 · Industry Solutions</span>
+    <div><span class="sv-ch">MG Industries</span>
     <h2 id="svInH" class="svc-h">Every Industry Works Differently. <em>Your Solutions Should Too.</em></h2></div>
     <div class="svc-top-p"><p class="ab-p"><b>Business challenges are shaped by the way an industry operates.</b>Customer expectations, workflows, systems and operational priorities vary from one industry to another.</p><p class="ab-p">We apply our capabilities with an understanding of these differences, developing digital solutions around the specific needs and priorities of each business.</p></div>
   </div>
-  <ul class="ind-grid sv-indg"><li><a class="ind-hit" href="/wholesale-distribution" aria-label="Wholesale &amp; Distribution"></a><span class="ind-n">/01</span><h3>Wholesale &amp; Distribution</h3><p>Improve inventory visibility, order management, dealer coordination and connected business operations.</p><span class="ind-go"><a class="ind-ex" href="/wholesale-distribution">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=wholesale#ws-finder">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/manufacturing" aria-label="Manufacturing"></a><span class="ind-n">/02</span><h3>Manufacturing</h3><p>Connect production information, materials, quality processes and business performance visibility.</p><span class="ind-go"><a class="ind-ex" href="/manufacturing">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=mfg#ws-finder">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/construction" aria-label="Construction"></a><span class="ind-n">/03</span><h3>Construction</h3><p>Improve project coordination, information flow, commercial visibility and connected project systems.</p><span class="ind-go"><a class="ind-ex" href="/construction">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=build#ws-finder">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/construction" aria-label="Real Estate"></a><span class="ind-n">/04</span><h3>Real Estate</h3><p>Connect marketing, property enquiries, sales management and the customer journey.</p><span class="ind-go"><a class="ind-ex" href="/construction">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=build#ws-finder">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/ecommerce" aria-label="E-commerce &amp; D2C"></a><span class="ind-n">/05</span><h3>E-commerce &amp; D2C</h3><p>Bring commerce, marketing, inventory, customer management and business performance together.</p><span class="ind-go"><a class="ind-ex" href="/ecommerce">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=d2c#ws-finder">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/logistics" aria-label="Logistics, Supply Chain &amp; 3PL"></a><span class="ind-n">/06</span><h3>Logistics, Supply Chain &amp; 3PL</h3><p>Improve shipment visibility, operational coordination, customer experience and logistics performance intelligence.</p><span class="ind-go"><a class="ind-ex" href="/logistics">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=logistics#ws-finder">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/education" aria-label="Education &amp; Training"></a><span class="ind-n">/07</span><h3>Education &amp; Training</h3><p>Connect marketing, admissions, student management, learning experiences and institutional operations.</p><span class="ind-go"><a class="ind-ex" href="/education">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=edu#ws-finder">Check your business <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li class="ind-all"><a class="ind-hit" href="/#sectors" aria-label="Explore solutions designed around your industry"></a><span class="ind-n">/All</span><h3>Explore solutions designed around your industry</h3><span class="ind-go"><a class="ind-ex" href="/#sectors">See all industries <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li></ul>
+  <ul class="ind-grid sv-indg"><li><a class="ind-hit" href="/wholesale-distribution" aria-label="Wholesale &amp; Distribution"></a><span class="ind-n">/01</span><h3>Wholesale &amp; Distribution</h3><p>Improve inventory visibility, order management, dealer coordination and connected business operations.</p><span class="ind-go"><a class="ind-ex" href="/wholesale-distribution">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=wholesale#ws-finder">Check your business solution <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/manufacturing" aria-label="Manufacturing"></a><span class="ind-n">/02</span><h3>Manufacturing</h3><p>Connect production information, materials, quality processes and business performance visibility.</p><span class="ind-go"><a class="ind-ex" href="/manufacturing">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=mfg#ws-finder">Check your business solution <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/construction" aria-label="Construction"></a><span class="ind-n">/03</span><h3>Construction</h3><p>Improve project coordination, information flow, commercial visibility and connected project systems.</p><span class="ind-go"><a class="ind-ex" href="/construction">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=build#ws-finder">Check your business solution <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/construction" aria-label="Real Estate"></a><span class="ind-n">/04</span><h3>Real Estate</h3><p>Connect marketing, property enquiries, sales management and the customer journey.</p><span class="ind-go"><a class="ind-ex" href="/construction">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=build#ws-finder">Check your business solution <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/ecommerce" aria-label="E-commerce &amp; D2C"></a><span class="ind-n">/05</span><h3>E-commerce &amp; D2C</h3><p>Bring commerce, marketing, inventory, customer management and business performance together.</p><span class="ind-go"><a class="ind-ex" href="/ecommerce">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=d2c#ws-finder">Check your business solution <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/logistics" aria-label="Logistics, Supply Chain &amp; 3PL"></a><span class="ind-n">/06</span><h3>Logistics, Supply Chain &amp; 3PL</h3><p>Improve shipment visibility, operational coordination, customer experience and logistics performance intelligence.</p><span class="ind-go"><a class="ind-ex" href="/logistics">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=logistics#ws-finder">Check your business solution <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li><a class="ind-hit" href="/education" aria-label="Education &amp; Training"></a><span class="ind-n">/07</span><h3>Education &amp; Training</h3><p>Connect marketing, admissions, student management, learning experiences and institutional operations.</p><span class="ind-go"><a class="ind-ex" href="/education">Explore <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a><a class="ind-hc" href="/where-you-stand?ind=edu#ws-finder">Check your business solution <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li><li class="ind-all"><a class="ind-hit" href="/#sectors" aria-label="Explore solutions designed around your industry"></a><span class="ind-n">/All</span><h3>Explore solutions designed around your industry</h3><span class="ind-go"><a class="ind-hc" href="/#sectors">See all industries <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></span></li></ul>
   <p class="svc-close">We combine industry understanding with the right business, digital and technology capabilities to address challenges that matter to your organisation.</p>
+<style id="ind-cta">
+html body #sv-industries .ind-grid .ind-go a.ind-ex{display:none!important}
+html body #sv-industries .ind-grid .ind-go{margin-top:auto;padding-top:14px}
+html body #sv-industries .ind-grid .ind-go a.ind-hc{position:relative;z-index:2;display:inline-flex!important;align-items:center;gap:6px;padding:7px 12px;background:#244BDB!important;color:#fff!important;font-size:12px;font-weight:600;letter-spacing:.01em;line-height:1.2;text-decoration:none;transition:background .25s}
+html body #sv-industries .ind-grid .ind-go a.ind-hc *{color:#fff!important}
+html body #sv-industries .ind-grid .ind-go a.ind-hc:hover{background:#111!important}
+html body #sv-industries .ind-grid .ind-go a.ind-hc svg{width:8px;height:8px}
+</style>
 </section>
 
 <!-- ===== CHAPTER 05 · SELECTED PROJECTS ===== -->
-<section class="svc-block cl wrap" id="sv-clients" aria-labelledby="svClH">
-  <div class="svc-top">
-    <div><span class="sv-ch">Chapter 05 · Selected Projects</span>
-    <h2 id="svClH" class="svc-h">Ideas Put <em>into Practice.</em></h2></div>
-    <div class="svc-top-p"><p class="ab-p">Our work reflects how we approach business challenges &mdash; understanding the requirement, identifying the right solution and bringing the necessary capabilities together.</p><p class="ab-p">Explore selected projects to understand our thinking, execution and the solutions we develop.</p></div>
+<style id="wb-css">
+html body #mg-work.wb{background:#0B0A0C;color:#fff;padding:clamp(56px,6.4vw,96px) 0;margin:0}
+#mg-work .wb-in{padding:0 var(--gut,clamp(20px,4vw,64px));max-width:none;margin:0}
+#mg-work .wb-head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(24px,2.6vw,40px)}
+#mg-work .wb-kick{margin:0 0 10px;font-size:13px;font-weight:600;color:#9FB4FF;letter-spacing:.01em}
+#mg-work h2{margin:0;font-size:clamp(30px,3.4vw,52px);font-weight:600;letter-spacing:-.035em;line-height:1.05;color:#fff}
+#mg-work h2 em{font-style:normal;color:#9FB4FF}
+#mg-work .wb-sub{margin:0;max-width:52ch;justify-self:end;font-size:clamp(15px,1.05vw,17px);line-height:1.6;color:rgba(255,255,255,.62);text-align:left!important}
+#mg-work .wb-grid{display:grid;grid-template-columns:1.55fr 1fr 1fr;grid-template-rows:repeat(2,clamp(220px,19vw,300px));gap:12px}
+#mg-work .wb-c{all:unset;box-sizing:border-box;position:relative;overflow:hidden;cursor:pointer;border:1px solid #1E2029;background:#15161D;display:block}
+#mg-work .wb-big{grid-row:1/3}
+#mg-work .wb-c:nth-child(4){grid-column:2/4}
+#mg-work .wb-c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s}
+#mg-work .wb-c:hover img{transform:scale(1.04);filter:brightness(.8)}
+#mg-work .wb-c:focus-visible{outline:2px solid #9FB4FF;outline-offset:3px}
+#mg-work .wb-ov{position:absolute;left:0;right:0;bottom:0;padding:clamp(16px,1.6vw,24px);display:flex;flex-direction:column;gap:6px;background:linear-gradient(to bottom,rgba(11,10,12,0),rgba(11,10,12,.9) 38%,#0B0A0C)}
+#mg-work .wb-t{font-size:12px;font-weight:600;color:rgba(255,255,255,.55);letter-spacing:.02em}
+#mg-work .wb-k{font-size:12.5px;font-weight:600;color:#9FB4FF}
+#mg-work h3{margin:0;font-size:clamp(17px,1.35vw,21px);font-weight:600;letter-spacing:-.02em;line-height:1.2;color:#fff}
+#mg-work .wb-big h3{font-size:clamp(24px,2.2vw,34px)}
+#mg-work .wb-ov p{margin:2px 0 4px;max-width:54ch;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.7);text-align:left!important}
+#mg-work .wb-m{display:flex;gap:clamp(16px,2vw,32px);padding:12px 0 6px;border-top:1px solid rgba(255,255,255,.12);margin-top:4px}
+#mg-work .wb-m span{display:flex;flex-direction:column;font-size:12px;color:rgba(255,255,255,.55);line-height:1.35}
+#mg-work .wb-m b{font-size:clamp(18px,1.5vw,24px);font-weight:600;color:#fff;letter-spacing:-.02em}
+#mg-work .wb-go{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#9FB4FF;margin-top:2px}
+#mg-work .wb-go svg{width:12px;height:10px;transition:transform .3s}
+#mg-work .wb-c:hover .wb-go svg{transform:translateX(4px)}
+#mg-work .wb-c:not(.wb-big) .wb-go{max-height:0;opacity:0;overflow:hidden;transition:max-height .35s,opacity .35s}
+#mg-work .wb-c:not(.wb-big):hover .wb-go,#mg-work .wb-c:not(.wb-big):focus-visible .wb-go{max-height:24px;opacity:1}
+@media (max-width:1000px){#mg-work .wb-head{grid-template-columns:1fr}#mg-work .wb-sub{justify-self:start}
+#mg-work .wb-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}#mg-work .wb-big{grid-row:auto;grid-column:1/3;height:420px}#mg-work .wb-c:not(.wb-big){height:260px}#mg-work .wb-c:nth-child(4){grid-column:auto}#mg-work .wb-c:nth-child(2){grid-column:1/3}}
+html body #mg-work h2{font-size:clamp(30px,3.4vw,52px)!important;color:#fff!important}html body #mg-work h2 em{color:#9FB4FF!important}
+html body #mg-work .wb-ov{background:linear-gradient(to bottom,rgba(11,10,12,0),rgba(11,10,12,.94) 30%,#0B0A0C)!important;padding-top:48px}
+@media (max-width:640px){#mg-work .wb-grid{grid-template-columns:1fr}#mg-work .wb-c{height:auto!important;min-height:0!important}#mg-work .wb-c img{position:relative;height:190px}#mg-work .wb-c:hover img{transform:none}html body #mg-work .wb-ov{position:relative;background:#15161D!important;padding-top:16px}#mg-work .wb-big,#mg-work .wb-c:nth-child(2){grid-column:auto}#mg-work .wb-big{height:auto;min-height:460px}#mg-work .wb-c:not(.wb-big){height:240px}#mg-work .wb-c:not(.wb-big) .wb-go{max-height:24px;opacity:1}#mg-work .wb-m{flex-wrap:wrap}}
+html body #mg-work .wb-head{align-items:stretch!important}
+html body #mg-work .wb-head>div{display:flex;flex-direction:column;justify-content:space-between}
+html body #mg-work .wb-kick{line-height:1!important;margin:0 0 12px!important}
+html body #mg-work h2{line-height:1!important}
+html body #mg-work .wb-sub{align-self:center;max-width:58ch!important;line-height:1.65!important;margin:0!important}
+@media (max-width:1000px){html body #mg-work .wb-sub{margin:0!important;gap:4px}}
+</style>
+<section class="wb" id="mg-work" aria-labelledby="wb-title">
+  <div class="wb-in">
+    <div class="wb-head"><div><p class="wb-kick">/ MG Projects &amp; Case Studies</p><h2 id="wb-title">Real systems. <em>Real results.</em></h2></div><p class="wb-sub">We start with how your business really runs, then build the system that fixes it. Here is what that looks like in practice.</p></div>
+    <div class="wb-grid"><button type="button" class="wb-c wb-big" data-cs="cs-printingz" aria-label="Read the OnlinePrintingz case study"><img src="/assets/case-studies/printingz-after.jpg" alt="OnlinePrintingz — case study website screenshot" loading="lazy" decoding="async"><span class="wb-ov"><span class="wb-t">OnlinePrintingz</span><span class="wb-k">Case Study · Printing &amp; E-commerce</span><h3>SaaS to In-House Platform.</h3><p>Replaced a costly, vendor-dependent storefront with a custom-owned system connecting commerce, customers, finance and production.</p><span class="wb-m"><span><b>123</b>Products fixed at checkout</span><span><b>57</b>Missing prices restored</span><span><b>6 years</b>SaaS dependency ended</span></span><span class="wb-go">Read the case study<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></span></button><button type="button" class="wb-c" data-cs="cs-techassures" aria-label="Read the TechAssures case study"><img src="/assets/case-studies/techassures-after.jpg" alt="TechAssures — case study website screenshot" loading="lazy" decoding="async"><span class="wb-ov"><span class="wb-t">TechAssures</span><span class="wb-k">Construction Consultancy</span><h3>Website to B2B Platform.</h3><span class="wb-go">Read the case study<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></span></button><button type="button" class="wb-c" data-cs="cs-buraq" aria-label="Read the Buraq AI case study"><img src="/assets/case-studies/buraq-after.jpg" alt="Buraq AI — case study website screenshot" loading="lazy" decoding="async"><span class="wb-ov"><span class="wb-t">Buraq AI</span><span class="wb-k">AI Engineering</span><h3>Complex Offer, Made Clear.</h3><span class="wb-go">Read the case study<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></span></button><button type="button" class="wb-c" data-cs="cs-aeccore" aria-label="Read the AECCORE case study"><img src="/assets/case-studies/aeccore-after.jpg" alt="AECCORE — case study website screenshot" loading="lazy" decoding="async"><span class="wb-ov"><span class="wb-t">AECCORE</span><span class="wb-k">Education</span><h3>Admissions to Placement.</h3><span class="wb-go">Read the case study<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></span></button></div>
   </div>
-  <ul class="cl-grid sv-clgrid">
-    <li style="--j:0" tabindex="0">
-      <div class="cl-f"><span class="cl-i">01</span><span class="cl-name">Printingz</span><span class="cl-tag">Case study available</span><span class="cl-more">Printing &amp; E-commerce <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></div>
-      <div class="cl-b"><span class="cl-bk">Printingz · Case Study</span><p class="cl-sum">From a costly SaaS storefront to an in-house, AI-enabled printing &amp; commerce platform.</p><button type="button" class="cl-open" data-cs="cs-printingz">Read case study <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
-    </li>
-    <li style="--j:1" tabindex="0">
-      <div class="cl-f"><span class="cl-i">02</span><span class="cl-name">TechAssures</span><span class="cl-tag">Case study available</span><span class="cl-more">Construction Consultancy <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></div>
-      <div class="cl-b"><span class="cl-bk">TechAssures · Case Study</span><p class="cl-sum">From a basic website to a search-driven B2B digital platform.</p><button type="button" class="cl-open" data-cs="cs-techassures">Read case study <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
-    </li>
-    <li style="--j:2" tabindex="0">
-      <div class="cl-f"><span class="cl-i">03</span><span class="cl-name">AECCORE</span><span class="cl-tag">Case study available</span><span class="cl-more">Education <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></div>
-      <div class="cl-b"><span class="cl-bk">AECCORE · Case Study</span><p class="cl-sum">From an education website to a connected admissions &amp; placement platform.</p><button type="button" class="cl-open" data-cs="cs-aeccore">Read case study <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
-    </li>
-    <li style="--j:3" tabindex="0">
-      <div class="cl-f"><span class="cl-i">04</span><span class="cl-name">Buraq AI</span><span class="cl-tag">Case study available</span><span class="cl-more">AI Engineering <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></div>
-      <div class="cl-b"><span class="cl-bk">Buraq AI · Case Study</span><p class="cl-sum">From a complex technical offering to a focused AI engineering website.</p><button type="button" class="cl-open" data-cs="cs-buraq">Read case study <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
-    </li>
-    <li style="--j:4" tabindex="0">
-      <div class="cl-f"><span class="cl-i">05</span><span class="cl-name">AEW</span><span class="cl-more">Engineering <svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></div>
-      <div class="cl-b"><span class="cl-bk">AEW · Scope of work</span><ul class="cl-scope" data-client="AEW"><li>Website</li></ul><span class="cl-cs">Website build · Engineering</span></div>
-    </li>
-  </ul>
 </section>
+<script id="wcs-js">document.addEventListener("click",e=>{const a=e.target.closest("#mg-work [data-cs]");if(!a)return;const d=document.getElementById(a.dataset.cs);if(!d||!d.showModal)return;e.preventDefault();d.showModal();document.documentElement.classList.add("cs-lock")});</script>
 
 <script>
 /* premium motion: masked word reveals, image unveil, inertia-smoothed scroll scrub */
@@ -1785,33 +1859,200 @@ const kick=()=>{if(!raf)raf=requestAnimationFrame(run)};addEventListener('scroll
 L.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();const t=S[i].getBoundingClientRect().top+scrollY-(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hh'))||68)-70;scrollTo({top:t,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}))})();
 </script>
 <!-- ===== CHAPTER 06 · BUSINESS ASSESSMENT ===== -->
-<section class="svc-block wrap" id="sv-assessment" aria-labelledby="svAsH">
-  <div class="sva">
-    <div class="sva-l">
-      <span class="sv-ch">Chapter 06 · Business Assessment</span>
-      <h2 id="svAsH" class="svc-h">Where Does Your Business <em>Stand Today?</em></h2>
-      <p class="sva-b">Disconnected processes, fragmented information and inefficient systems can make it difficult to understand where improvements are needed.</p>
-      <p class="ab-p">Take a closer look at how your business attracts customers, manages operations, uses technology and tracks performance.</p>
-      <p class="ab-p">Our business assessment helps identify potential gaps, areas for improvement and opportunities to build a more connected business.</p>
-      <div class="sva-gap"></div>
-      <a class="sv-ring" href="/where-you-stand#ws-finder">
-        <span class="sv-ring-btn" aria-hidden="true">
-          <svg class="fk-ring" viewBox="0 0 200 200"><defs><path id="svRgC" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#svRgC">EVALUATE YOUR BUSINESS · 5-MINUTE HEALTH CHECK · </textPath></text></svg>
-          <span class="fk-core"><svg viewBox="0 0 24 24"><path d="M6 18L18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
-        </span>
-        <span class="sv-ring-t"><b>Assess Your Business</b>5-minute health check</span>
-      </a>
+<style id="fit-port-css">
+@keyframes fkSpin{to{transform:rotate(360deg)}}
+.fk-card{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(28px,4.5vw,64px);background:#111;color:#fff;border-radius:0;overflow:hidden;isolation:isolate;transition:transform .4s var(--ease)}
+.fk-card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 90% at 100% 50%,rgba(36,75,219,.45),transparent 65%);transition:opacity .5s;opacity:.7}
+.fk-card:hover::before{opacity:1}
+.fk-card h2{margin:0;font-size:clamp(34px,4.4vw,68px);font-weight:600;letter-spacing:-.045em;line-height:1;text-wrap:balance;max-width:18ch}
+.fk-card h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:#fff;background:linear-gradient(transparent 64%,#244BDB 64%);padding:0 .06em;background-size:0 100%;background-repeat:no-repeat;transition:background-size .7s var(--ease)}
+.fk-card:hover h2 em,.fk-card:focus-visible h2 em{background-size:100% 100%}
+.fk-card p{margin:0;font-size:14.4px;line-height:1.6;color:rgba(255,255,255,.68);max-width:52ch}
+.fk-ring{position:absolute;inset:0;width:100%;height:100%;animation:fkSpin 18s linear infinite}
+.fk-ring text{font:600 10.5px var(--sans);letter-spacing:.22em;fill:rgba(255,255,255,.75)}
+.fk-card:hover .fk-ring{animation-duration:6s}
+@media (max-width:760px){.fk-card{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.fk-ring{animation:none}}
+.fk-card h2 em{font-family:var(--sans)!important;font-style:normal!important;font-weight:inherit!important;letter-spacing:inherit!important;color:var(--aub)}
+.fk-card h2 em{color:#fff!important}
+.fk-card h2{font-weight:600!important;letter-spacing:-.035em!important}
+.fk-card p{line-height:1.75!important}
+.fk-card{padding:clamp(44px,6vw,96px)!important;border-radius:0 !important}
+.fk-card h2{font-size:clamp(28px,3.2vw,48px)!important}
+.fk-card p{font-size:13.5px!important}
+.fk-ring{animation:none!important;transform:rotate(var(--spin,0deg))}
+.fk-card h2{letter-spacing:-.015em!important;line-height:1.12!important}
+.fk-card h2 em{background:none!important;color:#fff!important;padding:0!important;text-decoration:underline;text-decoration-color:#244BDB;text-decoration-thickness:.09em;text-underline-offset:.16em;text-decoration-skip-ink:auto}
+.fk-card:hover h2 em,.fk-card:focus-visible h2 em{text-decoration-color:#fff}
+.fk-card p{color:rgba(255,255,255,.78)!important}
+.fk-card .eyebrow{color:#9FB4FF!important}
+.fk-card h2 em{color:#fff!important}
+.fk2-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);background:#0D0E11;color:#fff;border:1px solid #1E2029;position:relative;overflow:hidden}
+.fk2-card::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000);mask-image:linear-gradient(90deg,transparent 30%,#000)}
+.fk2-l{position:relative;padding:clamp(40px,5.5vw,88px);display:flex;flex-direction:column;gap:22px;border-right:1px solid #1E2029}
+.fk2-l .eyebrow{color:#9FB4FF!important}
+.fk2-card h2{margin:0;color:#fff;max-width:20ch;text-wrap:balance}
+html body .fk2-card h2 em,html body .fk2-card h2 em *{font-style:normal;color:#9FB4FF!important}
+.fk2-sub{margin:0;color:rgba(255,255,255,.72)!important;max-width:52ch;font-size:var(--fs-lead)!important;line-height:1.55!important}
+.fk2-note{margin:0;font-size:13px!important;color:rgba(255,255,255,.45)!important;line-height:1.5!important}
+.fk2-r{position:relative;display:grid;place-items:center;padding:clamp(32px,4vw,64px);text-decoration:none;color:inherit;background:radial-gradient(70% 70% at 70% 40%,rgba(36,75,219,.28),transparent 70%)}
+.fk2-rep{width:100%;max-width:380px;background:#fff;color:#111;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-1.5deg);transition:transform .6s var(--ease)}
+.fk2-card:hover .fk2-rep{transform:rotate(0) translateY(-4px)}
+.fk2-rh{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--mute);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.fk2-rh span:first-child{color:var(--aub)}
+.fk2-score{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:6px;padding:20px 0 18px}
+.fk2-score b{font-size:56px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.fk2-score span{font-size:14.4px;color:var(--mute)}
+.fk2-score em{grid-column:1/-1;font-style:normal;font-size:13px;color:var(--mute);margin-top:6px}
+.fk2-bars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fk2-bars li{display:grid;grid-template-columns:120px 1fr 28px;align-items:center;gap:10px;font-size:13px}
+.fk2-bars i{height:6px;background:#EEF0F4;position:relative;overflow:hidden}
+.fk2-bars i::after{content:"";position:absolute;inset:0;background:var(--aub);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.8,.1,1)}
+.fk2.in .fk2-bars i::after{transform:scaleX(var(--v))}
+.fk2-bars li:nth-child(2) i::after{background:#111}
+.fk2-bars b{text-align:right;font-weight:600}
+.fk2-fix{margin-top:20px;padding:14px 16px;background:#F5F6F8;border-left:3px solid var(--aub)}
+.fk2-fix span{font-size:12px;font-weight:600;color:var(--aub)}
+.fk2-fix p{margin:4px 0 0;font-size:12.6px!important;line-height:1.45!important;color:#111}
+@media (max-width:900px){.fk2-card{grid-template-columns:1fr}.fk2-l{border-right:0;border-bottom:1px solid #1E2029}.fk2-bars li{grid-template-columns:100px 1fr 28px}}
+@media (prefers-reduced-motion:reduce){.fk2-bars i::after{transition:none}.fk2-rep{transition:none}}
+.fk2-act{display:flex;flex-direction:column;align-items:flex-start;gap:26px;margin-top:8px}
+.fk2-cta2{display:inline-flex;align-items:center;gap:16px;padding:8px 8px 8px 24px;background:var(--aub);color:#fff;font-size:13.5px;font-weight:600;text-decoration:none;transition:background .3s,box-shadow .3s}
+.fk2-cta2 i{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--aub);display:grid;place-items:center;font-style:normal;transition:transform .3s}
+.fk2-cta2:hover{background:#1B3BB5;box-shadow:0 10px 28px rgba(36,75,219,.35)}
+.fk2-cta2:hover i{transform:translateX(3px)}
+.fk2-cta2:focus-visible{outline:2px solid #9FB4FF;outline-offset:4px}
+.fk2-facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;list-style:none;margin:0;padding:0;width:100%}
+.fk2-facts li{display:grid;gap:4px;font-size:13px;color:rgba(255,255,255,.55);padding:0 clamp(10px,2.4vw,32px);border-left:1px solid rgba(255,255,255,.16);min-width:0}
+@media (max-width:520px){.fk2-facts{grid-template-columns:repeat(3,minmax(0,1fr))}.fk2-facts b{font-size:14.4px!important;white-space:nowrap}.fk2-facts li{font-size:12px}}
+.fk2-facts li:first-child{padding-left:0;border-left:0}
+.fk2-facts b{font-size:20px;font-weight:600;color:#fff;letter-spacing:-.01em}
+html body #fit .eyebrow:not(#_){color:#9FB4FF!important}
+html body section#fit.fk2{margin-bottom:0!important}
+html body section#fit .fk2-card{background:#0B0A0C;border-color:#0B0A0C}
+.fk2-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);background:#0D0E11;color:#fff;border:1px solid #1E2029;position:relative;overflow:hidden}
+.fk2-card::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000);mask-image:linear-gradient(90deg,transparent 30%,#000)}
+.fk2-l{position:relative;padding:clamp(40px,5.5vw,88px);display:flex;flex-direction:column;gap:22px;border-right:1px solid #1E2029}
+.fk2-l .eyebrow{color:#9FB4FF!important}
+.fk2-card h2{margin:0;color:#fff;max-width:20ch;text-wrap:balance}
+html body .fk2-card h2 em,html body .fk2-card h2 em *{font-style:normal;color:#9FB4FF!important}
+.fk2-sub{margin:0;color:rgba(255,255,255,.72)!important;max-width:52ch;font-size:var(--fs-lead)!important;line-height:1.55!important}
+.fk2-note{margin:0;font-size:13px!important;color:rgba(255,255,255,.45)!important;line-height:1.5!important}
+.fk2-r{position:relative;display:grid;place-items:center;padding:clamp(32px,4vw,64px);text-decoration:none;color:inherit;background:radial-gradient(70% 70% at 70% 40%,rgba(36,75,219,.28),transparent 70%)}
+.fk2-rep{width:100%;max-width:380px;background:#fff;color:#111;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-1.5deg);transition:transform .6s var(--ease)}
+.fk2-card:hover .fk2-rep{transform:rotate(0) translateY(-4px)}
+.fk2-rh{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--mute);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.fk2-rh span:first-child{color:var(--aub)}
+.fk2-score{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:6px;padding:20px 0 18px}
+.fk2-score b{font-size:56px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.fk2-score span{font-size:14.4px;color:var(--mute)}
+.fk2-score em{grid-column:1/-1;font-style:normal;font-size:13px;color:var(--mute);margin-top:6px}
+.fk2-bars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fk2-bars li{display:grid;grid-template-columns:120px 1fr 28px;align-items:center;gap:10px;font-size:13px}
+.fk2-bars i{height:6px;background:#EEF0F4;position:relative;overflow:hidden}
+.fk2-bars i::after{content:"";position:absolute;inset:0;background:var(--aub);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.8,.1,1)}
+.fk2.in .fk2-bars i::after{transform:scaleX(var(--v))}
+.fk2-bars li:nth-child(2) i::after{background:#111}
+.fk2-bars b{text-align:right;font-weight:600}
+.fk2-fix{margin-top:20px;padding:14px 16px;background:#F5F6F8;border-left:3px solid var(--aub)}
+.fk2-fix span{font-size:12px;font-weight:600;color:var(--aub)}
+.fk2-fix p{margin:4px 0 0;font-size:12.6px!important;line-height:1.45!important;color:#111}
+@media (max-width:900px){.fk2-card{grid-template-columns:1fr}.fk2-l{border-right:0;border-bottom:1px solid #1E2029}.fk2-bars li{grid-template-columns:100px 1fr 28px}}
+@media (prefers-reduced-motion:reduce){.fk2-bars i::after{transition:none}.fk2-rep{transition:none}}
+.fk2-act{display:flex;flex-direction:column;align-items:flex-start;gap:26px;margin-top:8px}
+.fk2-cta2{display:inline-flex;align-items:center;gap:16px;padding:8px 8px 8px 24px;background:var(--aub);color:#fff;font-size:13.5px;font-weight:600;text-decoration:none;transition:background .3s,box-shadow .3s}
+.fk2-cta2 i{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--aub);display:grid;place-items:center;font-style:normal;transition:transform .3s}
+.fk2-cta2:hover{background:#1B3BB5;box-shadow:0 10px 28px rgba(36,75,219,.35)}
+.fk2-cta2:hover i{transform:translateX(3px)}
+.fk2-cta2:focus-visible{outline:2px solid #9FB4FF;outline-offset:4px}
+.fk2-facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;list-style:none;margin:0;padding:0;width:100%}
+.fk2-facts li{display:grid;gap:4px;font-size:13px;color:rgba(255,255,255,.55);padding:0 clamp(10px,2.4vw,32px);border-left:1px solid rgba(255,255,255,.16);min-width:0}
+@media (max-width:520px){.fk2-facts{grid-template-columns:repeat(3,minmax(0,1fr))}.fk2-facts b{font-size:14.4px!important;white-space:nowrap}.fk2-facts li{font-size:12px}}
+.fk2-facts li:first-child{padding-left:0;border-left:0}
+.fk2-facts b{font-size:20px;font-weight:600;color:#fff;letter-spacing:-.01em}
+html body #fit .fk2-fix p,html body #fit .fk2-note{font-size:13.5px!important;line-height:1.6!important}
+html body main>#fit{margin-top:clamp(56px,6.6vw,96px)!important;margin-bottom:0!important}
+html body main>#clients{padding-bottom:0!important}
+html body main+footer,html body footer.nf#contact{margin-top:0!important}
+</style>
+<section class="sec fk2" id="fit" aria-labelledby="fitH">
+  <div class="fk2-card">
+    <div class="fk2-l">
+      <span class="eyebrow">MG Business Assessment</span>
+      <h2 id="fitH">Find Out What’s Holding Your Business Back. <em>In 5 Minutes.</em></h2>
+      <p id="fitD" class="fk2-sub">Answer a few short questions about how your business runs today. You get a clear score across sales, operations, systems and marketing, and the three fixes worth making first.</p>
+      <div class="fk2-act">
+        <a class="fk2-cta2" href="/where-you-stand#ws-finder"><span>Start the Health Check</span><i aria-hidden="true">→</i></a>
+        <ul class="fk2-facts" aria-label="At a glance"><li><b>5 Min</b>to complete</li><li><b>6 Sectors</b>questions written for yours</li><li><b>Instant</b>score and priorities</li></ul>
+      </div>
+      <p class="fk2-note">Confidential · No obligation · Built for manufacturing, logistics, real estate, distribution, D2C and education</p>
     </div>
-    <div class="sva-r">
-      <span class="svd-k">Evaluate your business across key areas such as:</span>
-      <ol class="sva-list"><li><span>01</span><b>Business Strategy</b><p>How clearly defined are your objectives, positioning and direction?</p></li><li><span>02</span><b>Digital Presence</b><p>How effectively does your online presence represent and support your business?</p></li><li><span>03</span><b>Customer Management</b><p>How well do you capture, manage and maintain customer relationships?</p></li><li><span>04</span><b>Business Operations</b><p>How efficiently do your internal processes and teams work?</p></li><li><span>05</span><b>Technology &amp; Systems</b><p>How effectively are your existing tools and platforms connected?</p></li><li><span>06</span><b>Automation</b><p>How much repetitive work can be streamlined or automated?</p></li><li><span>07</span><b>Marketing &amp; Growth</b><p>How effectively do you attract, convert and retain customers?</p></li></ol>
-    </div>
+    <a class="fk2-r" href="/where-you-stand#ws-finder" tabindex="-1" aria-hidden="true">
+      <div class="fk2-rep">
+        <div class="fk2-rh"><span>Sample Report</span><span>Distribution Business</span></div>
+        <div class="fk2-score"><b data-to="64">0</b><span>/100</span><em>Overall System Health</em></div>
+        <ul class="fk2-bars">
+          <li style="--v:.72"><span>Sales &amp; Enquiries</span><i></i><b>72</b></li>
+          <li style="--v:.48"><span>Operations</span><i></i><b>48</b></li>
+          <li style="--v:.55"><span>Systems &amp; Data</span><i></i><b>55</b></li>
+          <li style="--v:.81"><span>Marketing</span><i></i><b>81</b></li>
+        </ul>
+        <div class="fk2-fix"><span>Fix First</span><p>Bring retailer orders, stock and collections onto one record.</p></div>
+      </div>
+    </a>
   </div>
 </section>
+<script>
+(()=>{const sec=document.getElementById('fit');if(!sec)return;const n=sec.querySelector('.fk2-score b');let done=false;
+const run=()=>{if(done)return;done=true;sec.classList.add('in');const to=+n.dataset.to,t0=performance.now(),D=1200;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){n.textContent=to;return}
+const st=t=>{const k=Math.min(1,(t-t0)/D);n.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+'IntersectionObserver' in window?new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){run();o.disconnect()}},{threshold:.35}).observe(sec):run()})();
+</script>
 
 </main>
 
 <!-- ===== FOOTER (from previous site) ===== -->
+<style id="cap-fixes">
+html body #sv-disciplines .dt-p h3{font-size:clamp(24px,2vw,30px)!important;line-height:1.15!important}
+html body #fit p{text-align:left!important;word-spacing:normal!important}
+html body .svc-block .svc-h em{display:block}
+html body .svc-block .svc-top{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:clamp(24px,4vw,64px)!important;align-items:start!important}
+html body .svc-block .svc-top .svc-top-p{max-width:60ch!important;margin:0!important;justify-self:end}
+html body .svc-top .svc-top-p,html body .svc-block .ab-p,html body .svc-close{text-align:left!important;hyphens:none}
+html body .svc-block .ab-p,html body .svc-top-p{font-size:14.5px!important;line-height:1.65!important}
+html body .svc-top .svc-top-p .ab-p b{display:block;font-size:15.5px;color:#111;margin-bottom:6px}
+html body #sv-top{padding-bottom:clamp(40px,4.4vw,64px)!important;margin-bottom:0!important}
+html body main>section.svc-block,html body main>section#mg-work,html body main>section#fit{margin-top:clamp(56px,6.6vw,96px)!important;margin-bottom:0!important}
+html body main>section.svc-block{padding-top:0!important;padding-bottom:0!important}
+html body #sv-industries .ind-grid li{background:#F5F6F8!important;transition:background .3s,transform .3s ease,box-shadow .3s ease!important}
+html body #sv-industries .ind-grid li:hover{background:#EEF2FD!important;transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(17,17,17,.25)}
+html body #sv-industries .ind-grid li:hover h3{color:#244BDB!important}
+html body .svc-close{font-size:clamp(16px,1.3vw,19px)!important;line-height:1.55!important;max-width:62ch!important}
+html body #sv-systems .svs li{transition:transform .3s,box-shadow .3s,background .3s}
+html body #sv-systems .svs li:hover{transform:translateY(-3px);background:#EEF2FD;box-shadow:0 14px 30px -18px rgba(17,17,17,.25)}
+@media (max-width:900px){html body .svc-block .svc-top{grid-template-columns:1fr!important;align-items:start!important}html body .svc-block .svc-top .svc-top-p{justify-self:start}}
+</style>
+<style id="fk2-note-fix">html body #fit .fk2-note{text-align:left!important;text-align-last:auto!important;word-spacing:normal!important}</style>
+<style id="nf-light">
+html body footer.nf{padding-top:0!important}
+html body footer.nf .nf-top{position:relative;z-index:2;isolation:isolate;padding-top:clamp(48px,6vw,88px)!important;padding-bottom:clamp(28px,3vw,44px)!important;margin-top:0!important}
+html body footer.nf .nf-rule{display:none!important}
+html body footer.nf .nf-word{margin-top:clamp(20px,2.4vw,36px)!important}
+html body footer.nf .nf-top::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:#F7F8FA;border-bottom:1px solid #E6E8EE;z-index:-1;pointer-events:none}
+html body footer.nf .nf-top,html body footer.nf .nf-top h2,html body footer.nf .nf-top h2 span,html body footer.nf .nf-top .nf-c,html body footer.nf .nf-top .nf-c .tx,html body footer.nf .nf-top .nf-c b,html body footer.nf .nf-top .nf-c strong{color:#111!important}
+html body footer.nf .nf-top h2 em{color:#244BDB!important}
+html body footer.nf .nf-top small,html body footer.nf .nf-top .nf-c small{color:#5B606B!important}
+html body footer.nf .nf-top .nf-follow small{color:#244BDB!important}
+html body footer.nf .nf-top .nf-c,html body footer.nf .nf-top .nf-list{border-color:#E2E4EA!important}
+html body footer.nf .nf-top .nf-c .ic,html body footer.nf .nf-top .fol-t{border-color:#D5D8E0!important;color:#111!important;background:#fff!important}
+html body footer.nf .nf-top .nf-c .go{color:#5B606B!important}
+html body footer.nf .nf-top .nf-c:hover .ic,html body footer.nf .nf-top .fol-t:hover{background:#244BDB!important;border-color:#244BDB!important;color:#fff!important}
+html body footer.nf .nf-top .nf-pill{color:#111!important;border-color:#111!important;background:transparent!important}
+html body footer.nf .nf-top .nf-pill:hover,html body footer.nf .nf-top .nf-pill:focus-visible{background:#111!important;color:#fff!important}
+html body footer.nf .nf-top::after{display:none!important}
+html body footer.nf .nf-top .fol-t{border:1px solid #D5D8E0!important}
+</style>
 <footer class="nf" id="contact" aria-label="Contact and footer">
   <canvas class="nf-silk" id="nf-silk" aria-hidden="true"></canvas>
   <div class="nf-top wrap nf5">
