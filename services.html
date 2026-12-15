@@ -1723,46 +1723,10 @@ T.forEach((b,j)=>{b.addEventListener('click',()=>{user=true;show(j);run()});b.ad
 R.addEventListener('mouseenter',()=>{if(!user){clearInterval(tm);R.classList.remove('auto')}});R.addEventListener('mouseleave',run);
 const h=location.hash?P.findIndex(p=>'#'+p.id===location.hash):-1;if(h>-1){user=true;show(h)}
 new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.3}).observe(R)})();</script>
-<section class="svc-block wrap" id="sv-philosophy" aria-labelledby="svPhH">
-  <div class="svc-top">
-    <div><span class="sv-ch">MG Approach</span>
-    <h2 id="svPhH" class="svc-h">We Start with the Business, <em>Not the Technology.</em></h2></div>
-    <div class="svc-top-p"><p class="ab-p"><b>Every business has different challenges, priorities and ways of working.</b>A solution that works for one organisation may not work for another.</p><p class="ab-p">That&rsquo;s why we don&rsquo;t begin with a predefined service or technology. We first understand how your business operates, where things are disconnected and what needs to improve. Our thinking is guided by three principles.</p></div>
-  </div>
-  <div class="svc-split svc-split-2">
-    <ol class="svc-probs br-pts ph-pts" style="counter-reset:ph"><li><div><b>Understand the Bigger Picture</b><span>We look beyond individual problems to understand how customers, teams, processes, information and technology influence one another.</span></div></li><li><div><b>Solve the Right Problems</b><span>We focus on improvements that matter to your business rather than introducing technology or services without a clear purpose.</span></div></li><li><div><b>Build for Long-Term Value</b><span>We develop solutions that can work together, adapt as your business evolves and support its future growth.</span></div></li></ol>
-    <div class="svc-beyond">
-      <p class="svc-sub">The objective is not to add more tools or complexity.</p>
-      <p class="ab-p">It&rsquo;s to make your business work better as <em>a connected system.</em></p>
-    </div>
-  </div>
-  <style id="ph2-css">
-html body #sv-philosophy .svc-split{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;margin-top:clamp(24px,3vw,40px)!important}
-html body #sv-philosophy .ph-pts{display:contents!important}
-html body #sv-philosophy .ph-pts li{counter-increment:ph;list-style:none;margin:0!important;padding:clamp(22px,2.2vw,32px)!important;background:#F7F8FA!important;border:1px solid #E6E8EE!important;transition:transform .3s,box-shadow .3s,border-color .3s}
-html body #sv-philosophy .ph-pts li:hover{transform:translateY(-3px);border-color:rgba(36,75,219,.35)!important;box-shadow:0 18px 36px -22px rgba(17,17,17,.3)}
-html body #sv-philosophy .ph-pts li::before{content:"0" counter(ph);display:block!important;position:static!important;font-size:12px;font-weight:700;color:#244BDB;margin-bottom:16px}
-html body #sv-philosophy .ph-pts li b{font-size:18px!important;letter-spacing:-.015em;margin-bottom:8px!important}
-html body #sv-philosophy .ph-pts li span{font-size:14px!important;text-align:left!important}
-html body #sv-philosophy .svc-beyond{grid-column:1/-1;display:flex!important;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:0!important;padding:clamp(22px,2.4vw,34px) clamp(22px,2.6vw,40px)!important;background:#244BDB!important;border:0!important}
-html body #sv-philosophy .svc-beyond .svc-sub{margin:0!important;color:#fff!important;font-size:clamp(18px,1.6vw,24px)!important}
-html body #sv-philosophy .svc-beyond .ab-p{margin:0!important;color:rgba(255,255,255,.8)!important;font-size:15px!important}
-html body #sv-philosophy .svc-beyond .ab-p em{color:#fff!important;font-style:normal;font-weight:600}
-@media (max-width:900px){html body #sv-philosophy .svc-split{grid-template-columns:1fr!important}}
-</style>
-<style id="ph-css">#sv-philosophy .ph-pts{grid-template-columns:minmax(0,1fr)!important}#sv-philosophy .br-pts li b{display:block;font-weight:600;color:var(--ink);margin-bottom:4px}#sv-philosophy .br-pts li span{display:block;font-size:13.5px;line-height:1.6;color:var(--mute);font-weight:400}#sv-philosophy .svc-beyond{align-self:start}</style>
-</section>
+
 
 <!-- ===== CHAPTER 03 · CONNECTED BUSINESS SYSTEMS ===== -->
-<section class="svc-block wrap" id="sv-systems" aria-labelledby="svSyH">
-  <div class="svc-top">
-    <div><span class="sv-ch">MG Connected Approach</span>
-    <h2 id="svSyH" class="svc-h">Your Business Should Work as <em>One Connected System.</em></h2></div>
-    <div class="svc-top-p"><p class="ab-p"><b>Your website, marketing, sales, customer management, operations and business software should not function as separate parts of your organisation.</b>When systems operate independently, information gets scattered, teams rely on manual coordination and decision-making becomes difficult.</p><p class="ab-p">We help bring these elements together through connected digital platforms, integrated systems and automated workflows.</p></div>
-  </div>
-  <ul class="svs"><li><span class="svs-n">01</span><h3>Customer &amp; Market Systems</h3><p>Connect your website, digital presence, marketing activities and customer touchpoints to create a more consistent customer journey.</p></li><li><span class="svs-n">02</span><h3>Sales &amp; Customer Management</h3><p>Bring enquiries, customer information, sales activities and follow-ups into a more organised and visible process.</p></li><li><span class="svs-n">03</span><h3>Business Operations</h3><p>Connect workflows, internal processes and business applications to reduce repetitive work and improve coordination.</p></li><li><span class="svs-n">04</span><h3>Data &amp; Business Intelligence</h3><p>Bring information from different systems together to create a clearer view of business performance and support better decisions.</p></li></ul>
-  <p class="svc-close">The result is not simply a collection of digital tools. It is a connected business environment where information flows, processes work together and teams have better visibility.</p>
-</section>
+
 
 <!-- ===== CHAPTER 04 · INDUSTRY SOLUTIONS ===== -->
 <section class="svc-block wrap" id="sv-industries" aria-labelledby="svInH">
@@ -2277,8 +2241,8 @@ html body footer.nf .nf-top .fol-t{border:1px solid #D5D8E0!important}
   const byId=id=>PILLARS.find(p=>p.id===id);
 
   /* ---------- Header menus ---------- */
-  if(document.getElementById('pillarsDesk'))document.getElementById('pillarsDesk').innerHTML=PILLARS.map((p,i)=>`<li><a href="#sv-systems" data-pillar="${p.id}"><span class="n">${pad(i)}</span><b>${esc(p.name)}</b><small>${esc(p.cat)}</small></a></li>`).join('');
-  if(document.getElementById('footSvc'))document.getElementById('footSvc').innerHTML=PILLARS.map(p=>`<li><a href="#sv-systems" data-pillar="${p.id}">${esc(p.name)}</a></li>`).join('');
+  if(document.getElementById('pillarsDesk'))document.getElementById('pillarsDesk').innerHTML=PILLARS.map((p,i)=>`<li><a href="#sv-disciplines" data-pillar="${p.id}"><span class="n">${pad(i)}</span><b>${esc(p.name)}</b><small>${esc(p.cat)}</small></a></li>`).join('');
+  if(document.getElementById('footSvc'))document.getElementById('footSvc').innerHTML=PILLARS.map(p=>`<li><a href="#sv-disciplines" data-pillar="${p.id}">${esc(p.name)}</a></li>`).join('');
   if(document.getElementById('fArea'))document.getElementById('fArea').insertAdjacentHTML('beforeend',PILLARS.map(p=>`<option value="${esc(p.name)}">${esc(p.name)}</option>`).join(''));
 
   const root=document.documentElement;
@@ -2598,7 +2562,7 @@ onS();
 /* full-screen menu: services list */
 (()=>{const box=document.getElementById('ovSvc');if(!box)return;
  const S=['Strategy & Brand','Digital Experience','Search & Visibility','Demand Generation','Revenue Operations','Customer Experience & Retention'];
- box.innerHTML=S.map((s,i)=>`<li><a href="#sv-systems"><span>/0${i+1}</span>${s.replace('&','&amp;')}</a></li>`).join('');
+ box.innerHTML=S.map((s,i)=>`<li><a href="#sv-disciplines"><span>/0${i+1}</span>${s.replace('&','&amp;')}</a></li>`).join('');
  const dr=document.getElementById('drawer'),bg=document.getElementById('burger');
 })();
 

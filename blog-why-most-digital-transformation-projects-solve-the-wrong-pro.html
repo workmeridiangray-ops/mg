@@ -531,8 +531,8 @@ main.svc.st5>section,main.svc.st5>section+section,main.svc.st5>section:not(:firs
   const byId=id=>PILLARS.find(p=>p.id===id);
 
   /* ---------- Header menus ---------- */
-  if(document.getElementById('pillarsDesk'))document.getElementById('pillarsDesk').innerHTML=PILLARS.map((p,i)=>`<li><a href="/services#sv-systems" data-pillar="${p.id}"><span class="n">${pad(i)}</span><b>${esc(p.name)}</b><small>${esc(p.cat)}</small></a></li>`).join('');
-  if(document.getElementById('footSvc'))document.getElementById('footSvc').innerHTML=PILLARS.map(p=>`<li><a href="/services#sv-systems" data-pillar="${p.id}">${esc(p.name)}</a></li>`).join('');
+  if(document.getElementById('pillarsDesk'))document.getElementById('pillarsDesk').innerHTML=PILLARS.map((p,i)=>`<li><a href="/services#sv-disciplines" data-pillar="${p.id}"><span class="n">${pad(i)}</span><b>${esc(p.name)}</b><small>${esc(p.cat)}</small></a></li>`).join('');
+  if(document.getElementById('footSvc'))document.getElementById('footSvc').innerHTML=PILLARS.map(p=>`<li><a href="/services#sv-disciplines" data-pillar="${p.id}">${esc(p.name)}</a></li>`).join('');
   if(document.getElementById('fArea'))document.getElementById('fArea').insertAdjacentHTML('beforeend',PILLARS.map(p=>`<option value="${esc(p.name)}">${esc(p.name)}</option>`).join(''));
 
   const root=document.documentElement;
@@ -850,7 +850,7 @@ onS();
 /* full-screen menu: services list */
 (()=>{const box=document.getElementById('ovSvc');if(!box)return;
  const S=['Strategy & Brand','Digital Experience','Search & Visibility','Demand Generation','Revenue Operations','Customer Experience & Retention'];
- box.innerHTML=S.map((s,i)=>`<li><a href="/services#sv-systems"><span>/0${i+1}</span>${s.replace('&','&amp;')}</a></li>`).join('');
+ box.innerHTML=S.map((s,i)=>`<li><a href="/services#sv-disciplines"><span>/0${i+1}</span>${s.replace('&','&amp;')}</a></li>`).join('');
  const dr=document.getElementById('drawer'),bg=document.getElementById('burger');
 })();
 
