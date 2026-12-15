@@ -2013,23 +2013,47 @@ html body .cw-card:hover .cw-num{color:rgba(36,75,219,.18)}
 html body main>#work{margin-top:clamp(56px,6.6vw,96px)!important}
 html body main>#clients{margin-top:clamp(56px,6.6vw,96px)!important;padding-bottom:clamp(56px,6.6vw,96px)}
 </style>
-<section class="work" id="work" aria-labelledby="work-title">
-    <div class="work-stage">
-      <div class="work-layer">
-        <div class="work-track" id="work-track">
-          <div class="wpanel wtitle">
-            <div class="title-block">
-              <p class="wkick">MG Projects &amp; Case Studies</p>
-              <h2 id="work-title" aria-label="Real Systems. Real Results."><span class="split" style="--d:0s">Real Systems.</span><br><span class="split wt-hi" style="--d:.2s">Real Results.</span></h2>
-              <p class="wsub">We start with how your business really runs, then build the system that fixes it. Here is what that looks like in practice.</p>
-              <ol class="wt-steps"><li><b>01</b><span>The Problem</span><em>Where work slowed down</em></li><li><b>02</b><span>The System</span><em>What we connected</em></li><li><b>03</b><span>The Result</span><em>What changed</em></li></ol>
-              <button type="button" class="wgo wt-go" id="w-explore">Explore the Work<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<style id="wb-css">
+html body #mg-work.wb{background:#0B0A0C;color:#fff;padding:clamp(56px,6.4vw,96px) 0;margin:0}
+#mg-work .wb-in{padding:0 var(--gut,clamp(20px,4vw,64px));max-width:1440px;margin:0 auto}
+#mg-work .wb-head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(24px,2.6vw,40px)}
+#mg-work .wb-kick{margin:0 0 10px;font-size:13px;font-weight:600;color:#9FB4FF;letter-spacing:.01em}
+#mg-work h2{margin:0;font-size:clamp(30px,3.4vw,52px);font-weight:600;letter-spacing:-.035em;line-height:1.05;color:#fff}
+#mg-work h2 em{font-style:normal;color:#9FB4FF}
+#mg-work .wb-sub{margin:0;max-width:52ch;justify-self:end;font-size:clamp(15px,1.05vw,17px);line-height:1.6;color:rgba(255,255,255,.62);text-align:left!important}
+#mg-work .wb-grid{display:grid;grid-template-columns:1.55fr 1fr 1fr;grid-template-rows:repeat(2,clamp(220px,19vw,300px));gap:12px}
+#mg-work .wb-c{all:unset;box-sizing:border-box;position:relative;overflow:hidden;cursor:pointer;border:1px solid #1E2029;background:#15161D;display:block}
+#mg-work .wb-big{grid-row:1/3}
+#mg-work .wb-c:nth-child(4){grid-column:2/4}
+#mg-work .wb-c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s}
+#mg-work .wb-c:hover img{transform:scale(1.04);filter:brightness(.8)}
+#mg-work .wb-c:focus-visible{outline:2px solid #9FB4FF;outline-offset:3px}
+#mg-work .wb-ov{position:absolute;left:0;right:0;bottom:0;padding:clamp(16px,1.6vw,24px);display:flex;flex-direction:column;gap:6px;background:linear-gradient(to bottom,rgba(11,10,12,0),rgba(11,10,12,.9) 38%,#0B0A0C)}
+#mg-work .wb-t{font-size:12px;font-weight:600;color:rgba(255,255,255,.55);letter-spacing:.02em}
+#mg-work .wb-k{font-size:12.5px;font-weight:600;color:#9FB4FF}
+#mg-work h3{margin:0;font-size:clamp(17px,1.35vw,21px);font-weight:600;letter-spacing:-.02em;line-height:1.2;color:#fff}
+#mg-work .wb-big h3{font-size:clamp(24px,2.2vw,34px)}
+#mg-work .wb-ov p{margin:2px 0 4px;max-width:54ch;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.7);text-align:left!important}
+#mg-work .wb-m{display:flex;gap:clamp(16px,2vw,32px);padding:12px 0 6px;border-top:1px solid rgba(255,255,255,.12);margin-top:4px}
+#mg-work .wb-m span{display:flex;flex-direction:column;font-size:12px;color:rgba(255,255,255,.55);line-height:1.35}
+#mg-work .wb-m b{font-size:clamp(18px,1.5vw,24px);font-weight:600;color:#fff;letter-spacing:-.02em}
+#mg-work .wb-go{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#9FB4FF;margin-top:2px}
+#mg-work .wb-go svg{width:12px;height:10px;transition:transform .3s}
+#mg-work .wb-c:hover .wb-go svg{transform:translateX(4px)}
+#mg-work .wb-c:not(.wb-big) .wb-go{max-height:0;opacity:0;overflow:hidden;transition:max-height .35s,opacity .35s}
+#mg-work .wb-c:not(.wb-big):hover .wb-go,#mg-work .wb-c:not(.wb-big):focus-visible .wb-go{max-height:24px;opacity:1}
+@media (max-width:1000px){#mg-work .wb-head{grid-template-columns:1fr}#mg-work .wb-sub{justify-self:start}
+#mg-work .wb-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}#mg-work .wb-big{grid-row:auto;grid-column:1/3;height:420px}#mg-work .wb-c:not(.wb-big){height:260px}#mg-work .wb-c:nth-child(4){grid-column:auto}#mg-work .wb-c:nth-child(2){grid-column:1/3}}
+html body #mg-work h2{font-size:clamp(30px,3.4vw,52px)!important;color:#fff!important}html body #mg-work h2 em{color:#9FB4FF!important}
+html body #mg-work .wb-ov{background:linear-gradient(to bottom,rgba(11,10,12,0),rgba(11,10,12,.94) 30%,#0B0A0C)!important;padding-top:48px}
+@media (max-width:640px){#mg-work .wb-grid{grid-template-columns:1fr}#mg-work .wb-c{height:auto!important;min-height:0!important}#mg-work .wb-c img{position:relative;height:190px}#mg-work .wb-c:hover img{transform:none}html body #mg-work .wb-ov{position:relative;background:#15161D!important;padding-top:16px}#mg-work .wb-big,#mg-work .wb-c:nth-child(2){grid-column:auto}#mg-work .wb-big{height:auto;min-height:460px}#mg-work .wb-c:not(.wb-big){height:240px}#mg-work .wb-c:not(.wb-big) .wb-go{max-height:24px;opacity:1}#mg-work .wb-m{flex-wrap:wrap}}
+</style>
+<section class="wb" id="mg-work" aria-labelledby="wb-title">
+  <div class="wb-in">
+    <div class="wb-head"><div><p class="wb-kick">/ MG Projects &amp; Case Studies</p><h2 id="wb-title">Real systems. <em>Real results.</em></h2></div><p class="wb-sub">We start with how your business really runs, then build the system that fixes it. Here is what that looks like in practice.</p></div>
+    <div class="wb-grid"><button type="button" class="wb-c wb-big" data-cs="cs-printingz" aria-label="Read the OnlinePrintingz case study"><img src="/assets/case-studies/printingz-after.jpg" alt="OnlinePrintingz — case study website screenshot" loading="lazy" decoding="async"><span class="wb-ov"><span class="wb-t">OnlinePrintingz</span><span class="wb-k">Case Study · Printing &amp; E-commerce</span><h3>SaaS to In-House Platform.</h3><p>Replaced a costly, vendor-dependent storefront with a custom-owned system connecting commerce, customers, finance and production.</p><span class="wb-m"><span><b>123</b>Products fixed at checkout</span><span><b>57</b>Missing prices restored</span><span><b>6 years</b>SaaS dependency ended</span></span><span class="wb-go">Read the case study<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></span></button><button type="button" class="wb-c" data-cs="cs-techassures" aria-label="Read the TechAssures case study"><img src="/assets/case-studies/techassures-after.jpg" alt="TechAssures — case study website screenshot" loading="lazy" decoding="async"><span class="wb-ov"><span class="wb-t">TechAssures</span><span class="wb-k">Construction Consultancy</span><h3>Website to B2B Platform.</h3><span class="wb-go">Read the case study<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></span></button><button type="button" class="wb-c" data-cs="cs-buraq" aria-label="Read the Buraq AI case study"><img src="/assets/case-studies/buraq-after.jpg" alt="Buraq AI — case study website screenshot" loading="lazy" decoding="async"><span class="wb-ov"><span class="wb-t">Buraq AI</span><span class="wb-k">AI Engineering</span><h3>Complex Offer, Made Clear.</h3><span class="wb-go">Read the case study<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></span></button><button type="button" class="wb-c" data-cs="cs-aeccore" aria-label="Read the AECCORE case study"><img src="/assets/case-studies/aeccore-after.jpg" alt="AECCORE — case study website screenshot" loading="lazy" decoding="async"><span class="wb-ov"><span class="wb-t">AECCORE</span><span class="wb-k">Education</span><h3>Admissions to Placement.</h3><span class="wb-go">Read the case study<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></span></button></div>
+  </div>
+</section>
 <section class="cl" id="clients" aria-labelledby="clH">
   <div class="cl-head wrap">
     <h2 id="clH" class="cl-t"><span class="eyebrow">MG Clients</span>Businesses we work with</h2>
@@ -2194,77 +2218,10 @@ const st=t=>{const k=Math.min(1,(t-t0)/D);n.textContent=Math.round(to*(1-Math.po
 'IntersectionObserver' in window?new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){run();o.disconnect()}},{threshold:.35}).observe(sec):run()})();
 </script>
 
-<script id="work-port-js">(()=>{const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const narrow=matchMedia('(max-width:860px)');const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
-if(!document.getElementById('work'))return;
-
-const WORK=[
- {cs:'cs-printingz',img:'/assets/case-studies/printingz-after.jpg',title:'OnlinePrintingz',big:'SaaS to In-House Platform.',kick:'Case Study · Printing & E-commerce',desc:'Replaced a costly, vendor-dependent storefront with a custom-owned system connecting commerce, customers, finance and production.',chain:['Storefront','Orders','Production','GST & Finance'],m:[['123','Products fixed at checkout'],['57','Missing prices restored'],['6 years','SaaS dependency ended']]},
- {cs:'cs-techassures',img:'/assets/case-studies/techassures-after.jpg',title:'TechAssures',big:'Website to B2B Platform.',kick:'Case Study · Construction Consultancy',desc:'Rebuilt a basic corporate website into a search-driven B2B platform connecting service discovery, industry expertise and business enquiries.',chain:['Research','Services','Content','Enquiries'],m:[['21','Competitors analysed'],['14','Core pages'],['125','Supporting articles']]},
- {cs:'cs-buraq',img:'/assets/case-studies/buraq-after.jpg',title:'Buraq AI',big:'Complex Offer, Made Clear.',kick:'Case Study · AI Engineering',desc:'A focused website that explains AI engineering to founders and CTOs, builds delivery confidence and makes the next step obvious.',chain:['Discovery','Prototyping','Engineering','Deployment'],m:[['3','Service areas'],['4','Delivery stages'],['4','Credibility elements']]},
- {cs:'cs-aeccore',img:'/assets/case-studies/aeccore-after.jpg',title:'AECCORE',big:'Admissions to Placement.',kick:'Case Study · Education',desc:'Connected course discovery, student enquiries, admissions and placement into one structured digital platform.',chain:['Courses','Enquiries','Admissions','Placement'],m:[['7','Scope areas'],['6','Core builds'],['3','Journeys connected']]}];
-const ARW='<svg viewBox="0 0 10 9" aria-hidden="true"><path d="M5.47372 8.652V6.552L8.32972 3.752V4.9L5.47372 2.1V0L9.32372 3.836V4.816L5.47372 8.652ZM0 5.11V3.542H8.60972V5.11H0Z"/></svg>';
-function wbtnHTML(label){return`<span class="ul" aria-hidden="true"></span><span class="ar l" aria-hidden="true">${ARW}</span><span class="wd" aria-hidden="true">${[...label].map((c,i)=>`<span style="--i:${i}">${c===' '?' ':c}</span>`).join('')}</span><span class="ar r" aria-hidden="true">${ARW}</span>`}
-const W_AC=['#244BDB','#0E9F6E','#E8590C','#7C3AED','#0891B2','#DB2777','#B45309','#DC2626'];
-function wFrame(c,i){const a=W_AC[i%W_AC.length],u=(c.title||'').toLowerCase().replace(/[^a-z0-9]+/g,'')+'.app';
-  const body=c.img?`<img class="wcover" src="${c.img}" alt="${(c.title||'')+' — case study website screenshot'}" width="1600" height="840" loading="lazy" decoding="async">`:`<div class="mk" style="--a:${a}"><div class="sd"><i></i><i></i><i></i><i></i><i></i></div><div class="mn"><div class="kp"><i></i><i></i><i></i></div><div class="ch">${[45,70,52,86,64,92,74].map(h=>`<i style="height:${h}%"></i>`).join('')}</div></div></div>`;
-  return`<div class="wfr" aria-hidden="true"><div class="wtb"><em></em><em></em><em></em><b>${u}</b></div>${body}</div>`}
-function chainSvg(ch,seed){
-  const w=670,h=460,n=ch.length,pts=ch.map((c,i)=>[120+i*(w-240)/(n-1),210+Math.sin(i*1.7+seed)*58]);
-  let d='';for(let i=1;i<n;i++){const a=pts[i-1],b=pts[i],mx=(a[0]+b[0])/2;d+=(i===1?`M${a[0]},${a[1]} `:'')+`C${mx},${a[1]} ${mx},${b[1]} ${b[0]},${b[1]} `}
-  const amb=Array.from({length:34},(_,k)=>{const x=(Math.sin(k*12.9+seed)*.5+.5)*w,y=(Math.cos(k*7.3+seed*2)*.5+.5)*h;return`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="1.3" style="fill:#676B76;opacity:.45"/>`}).join('');
-  const nodes=pts.map((p,i)=>`<circle class="${i===0||i===n-1?'hot':''}" cx="${p[0]}" cy="${p[1]}" r="6"/><text x="${p[0]}" y="${p[1]-20}" text-anchor="middle">${ch[i].toUpperCase()}</text>`).join('');
-  return`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${amb}<path d="${d}"/>${nodes}${reduced?'':`<circle class="pk" r="4.5"><animateMotion dur="${3.2+seed*.6}s" repeatCount="indefinite" path="${d}"/></circle>`}</svg>`;
-}
-const WTOOLS=[["Manufacturing","Quotation Calculator","Accurate quotes in under a minute","manufacturing"],["Logistics, Supply Chain & 3PL","Fleet Tracking Dashboard","Vehicles, trips and drivers live","logistics"],["Construction & Real Estate","Job Pipeline Tracker","Every job from enquiry to invoice","construction"],["Wholesale & Distribution","Inventory &amp; Reorder Dashboard","Stock levels with reorder alerts","wholesale"],["E-commerce & D2C Brands","Marketplace Sync Dashboard","Stock and orders across marketplaces","ecommerce"],["Education & Training","Appointment Scheduler","Bookings, reminders and calendars","education"]];
-const wSec=document.getElementById('work'),wLayer=wSec.querySelector('.work-layer'),wTrack=document.getElementById('work-track'),wTitle=wSec.querySelector('.wtitle');
-wTrack.insertAdjacentHTML('beforeend',WORK.map((c,i)=>`<div class="wpanel wcard"><span class="wline" style="--ld:${(i*.1).toFixed(1)}s"></span><div class="winner"><div class="wcard-in">
-  <a class="wimg" href="${c.cs?'#'+c.cs:c.href}" ${c.cs?`data-cs="${c.cs}"`:''} aria-label="${c.title}: ${c.cs?'read the case study':'see the product'}">${wFrame(c,i)}<span class="kick">${c.kick}</span><span class="big" aria-hidden="true">${c.big}</span></a>
-  <div class="wmeta"><h3>${c.title}</h3><div class="wrow"><p>${c.desc}</p><a class="wgo" href="${c.cs?'#'+c.cs:c.href}" ${c.cs?`data-cs="${c.cs}"`:''}>${c.cs?'Read the Case Study':'See the Product'}<svg viewBox="0 0 12 10" aria-hidden="true"><path d="M1 5h9M6.5 1.5 10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div></div>
-</div></div></div>`).join('')+`<div class="wpanel wcard wtools"><span class="wline" style="--ld:${(WORK.length*.1).toFixed(1)}s"></span><div class="winner"><div class="wcard-in"><p class="wt-k">Business Tools</p><h3 class="wt-h">One built-in tool per industry.</h3><ol class="wt-list">${WTOOLS.map((t,k)=>`<li><a href="/${t[3]}"><span class="n">${String(k+1).padStart(2,'0')}</span><span class="t">${t[1]}<small>${t[0]} &middot; ${t[2]}</small></span></a></li>`).join('')}</ol></div></div></div><div class="wedge" aria-hidden="true"><i></i><svg viewBox="0 0 13 13"><line x1="6.5" y1="0" x2="6.5" y2="13"/><line x1="0" y1="6.5" x2="13" y2="6.5"/></svg></div>`);
-document.querySelectorAll('.wbtn[data-label]').forEach(b=>{const t=b.dataset.label;b.innerHTML=wbtnHTML(t);if(b.tagName==='A')b.setAttribute('aria-label',t);else b.setAttribute('aria-label',t)});
-document.getElementById('w-explore').addEventListener('click',()=>{if(wStacked()){wCards[0].el.scrollIntoView({behavior:reduced?'auto':'smooth'});return}const top=wSec.getBoundingClientRect().top+scrollY;scrollTo({top:top+Math.min(wTS,innerWidth*.62*1.33),behavior:reduced?'auto':'smooth'})});
-wTitle.querySelectorAll('.split .c').forEach((c,i)=>c.style.setProperty('--i',i));
-const wCards=[...wTrack.querySelectorAll('.wcard')].map(el=>({el,inner:el.querySelector('.winner')})),wEdge=wTrack.querySelector('.wedge');
-let wO=0,wTS=0,wSl=0;
-const wStacked=()=>narrow.matches;
-function layoutWork(){
-  if(wStacked()){window.__apHold=0;wSec.style.height='';wTrack.style.transform='';wLayer.style.transform='';wCards.forEach(c=>{c.inner.style.transform='';c.el.classList.add('in','lined')});wTitle.querySelectorAll('.split').forEach(x=>x.classList.add('in'));return}
-  wTrack.style.transform='none';wO=Math.max(0,wTrack.scrollWidth-innerWidth);wTS=wO*0.85;wSl=0;window.__apHold=0;
-  wSec.style.height=(innerHeight+wTS+wSl)+'px';
-  if(typeof layoutAp==='function'){layoutAp()}
-}
-function workScroll(){
-  if(wStacked())return;
-  const b=wSec.getBoundingClientRect(),w=innerWidth,y=clamp(-b.top,0,wTS+wSl);
-  const k=wTS?clamp(y/wTS):1,M=wSl?clamp((y-wTS)/wSl):0,S=k*wO;
-  wTrack.style.transform=`translate3d(${(-S).toFixed(1)}px,0,0)`;
-  wLayer.style.transform=`translate3d(${(-w*M).toFixed(1)}px,0,0)`;
-  if(b.top<innerHeight*.55)wTitle.querySelectorAll('.split').forEach(x=>x.classList.add('in'));
-  const A=.5*w,R=.5*w;
-  wCards.forEach((c,t)=>{const r=(A+t*R+R/2-S)/w,l=reduced?0:r>1.2?550:r>.5?550*Math.pow(1-(1.2-r)/.7,3):0;
-    c.inner.style.transform=`translate3d(0,${l.toFixed(1)}px,0)`;
-    if(r<1.05&&b.top<innerHeight*.5)c.el.classList.add('in');if(r<1&&b.top<innerHeight*.5)c.el.classList.add('lined')});
-  const right=wTrack.scrollWidth-S-w*M,n=right<=w?clamp((w-right)/w):0;
-  wEdge.style.setProperty('--n',n.toFixed(3));wEdge.style.setProperty('--po',n>.01&&right>=0?1:0);
-}
 
 
-let raf=0;const onS=()=>{raf=0;workScroll()};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(onS)},{passive:true});
-let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{layoutWork();workScroll()},120)});
-narrow.addEventListener&&narrow.addEventListener('change',()=>{layoutWork();workScroll()});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{layoutWork();workScroll()});
-addEventListener('load',()=>{layoutWork();workScroll()});
-layoutWork();workScroll();
-})();</script>
-<script id="big-anim-js">
-(()=>{const go=()=>{const cards=document.querySelectorAll('#work .wcard');if(!cards.length)return setTimeout(go,200);
-document.querySelectorAll('#work .wimg .big').forEach(b=>{if(b.dataset.split)return;b.dataset.split=1;const t=b.textContent.trim();b.innerHTML=t.split(/\s+/).map((w,k)=>`<span class="bw"><span style="--k:${k}">${w}</span></span>`).join(' ')});
-if(!('IntersectionObserver' in window)){cards.forEach(c=>c.classList.add('bin'));return}
-const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('bin',e.isIntersecting)}),{threshold:.35});cards.forEach(c=>io.observe(c))};
-document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go()})();
-</script>
 <script id="wcs-js">
-document.addEventListener('click',e=>{const a=e.target.closest('#work [data-cs]');if(!a)return;const d=document.getElementById(a.dataset.cs);if(!d||!d.showModal)return;e.preventDefault();d.showModal();document.documentElement.classList.add('cs-lock')});
+document.addEventListener('click',e=>{const a=e.target.closest('#mg-work [data-cs]');if(!a)return;const d=document.getElementById(a.dataset.cs);if(!d||!d.showModal)return;e.preventDefault();d.showModal();document.documentElement.classList.add('cs-lock')});
 </script>
 
 
