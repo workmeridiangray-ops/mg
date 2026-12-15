@@ -1680,8 +1680,9 @@ html body .sva-r .sva-list li{flex:1 1 0;align-items:center}
   <div class="igo">
     <div class="igo-l">
       <span class="sv-ch">MG Connected Approach</span>
-      <h2 id="svIgH" class="svc-h igo-h">Three Capabilities.<br> One <em>Connected</em><br> Business System.</h2>
+      <h2 id="svIgH" class="svc-h igo-h">Three capabilities. <em>One connected business system.</em></h2>
       <p class="ab-p igo-p">We bring business strategy, customer growth and technology together to improve how your business works and grows.</p>
+      <div class="igo-chips"><span class="igo-rk">The result</span><span class="igo-chip">Better customer growth</span><span class="igo-chip">More operational efficiency</span><span class="igo-chip">Informed decisions</span></div>
     </div>
     <div class="igo-stage">
       <div class="igo-glow" aria-hidden="true"></div>
@@ -2858,5 +2859,13 @@ function run(){clearInterval(timer);timer=null;if(!mq.matches||rm.matches||!vis|
 cs.forEach((c,j)=>{c.addEventListener('mouseenter',()=>{hover=true;show(j);run()});c.addEventListener('mouseleave',()=>{hover=false;run()})});
 show(0);new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.3}).observe(st);mq.addEventListener&&mq.addEventListener('change',run);
 })();</script>
+<style id="igo-left">
+html body #sv-integrated .igo-h{max-width:22ch}
+html body #sv-integrated .igo-p{max-width:46ch!important;margin-top:14px!important;font-size:14.5px!important;line-height:1.65!important}
+.igo-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
+.igo-rk{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#244BDB;margin-right:6px}
+.igo-chip{font-size:13px;font-weight:600;padding:8px 12px;background:#EEF2FD;color:#244BDB}
+html body #sv-integrated .igo-res{display:none!important}
+</style>
 </body>
 </html>
