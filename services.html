@@ -1827,6 +1827,23 @@ html body section#sv-connected h2#dmH{max-width:none;margin:0 0 18px}
 <script id="dm-head-js">(()=>{const h=document.getElementById('dmH');if(!h)return;const W=[...h.querySelectorAll('.rw')];let raf=0;
 const go=()=>{raf=0;const r=h.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.9-r.top)/(vh*.55)));const n=Math.round(p*W.length);W.forEach((w,i)=>w.classList.toggle('on',i<n))};
 addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(go)},{passive:true});addEventListener('resize',go);go()})();</script>
+<style id="dm-card-white">
+html body #sv-connected .dm-card{background:#fff!important;border-color:#fff!important}
+html body #sv-connected .dm-name{color:#0B0C10!important}
+html body #sv-connected .dm-row,html body #sv-connected .dm-links{border-top-color:#E6E8EE!important}
+html body #sv-connected .dm-row span,html body #sv-connected .dm-links>span{color:#8A8F9B!important}
+html body #sv-connected .dm-row.off{background:#FDF1F2;border-top:0!important;padding:14px 14px!important;margin-top:4px;box-shadow:inset 3px 0 #C8102E}
+html body #sv-connected .dm-row.off span{color:#C8102E!important}
+html body #sv-connected .dm-row.off p{color:#7A1F2B!important}
+html body #sv-connected .dm-row.on{padding-left:14px!important;padding-right:14px!important}
+html body #sv-connected .dm-row.on span{color:#244BDB!important}
+html body #sv-connected .dm-row.on p{color:#0B0C10!important}
+html body #sv-connected .dm-links{padding-left:14px;padding-right:14px}
+html body #sv-connected .dm-prog{background:#E6E8EE!important}
+html body #sv-connected .dm-prog i{background:#244BDB!important}
+html body #sv-connected .dm-lc button{border-color:#C7D2FA!important;background:#EEF2FD!important;color:#244BDB!important}
+html body #sv-connected .dm-lc button:hover{background:#244BDB!important;border-color:#244BDB!important;color:#fff!important}
+</style>
 <script id="dm-js">(()=>{const S=document.getElementById('sv-connected');if(!S)return;const D=JSON.parse(document.getElementById('dm-data').textContent);
 const nodes=[...S.querySelectorAll('.dm-n')],chips=[...S.querySelectorAll('.dm-chip')],spokes=[...S.querySelectorAll('.dm-spokes line')],rel=S.querySelector('.dm-rel');
 const P=nodes.map(n=>{const c=n.querySelector('.nb');return [+c.getAttribute('cx'),+c.getAttribute('cy')]});
