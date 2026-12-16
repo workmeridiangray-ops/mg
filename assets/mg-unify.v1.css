@@ -61,6 +61,16 @@ html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled) .logo .wm span,
 html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled) .logo .wm i{color:#BFD0FF!important}
 html body .hero-track .hero:not(#_){top:0!important;height:100vh!important;height:100svh!important;padding-top:calc(var(--hh) + env(safe-area-inset-top,0px) + clamp(18px,3vh,36px))!important}
 }
-/* glass header over the banner */
-html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled):not(#_){background:rgba(255,255,255,.1)!important;-webkit-backdrop-filter:blur(14px) saturate(140%)!important;backdrop-filter:blur(14px) saturate(140%)!important;border-bottom:1px solid rgba(255,255,255,.18)!important}
-@media (min-width:861px){html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled):not(#_){background:rgba(255,255,255,.1)!important;-webkit-backdrop-filter:blur(14px) saturate(140%)!important;backdrop-filter:blur(14px) saturate(140%)!important;border-bottom:1px solid rgba(255,255,255,.18)!important}}
+/* Header option 1: clear over the banner, white glass after scrolling */
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2){background:rgba(255,255,255,.93)!important;-webkit-backdrop-filter:blur(16px) saturate(150%)!important;backdrop-filter:blur(16px) saturate(150%)!important;border-bottom:1px solid rgba(17,17,17,.08)!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .logo .wm{color:#111!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .logo .wm span,html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .logo .tag{color:#5B606B!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .logo .wm i{color:#244BDB!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .logo::before{background:#111!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .nav-contact{color:#111!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger{background:#244BDB!important;color:#fff!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger .lines{background:rgba(255,255,255,.18)!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger .lines::before,html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger .lines::after{background:#fff!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover{background:#0B0A0C!important;color:#fff!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover .lines{background:rgba(255,255,255,.18)!important}
+html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover .lines::before,html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover .lines::after{background:#fff!important}
