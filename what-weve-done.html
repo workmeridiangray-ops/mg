@@ -1757,6 +1757,17 @@ html body :is(.csb-k,.wt-sub .s5-k,.mg-help-k):not(#_){color:#9FB4FF!important}
 .pt-old .s5-lt>div:first-child{display:none}
 .pt .pt-dev{align-self:start}
 .pt .pt-v10{align-items:start}
+.pt .pt-list{border-top:1px solid #E2E4EA}
+.pt .pt-list li,.pt .pt-list li:hover,.pt .pt-list li.on{background:none;box-shadow:none}
+.pt .pt-list li>button{grid-template-columns:24px minmax(0,1fr);gap:28px;padding:10px 0;transition:padding-left .4s cubic-bezier(.2,.8,.1,1)}
+.pt .pt-list li>button:hover{padding-left:10px}
+.pt .pt-list .pt-go{display:none}
+.pt .pt-list .pt-n{font-size:12px;font-weight:400;color:#8A8F9B}
+.pt .pt-list .pt-t b{font-size:clamp(17px,1.5vw,21px);font-weight:400;letter-spacing:-.02em;line-height:1.15;color:#0B0A0C;transition:color .25s}
+.pt .pt-list .pt-t small{margin-top:3px;font-size:12px;color:#8A8F9B;line-height:1.4}
+.pt .pt-list li.on .pt-t b,.pt .pt-list li.on .pt-n{color:#244BDB}
+.pt .pt-v10{grid-template-columns:minmax(0,.75fr) minmax(0,1.7fr)}
+@media (max-width:900px){.pt .pt-v10{grid-template-columns:minmax(0,1fr)}.pt .pt-list li>button{gap:16px}}
 .pt .pt-dev{padding-right:110px}
 .pt .pt-lap2{background:#1C1D21;border-radius:30px;padding:18px;box-shadow:0 0 0 2px #3A3C42 inset,0 40px 70px -40px rgba(17,17,17,.55);position:relative}
 .pt .pt-lap2::before{content:"";position:absolute;top:7px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#3A3C42}
