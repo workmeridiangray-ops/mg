@@ -40,3 +40,24 @@ html body footer.nf .nf-top .nf-pill{color:#111!important;border-color:#111!impo
 html body footer.nf .nf-top .nf-pill:hover,html body footer.nf .nf-top .nf-pill:focus-visible{background:#111!important;color:#fff!important}
 html body footer.nf .nf-top::after{display:none!important}
 html body footer.nf .nf-top .fol-t{border:1px solid #D5D8E0!important}
+
+/* ---------- Header over the blue banner (full-screen banner) ---------- */
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head{margin-bottom:calc(-1 * (var(--hh) + 1px + env(safe-area-inset-top,0px)))!important}
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled){background:transparent!important;border-bottom-color:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .logo::before{background:#fff!important}
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .logo .wm{color:#fff!important}
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .logo .wm span,html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .logo .tag{color:rgba(255,255,255,.7)!important}
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .logo .wm i{color:#BFD0FF!important}
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .burger:not(#_){background:#fff!important;color:#1C3FD6!important}
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .burger:not(#_) .lines{background:rgba(28,63,214,.12)!important}
+html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .burger:not(#_) .lines::before,html:not(.locked) body:has(main>section.ihb:first-of-type) .site-head:not(.scrolled) .burger:not(#_) .lines::after{background:#1C3FD6!important}
+html body main>section.ihb:first-of-type:not(#_){min-height:100vh!important;min-height:100svh!important;padding-top:calc(var(--hh) + env(safe-area-inset-top,0px))!important;box-sizing:border-box}
+@media (min-width:861px){
+html:not(.locked) body:has(main>#hero) .site-head{margin-bottom:calc(-1 * (var(--hh) + 1px + env(safe-area-inset-top,0px)))!important}
+html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled){background:transparent!important;border-bottom-color:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled) .logo::before{background:#fff!important}
+html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled) .logo .wm{color:#fff!important}
+html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled) .logo .wm span,html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled) .logo .tag{color:rgba(255,255,255,.7)!important}
+html:not(.locked) body:has(main>#hero) .site-head:not(.scrolled) .logo .wm i{color:#BFD0FF!important}
+html body .hero-track .hero:not(#_){top:0!important;height:100vh!important;height:100svh!important;padding-top:calc(var(--hh) + env(safe-area-inset-top,0px) + clamp(18px,3vh,36px))!important}
+}
