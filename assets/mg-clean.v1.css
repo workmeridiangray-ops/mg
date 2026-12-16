@@ -44,3 +44,10 @@ html body #sectors .sec-card:not(#_):hover{border-color:rgba(36,75,219,.45)!impo
 html body #sectors .sec-card .n:not(#_){color:#244BDB!important;font-size:12px!important;font-weight:700!important}
 html body main>#offerings:not(#_){margin-top:clamp(56px,6.6vw,96px)!important}
 html body main>#system:not(#_){margin-top:clamp(56px,6.6vw,96px)!important}
+
+/* ---------- MG Expertise cards: one blue "MG Solution for Your Business" button ---------- */
+html body #sectors .sec-card .svc-go:not(#_):not(#_2),
+html body #sv-industries .ind-grid .ind-go a.ind-ex:not(#_):not(#_2){display:inline-flex!important;align-items:center;gap:10px;background:#244BDB!important;color:#fff!important;border:1px solid #244BDB!important;padding:11px 16px!important;font-size:13px!important;font-weight:600!important;line-height:1!important;text-decoration:none!important;text-transform:none!important;letter-spacing:0!important;border-radius:0!important;position:relative;z-index:2;transition:background .25s,border-color .25s}
+html body #sectors .sec-card .svc-go:not(#_):not(#_2):hover,
+html body #sv-industries .ind-grid .ind-go a.ind-ex:not(#_):not(#_2):hover{background:#0B0A0C!important;border-color:#0B0A0C!important;color:#fff!important}
+html body #sectors .sec-card .svc-go svg,html body #sv-industries .ind-grid .ind-go a.ind-ex svg{width:9px;height:9px;color:#fff}
