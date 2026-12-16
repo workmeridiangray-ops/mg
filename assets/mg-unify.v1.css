@@ -1,0 +1,42 @@
+/* MG site-wide consistency (loaded after each page's own styles) */
+
+/* 1. No stretched (justified) text */
+html body [data-jf]{text-align:left!important;text-justify:auto!important;hyphens:none!important;-webkit-hyphens:none!important;word-spacing:normal!important}
+
+/* 2. One type scale: page titles 46px, section headings 27px (desktop) */
+html body main h1:not(#_):not(#_2):not(dialog *):not(#hero *),html body main h1:not(#_):not(#_2):not(dialog *):not(#hero *) *:not(small):not(sup),html body #sv-top #svH.pb-h:not(#_):not(#_2),html body #sv-top #svH.pb-h:not(#_):not(#_2) *{font-size:clamp(34px,3.2vw,46px)!important}
+html body main h2:not(#_):not(#_2):not(dialog *):not(#hero *),
+html body main h2:not(#_):not(#_2):not(dialog *):not(#hero *) *:not(.eyebrow):not(small):not(.k):not(sup){font-size:clamp(20px,2vw,27px)!important}
+
+/* 3. Section gaps: 96px desktop, 56px phone */
+html body main.svc>section:not(:first-of-type):not(#_):not(#_2),
+html body:has(#hero.hero-track) main>section#how:not(#_),
+html body:has(#hero.hero-track) main>section#sectors:not(#_){margin-top:clamp(56px,6.6vw,96px)!important}
+html body main.svc:has(>section.pb:first-of-type)>section:nth-of-type(2):not(#_):not(#_2){margin-top:0!important}
+
+/* 4. One font family */
+html body #sv-connected,html body #sv-connected *:not(svg):not(svg *){font-family:var(--sans,"Plus Jakarta Sans",sans-serif)!important}
+
+/* 5. Hover on links that had none */
+html body .tlink,html body .wsx-off,html body .s5-wcap a,html body .ws-alt a{transition:color .25s!important}
+html body .tlink:hover,html body .wsx-off:hover,html body .s5-wcap a:hover,html body .ws-alt a:hover{color:#244BDB!important;text-decoration:underline!important;text-underline-offset:3px}
+html body .wsx-tg button:not(.on):hover,html body [class*="wsx"] button:not(.on):hover{background:#EEF2FF!important;color:#244BDB!important}
+
+/* 6. Footer contact band: light on every page */
+html body footer.nf{padding-top:0!important}
+html body footer.nf .nf-top{position:relative;z-index:2;isolation:isolate;padding-top:clamp(48px,6vw,88px)!important;padding-bottom:clamp(28px,3vw,44px)!important;margin-top:0!important}
+html body footer.nf .nf-rule{display:none!important}
+html body footer.nf .nf-word{margin-top:clamp(20px,2.4vw,36px)!important}
+html body footer.nf .nf-top::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:#F7F8FA;border-bottom:1px solid #E6E8EE;z-index:-1;pointer-events:none}
+html body footer.nf .nf-top,html body footer.nf .nf-top h2,html body footer.nf .nf-top h2 span,html body footer.nf .nf-top .nf-c,html body footer.nf .nf-top .nf-c .tx,html body footer.nf .nf-top .nf-c b,html body footer.nf .nf-top .nf-c strong{color:#111!important}
+html body footer.nf .nf-top h2 em{color:#244BDB!important}
+html body footer.nf .nf-top small,html body footer.nf .nf-top .nf-c small{color:#5B606B!important}
+html body footer.nf .nf-top .nf-follow small{color:#244BDB!important}
+html body footer.nf .nf-top .nf-c,html body footer.nf .nf-top .nf-list{border-color:#E2E4EA!important}
+html body footer.nf .nf-top .nf-c .ic,html body footer.nf .nf-top .fol-t{border-color:#D5D8E0!important;color:#111!important;background:#fff!important}
+html body footer.nf .nf-top .nf-c .go{color:#5B606B!important}
+html body footer.nf .nf-top .nf-c:hover .ic,html body footer.nf .nf-top .fol-t:hover{background:#244BDB!important;border-color:#244BDB!important;color:#fff!important}
+html body footer.nf .nf-top .nf-pill{color:#111!important;border-color:#111!important;background:transparent!important}
+html body footer.nf .nf-top .nf-pill:hover,html body footer.nf .nf-top .nf-pill:focus-visible{background:#111!important;color:#fff!important}
+html body footer.nf .nf-top::after{display:none!important}
+html body footer.nf .nf-top .fol-t{border:1px solid #D5D8E0!important}
