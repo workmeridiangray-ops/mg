@@ -1,0 +1,37 @@
+/* MG clean layer: brings MG Story, Business Solutions, Capabilities and Projects in line with the industry and offering pages. Styles only. */
+
+/* ---------- Cards: white, light border, blue numbers ---------- */
+html body .ofd:not(#_){background:#fff!important;border:1px solid #E2E4EA!important;border-radius:0!important;box-shadow:none!important;transition:border-color .3s,box-shadow .3s,transform .3s}
+html body .ofd:not(#_)::before,html body .ofd:not(#_)::after{display:none!important}
+html body .ofd:not(#_):hover{border-color:rgba(36,75,219,.45)!important;box-shadow:0 18px 36px -26px rgba(17,17,17,.35)!important}
+html body .ofd .ofd-n{color:#244BDB!important;font-weight:700!important;font-size:12px!important}
+
+html body #sv-industries .ind-grid>li:not(#_):not(#_2){background:#fff!important;border:1px solid #E2E4EA!important;border-radius:0!important;box-shadow:none!important;transition:border-color .3s,box-shadow .3s}
+html body #sv-industries .ind-grid>li:not(#_):not(#_2):hover{border-color:rgba(36,75,219,.45)!important;box-shadow:0 18px 36px -26px rgba(17,17,17,.35)!important}
+html body #sv-industries .ind-grid .ind-n:not(#_){color:#244BDB!important;font-size:12px!important;font-weight:700!important;letter-spacing:0!important}
+html body #sv-industries .ind-grid .ind-go a.ind-hc:not(#_):not(#_2){display:inline-flex!important;align-items:center;gap:6px;background:none!important;border:0!important;padding:0!important;color:#244BDB!important;font-size:13px!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important;box-shadow:none!important}
+html body #sv-industries .ind-grid .ind-go a.ind-hc:not(#_):not(#_2):hover{color:#0B0A0C!important;background:none!important}
+html body #sv-industries .ind-grid .ind-go a.ind-hc svg{width:9px;height:9px}
+html body .cw-card:not(#_){background:#fff!important;border:1px solid #E2E4EA!important;border-radius:0!important}
+html body .cw-card .cw-num:not(#_){position:static!important;display:block;font-size:12px!important;font-weight:700!important;line-height:1!important;color:#244BDB!important;opacity:1!important;-webkit-text-stroke:0!important;margin:0 0 18px!important;text-align:left!important}
+html body .cw-grid:not(#_){gap:12px!important;border:0!important}
+html body .cw-grid>li+li{border-left:1px solid #E2E4EA!important}
+
+/* ---------- MG Story: flat chapters on the standard grid ---------- */
+html body .jr .jr-road,html body .jr .jr-plane,html body .jr .jr-stop{display:none!important}
+html body .jr .jr-ch:not(#_){max-width:none!important;margin:0 0 clamp(56px,6.6vw,96px)!important}
+html body .jr .jr-col:not(#_){padding-left:0!important;width:100%!important;margin:0!important}
+html body .jr .jr-card:not(#_){background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;opacity:1!important;transform:none!important}
+html body .jr .jr-k:not(#_){display:inline-flex;font-size:12px!important;font-weight:600!important;letter-spacing:normal!important;text-transform:none!important;color:#244BDB!important;margin:0 0 14px!important}
+html body .jr .jr-k:not(#_)::before{content:"/\00a0"}
+html body .jr .jr-p:not(#_){font-size:14px!important;line-height:1.6!important}
+html body .jr .jr-mini,html body .jr .jr-fd>div,html body .jr .jr-mv>div,html body .jr .jr-slide,html body .jr .jr-list.tiles li,html body .jr .jr-more li,html body .jr .jr-btn{border-radius:0!important}
+html body .jr .jr-mini:not(#_),html body .jr .jr-fd>div:not(#_),html body .jr .jr-slide:not(#_){box-shadow:none!important}
+html body .jr .jr-mini:not(#_){border:1px solid #E2E4EA!important}
+html body .jr .w2-card:not(#_){padding-top:clamp(56px,6.6vw,96px)!important;border-top:1px solid #E2E4EA!important}
+html body .jr #jrc00 .w2-card:not(#_){border-top:0!important;padding-top:clamp(56px,6.6vw,96px)!important}
+html body .jr .jr-ch.wide .jr-card:not(#_){padding-top:clamp(56px,6.6vw,96px)!important;border-top:1px solid #E2E4EA!important}
+@media (max-width:760px){
+ html body .jr .jr-ch:not(#_){margin:0 0 56px!important}
+ html body .jr .w2-card:not(#_),html body .jr .jr-ch.wide .jr-card:not(#_){padding-top:56px!important}
+}
