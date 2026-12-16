@@ -1626,7 +1626,7 @@ html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not
       <p class="ihb-lead">We help manufacturing businesses improve production visibility, strengthen operational control and make better business decisions through strategy, technology, automation and integrated digital solutions.</p>
       <div class="ihb-btns"><a class="ihb-cta" href="/where-you-stand?ind=mfg#ws-finder"><span>Check Your Business</span><i aria-hidden="true">↗</i></a><a class="ihb-cta2" href="/where-to-find-us"><span>Discuss This</span><i aria-hidden="true">↗</i></a></div>
     </div>
-    <div class="ihb-vid" aria-label="Video placeholder"><div class="ihb-vid-in"><span class="ihb-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><small>Video</small></div></div>
+    <div class="ihb-vid-space" aria-hidden="true"></div>
     </div>
   </div>
 </section>
@@ -1754,7 +1754,8 @@ html body main .svc-h em{font-style:normal;color:#244BDB!important}
 #ind-system .mfx-int{margin-top:16px;background:linear-gradient(135deg,#2A55F2,#122C9E);color:#fff;padding:12px 20px;display:flex;align-items:center;gap:20px}
 #ind-system .mfx-int-k{flex:0 0 auto;padding-right:20px;border-right:1px solid rgba(255,255,255,.28)}
 #ind-system .mfx-int-k b{font-size:13px;font-weight:600;color:#fff;white-space:nowrap}
-#ind-system .mfx-int ul{list-style:none;margin:0;padding:0;display:flex;flex:1;flex-wrap:wrap;gap:6px 22px;align-items:center}
+#ind-system .mfx-int ul{list-style:none;margin:0;padding:0;display:flex;flex:1;flex-wrap:nowrap;justify-content:space-between;gap:6px 16px;align-items:center}
+@media (max-width:1100px){#ind-system .mfx-int ul{flex-wrap:wrap;justify-content:flex-start;gap:8px 22px}}
 #ind-system .mfx-int li{display:flex;align-items:center;gap:8px;cursor:default}
 #ind-system .mfx-ic{width:26px;height:26px;display:grid;place-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;transition:background .25s,color .25s}
 #ind-system .mfx-int li:hover .mfx-ic{background:#fff;color:#1C3FD6}
@@ -1841,7 +1842,7 @@ html body #ind-top .ihb-vid{position:relative;aspect-ratio:16/10;background:rgba
 html body #ind-top .ihb-vid-in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff}
 html body #ind-top .ihb-play{width:72px;height:72px;border-radius:50%;background:#fff;color:#1C3FD6;display:grid;place-items:center;padding-left:4px;box-shadow:0 0 0 12px rgba(255,255,255,.12)}
 html body #ind-top .ihb-vid small{font-size:12px;font-weight:600;color:rgba(255,255,255,.75)}
-@media (max-width:900px){html body #ind-top .ihb-g{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){html body #ind-top .ihb-g{grid-template-columns:minmax(0,1fr)}html body #ind-top .ihb-vid-space{display:none}}
 </style>
 <footer class="nf" id="contact" aria-label="Contact and footer">
   <canvas class="nf-silk" id="nf-silk" aria-hidden="true"></canvas>
