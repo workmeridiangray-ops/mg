@@ -1655,8 +1655,8 @@ html:not(.locked) body .site-head.scrolled .burger:hover .lines::before,html:not
 </section>
 
 <section class="svc-block wrap ind-wrap" id="ind-how" aria-labelledby="ind-howH">
-  <div class="svc-top"><div><span class="sv-ch">MG Approach</span><h2 id="ind-howH" class="svc-h">Understand the operation. <em>Connect what matters.</em></h2></div></div>
-  <ol class="mfx-hw"><li><span>01</span><h3>Understand your manufacturing business</h3><p>Your manufacturing model, workflows, departments, existing systems, information flows and priorities.</p></li><li><span>02</span><h3>Identify operational and information gaps</h3><p>Where visibility, coordination, reporting or manual work is limiting control and decisions.</p></li><li><span>03</span><h3>Design a practical improvement plan</h3><p>Opportunities prioritised by business value, technical feasibility, available data and effort.</p></li><li><span>04</span><h3>Develop, integrate &amp; implement</h3><p>Build or configure the agreed solutions, connect systems and set up the workflows and automation.</p></li><li><span>05</span><h3>Review and improve</h3><p>Measure adoption and results against agreed measures, then plan the next practical improvements.</p></li></ol>
+  <div class="mfx-ap"><div class="mfx-apl"><span class="sv-ch">MG Approach</span><h2 id="ind-howH" class="svc-h">Understand the operation. <em>Connect what matters.</em></h2><p class="ab-p">We start with how your factory actually runs, not with software. Each step ends with something you can see and decide on.</p><a class="pb-cta" href="/where-to-find-us"><span>Discuss Your Factory</span><i aria-hidden="true">↗</i></a></div>
+  <ol class="mfx-hw2"><li><span class="mfx-hn">01</span><div><h3>Understand your manufacturing business</h3><p>Your manufacturing model, workflows, departments, existing systems, information flows and priorities.</p></div><div class="mfx-get"><small>You get</small>A clear map of how the factory runs today</div></li><li><span class="mfx-hn">02</span><div><h3>Identify operational and information gaps</h3><p>Where visibility, coordination, reporting or manual work is limiting control and decisions.</p></div><div class="mfx-get"><small>You get</small>A prioritised list of gaps</div></li><li><span class="mfx-hn">03</span><div><h3>Design a practical improvement plan</h3><p>Opportunities prioritised by business value, technical feasibility, available data and effort.</p></div><div class="mfx-get"><small>You get</small>A practical plan, phased by value</div></li><li><span class="mfx-hn">04</span><div><h3>Develop, integrate &amp; implement</h3><p>Build or configure the agreed solutions, connect systems and set up the workflows and automation.</p></div><div class="mfx-get"><small>You get</small>Working, connected systems</div></li><li><span class="mfx-hn">05</span><div><h3>Review and improve</h3><p>Measure adoption and results against agreed measures, then plan the next practical improvements.</p></div><div class="mfx-get"><small>You get</small>Results reviewed, next steps agreed</div></li></ol></div>
 </section>
 
 
@@ -1788,6 +1788,22 @@ html body main .svc-h em{font-style:normal;color:#244BDB!important}
  #ind-faqs .mfx-fs{grid-template-columns:minmax(0,1fr)}#ind-faqs .mfx-fl{position:static}
 }
 @media (max-width:640px){#ind-areas .mfx-ar{grid-template-columns:minmax(0,1fr)}}
+
+/* 06 approach: steps with what you get */
+#ind-how .mfx-ap{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:start}
+#ind-how .mfx-apl{position:sticky;top:calc(var(--hh,69px) + 24px)}
+#ind-how .mfx-apl .ab-p{margin:14px 0 22px;font-size:14.5px;line-height:1.6;color:#5B606B;text-align:left!important}
+#ind-how .mfx-hw2{list-style:none;margin:0;padding:0;border-bottom:1px solid #E2E4EA}
+#ind-how .mfx-hw2 li{display:grid;grid-template-columns:70px minmax(0,1fr) 240px;gap:24px;padding:22px 0;border-top:1px solid #E2E4EA;align-items:start;transition:background .25s}
+#ind-how .mfx-hw2 li:first-child{border-top-color:#0B0A0C}
+#ind-how .mfx-hw2 li:hover{background:#F7F8FA}
+#ind-how .mfx-hn{font-size:30px;font-weight:600;letter-spacing:-.04em;line-height:1;color:#244BDB}
+#ind-how .mfx-hw2 h3{margin:0;font-size:16.5px;font-weight:600;line-height:1.3}
+#ind-how .mfx-hw2 p{margin:6px 0 0;font-size:13.5px;line-height:1.55;color:#5B606B;text-align:left!important}
+#ind-how .mfx-get{background:#F5F7FF;border-left:2px solid #244BDB;padding:10px 14px;font-size:13px;line-height:1.45;color:#111}
+#ind-how .mfx-get small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#244BDB;margin-bottom:4px}
+@media (max-width:1100px){#ind-how .mfx-hw2 li{grid-template-columns:56px minmax(0,1fr)}#ind-how .mfx-get{grid-column:2}}
+@media (max-width:860px){#ind-how .mfx-ap{grid-template-columns:minmax(0,1fr)}#ind-how .mfx-apl{position:static}#ind-how .mfx-hn{font-size:24px}#ind-how .mfx-hw2 li{grid-template-columns:44px minmax(0,1fr);gap:14px}}
 </style>
 <style id="ihb-css">
 html body #ind-top.ihb{position:relative;overflow:hidden;background:linear-gradient(135deg,#2A55F2 0%,#1C3FD6 40%,#122C9E 75%,#0B1C6B 100%)!important;color:#fff;min-height:calc(100svh - var(--hh,69px));display:flex;margin:0!important;padding:0!important}
