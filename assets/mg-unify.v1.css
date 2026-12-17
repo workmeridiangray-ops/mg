@@ -110,3 +110,5 @@ html body footer.nf#contact:not(#_) .nf-top .nf-c .go{color:#9AA0AD!important}
 html body footer.nf#contact:not(#_) .nf-top .nf-c:hover .ic,html body footer.nf#contact:not(#_) .nf-top .fol-t:hover{background:#244BDB!important;border-color:#244BDB!important;color:#fff!important}
 html body footer.nf#contact:not(#_) .nf-top .nf-pill{color:#fff!important;border-color:rgba(255,255,255,.6)!important;background:transparent!important}
 html body footer.nf#contact:not(#_) .nf-top .nf-pill:hover,html body footer.nf#contact:not(#_) .nf-top .nf-pill:focus-visible{background:#fff!important;color:#111!important;border-color:#fff!important}
+/* breadcrumbs removed site-wide (structured data kept) */
+html body div.mg-cb:not(#_),html body nav.ab-crumb:not(#_),html body nav.ihb-crumb:not(#_),html body nav.pb-crumb:not(#_){display:none!important}
