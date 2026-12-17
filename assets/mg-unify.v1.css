@@ -78,3 +78,6 @@ html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover .lines
 /* Phase / step boxes: no staircase offset, all boxes aligned in rows */
 html body .ph.stair:not(#_):not(#_2){align-items:stretch!important}
 html body .ph.stair:not(#_):not(#_2)>li:nth-child(n){margin-top:0!important}
+
+/* Chapter visuals: centre vertically next to the text, equal space above and below */
+html body #ind-system:not(#_) .sp-g>.sp-v{align-self:center!important}
