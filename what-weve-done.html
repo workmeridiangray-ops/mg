@@ -2965,6 +2965,15 @@ function sweep(){const v=B.querySelector('.ba-v');const r=v&&v.querySelector('in
 new MutationObserver(()=>{if(seen)sweep()}).observe(B,{childList:true});
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){seen=true;sweep();o.disconnect()}},{threshold:.4}).observe(B);
 B.addEventListener('pointerdown',()=>cancelAnimationFrame(raf))})();</script>
+<style id="ba-ipad">
+html body #sites #s5Ba{position:relative;max-width:1040px;margin:0 auto}
+html body #sites #s5Ba .ba-v{aspect-ratio:1.72/1!important;border:18px solid #1C1D21!important;border-radius:34px!important;box-shadow:0 0 0 2px #3A3C42,0 50px 90px -50px rgba(17,17,17,.6)!important;background:#111!important}
+html body #sites #s5Ba .ba-v img{object-position:left top!important}
+html body #sites #s5Ba::before{content:"";position:absolute;top:6px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#3A3C42;z-index:6}
+html body #sites #s5Ba .ba-l.b{left:16px!important}html body #sites #s5Ba .ba-l.a{right:16px!important}
+html body #sites #s5Ba .s5-wcap{margin-top:18px!important}
+@media (max-width:700px){html body #sites #s5Ba .ba-v{border-width:10px!important;border-radius:22px!important}html body #sites #s5Ba::before{top:2px;width:5px;height:5px}}
+</style>
 <style id="ws-nav">
 html body #sites{position:relative}
 html body #sites .s5-ws{display:block!important;margin-top:clamp(20px,2.4vw,32px)!important}
