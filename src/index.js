@@ -54,6 +54,11 @@ export default {
 const CANONICAL_HOST = "www.meridiangray.in";
 const WORKERS_DEV_HOST = "mg.work-meridiangray.workers.dev";
 
+// Old addresses that now live elsewhere.
+const RENAMED = new Map([
+	["/wholesale-distribution", "/wholesale"],
+]);
+
 function canonicalRedirect(request) {
 	if (request.method !== "GET" && request.method !== "HEAD") return null;
 	const url = new URL(request.url);
@@ -72,6 +77,7 @@ function canonicalRedirect(request) {
 	if (/\/index\.html$/i.test(path)) path = path.replace(/index\.html$/i, "");
 	else if (/\.html$/i.test(path) && path !== "/404.html") path = path.replace(/\.html$/i, "");
 	if (path.length > 1 && path.endsWith("/")) path = path.replace(/\/+$/, "");
+	if (RENAMED.has(path)) path = RENAMED.get(path);
 
 	const proto = url.protocol === "http:" || request.headers.get("x-forwarded-proto") === "http" ? "http:" : url.protocol;
 	if (proto === "https:" && url.hostname === CANONICAL_HOST && path === url.pathname) return null;
