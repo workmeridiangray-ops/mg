@@ -74,3 +74,7 @@ html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger .lines::befo
 html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover{background:#0B0A0C!important;color:#fff!important}
 html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover .lines{background:rgba(255,255,255,.18)!important}
 html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover .lines::before,html:not(.locked) body .site-head.scrolled:not(#_):not(#_2) .burger:hover .lines::after{background:#fff!important}
+
+/* Phase / step boxes: no staircase offset, all boxes aligned in rows */
+html body .ph.stair:not(#_):not(#_2){align-items:stretch!important}
+html body .ph.stair:not(#_):not(#_2)>li:nth-child(n){margin-top:0!important}
