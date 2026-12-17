@@ -6,13 +6,13 @@
   'html.mgpl-cover::after{content:"";position:fixed;inset:0;background:#fff;z-index:2147483646}'+
   '#mgpl{position:fixed;inset:0;z-index:2147483647;background:#fff;display:grid;place-items:center;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;transition:transform .8s cubic-bezier(.76,0,.24,1);pointer-events:none}'+
   '#mgpl .w{text-align:center;padding:0 20px}'+
-  '#mgpl .w b{display:block;font-size:clamp(40px,8vw,120px);font-weight:800;letter-spacing:-.055em;color:#111;line-height:1;clip-path:inset(0 100% 0 0);animation:mgplW .8s cubic-bezier(.76,0,.24,1) .1s forwards;white-space:nowrap}'+
+  '#mgpl .w b{display:block;font-size:clamp(40px,8vw,120px);font-weight:800;letter-spacing:-.055em;color:#111;line-height:1.08;padding:.06em .04em .14em;clip-path:inset(-30% 100% -40% 0);animation:mgplW .8s cubic-bezier(.76,0,.24,1) .1s forwards;white-space:nowrap}'+
   '#mgpl .w b span{color:#8A8F9C}#mgpl .w b i{font-style:normal;color:#244BDB}'+
   '#mgpl .w small{display:block;margin-top:14px;font-size:clamp(9px,1vw,13px);letter-spacing:.5em;text-transform:uppercase;color:#5B606B;opacity:0;animation:mgplU .5s ease .7s forwards}'+
   '#mgpl .s{position:absolute;left:0;bottom:0;height:clamp(64px,9vh,96px);width:100%;background:#244BDB;transform-origin:left;transform:scaleX(0);animation:mgplS 1.3s cubic-bezier(.65,0,.35,1) .15s forwards;display:flex;justify-content:space-between;align-items:center;padding:0 max(4vw,20px);box-sizing:border-box;color:#fff;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}'+
   '#mgpl .s em{font-style:normal;font-size:clamp(22px,2.4vw,34px);letter-spacing:-.03em;font-weight:700;text-transform:none}'+
   '#mgpl.go{transform:translateY(-100%)}'+
-  '@keyframes mgplW{to{clip-path:inset(0 0 0 0)}}@keyframes mgplU{to{opacity:1}}@keyframes mgplS{to{transform:scaleX(1)}}';
+  '@keyframes mgplW{to{clip-path:inset(-30% -5% -40% 0)}}@keyframes mgplU{to{opacity:1}}@keyframes mgplS{to{transform:scaleX(1)}}';
   var st=d.createElement('style');st.id='mgpl-css';st.textContent=css;(d.head||r).appendChild(st);
   r.classList.add('mgpl-on','mgpl-cover');
   var done=false;
