@@ -1934,6 +1934,32 @@ html body #hero .hrm-cap{position:absolute;left:12px;bottom:10px;font:600 13px/1
 html body #hero .hrm-play:focus-visible{outline:3px solid #244BDB;outline-offset:3px}
 }
 </style>
+<style id="mg-reel-fit-css">
+@media (min-width:861px){
+html body #hero .hero-blue.mg-fit{background:none!important;right:auto!important;bottom:auto!important;overflow:hidden;box-shadow:0 0 0 1px #E4E6EA}
+html body #hero .hero-blue.mg-fit .hb-art{display:none!important}
+html body #hero .hero-blue.mg-fit .hb-reel{top:0!important;left:0!important;width:100%!important;height:100%!important;max-height:none!important;aspect-ratio:auto!important;transform:none!important;object-fit:cover!important;background:#1C3FD6}
+html body #hero .hero-blue.mg-fit .hb-ctl{left:16px!important;bottom:16px!important}
+html body #hero .hs-copy.mg-fit>*{zoom:var(--mgz,1)}
+}
+
+@media (min-width:861px){
+html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo::before{background:#111!important}
+html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo .wm{color:#111!important}
+html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo .wm span,html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo .tag{color:#5B606B!important}
+html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo .wm i{color:#244BDB!important}
+}
+</style>
+<style id="mg-reel-m-auto-css">
+@media (max-width:860px){
+html body #hero .hero-reel-m .hrm-auto{position:relative;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px #E4E6EA;background:#1C3FD6;aspect-ratio:16/9}
+html body #hero .hero-reel-m .hrm-auto video{display:block;width:100%;height:100%;object-fit:cover;border-radius:0;box-shadow:none}
+html body #hero .hero-reel-m .hrm-snd{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(10,23,88,.6);color:#fff;display:grid;place-items:center;padding:0;cursor:pointer}
+html body #hero .hero-reel-m .hrm-snd svg{width:16px;height:16px}
+html body #hero .hero-reel-m .hrm-snd .i-sound,html body #hero .hero-reel-m .hrm-snd[aria-pressed="true"] .i-muted{display:none}
+html body #hero .hero-reel-m .hrm-snd[aria-pressed="true"] .i-sound{display:block}
+}
+</style>
 </head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"></div><script>document.getElementById("loader").innerHTML="<div class=\"lrow lmono\"><span>// system.loading<\/span><span>Manual v1.0 · 2026<\/span><\/div><div class=\"lmark\"><span class=\"lmg\"><b>Meridian <em>Gray<\/em><i>.<\/i><\/b><small>Connected by Technology<\/small><\/span><\/div><div class=\"lrow\"><div class=\"num\"><span id=\"ld\">0<\/span><small>%<\/small><\/div><div class=\"lmono stages\" style=\"text-align:right\"><span>[ design ]<\/span><span>[ develop ]<\/span><span>[ deliver ]<\/span><\/div><\/div><i class=\"lbar\"><\/i>"</script>
@@ -2081,11 +2107,55 @@ if(v){
  snd.addEventListener('click',function(){v.muted=!v.muted;if(v.paused){userPaused=false;go();}sync();});
  if('IntersectionObserver' in window){new IntersectionObserver(function(e){inView=e[0].isIntersecting;if(!v.getAttribute('src'))return;if(!inView&&!v.paused)v.pause();else if(inView&&v.paused&&!userPaused&&v.muted)go();}).observe(panel);}
  function auto(){if(wide()&&!rm&&!sd&&inView)go();}
- if(document.readyState==='complete')setTimeout(auto,600);else window.addEventListener('load',function(){setTimeout(auto,600);});
+ auto();if(document.readyState!=='complete')window.addEventListener('load',auto);
 }
 var mb=document.querySelector('#hero .hrm-play');
 if(mb){mb.addEventListener('click',function(){var f=mb.parentNode,m=document.createElement('video');m.src='/assets/video/mg-reel-480.mp4';m.controls=true;m.playsInline=true;m.setAttribute('playsinline','');m.setAttribute('poster','/assets/video/mg-reel-poster-m.jpg');m.setAttribute('aria-label','Meridian Gray: a one-minute film about connecting your business');f.replaceChild(m,mb);var p=m.play();if(p&&p.catch)p.catch(function(){});m.focus();});}
 })();</script>
+<script id="mg-reel-fit-js">(function(){
+var hero=document.querySelector('#hero .hero'),card=hero&&hero.querySelector('.hs-copy'),box=hero&&hero.querySelector('.hero-blue');if(!card||!box)return;
+var mq=window.matchMedia('(min-width: 861px)'),raf=0;
+function clear(){box.classList.remove('mg-fit');card.classList.remove('mg-fit');['left','top','width','height'].forEach(function(k){box.style.removeProperty(k)});card.style.removeProperty('height');card.style.removeProperty('--mgz')}
+function fit(){raf=0;clear();if(!mq.matches)return;
+ card.classList.add('mg-fit');card.style.setProperty('--mgz','1');
+ var hr=hero.getBoundingClientRect(),cr=card.getBoundingClientRect();
+ var gut=Math.max(16,Math.round(hr.right-cr.right)),gap=Math.round(Math.min(56,Math.max(24,gut*.8)));
+ var colW=Math.round(cr.left-hr.left-gut-gap);if(colW<240)return;
+ var H=colW*9/16,nat=cr.height,z=1;
+ while(nat>H+2&&z>.8){z=Math.round((z-.02)*100)/100;card.style.setProperty('--mgz',z.toFixed(2));nat=card.getBoundingClientRect().height}
+ var maxH=hr.height-2*Math.max(24,gut*.6);H=Math.min(Math.max(H,nat),Math.max(nat,maxH));
+ card.style.height=Math.round(H)+'px';
+ cr=card.getBoundingClientRect();
+ box.classList.add('mg-fit');box.style.left=gut+'px';box.style.top=Math.round(cr.top-hr.top)+'px';box.style.width=colW+'px';box.style.height=Math.round(cr.height)+'px';
+}
+function q(){if(!raf)raf=requestAnimationFrame(fit)}
+window.addEventListener('resize',q);if(mq.addEventListener)mq.addEventListener('change',q);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(q);
+window.addEventListener('load',q);q();
+})();</script>
+<script id="mg-reel-m-auto">(function(){
+var mb=document.querySelector('#hero .hrm-play');if(!mb||!window.matchMedia)return;
+if(!matchMedia('(max-width: 860px)').matches)return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+if(navigator.connection&&navigator.connection.saveData)return;
+var f=mb.parentNode,started=false;
+function start(){if(started)return;started=true;
+ var w=document.createElement('div');w.className='hrm-auto';
+ var v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.loop=true;v.playsInline=true;v.autoplay=true;
+ ['muted','loop','playsinline','autoplay'].forEach(function(a){v.setAttribute(a,'')});v.preload='auto';
+ v.setAttribute('poster','/assets/video/mg-reel-poster-m.jpg');v.setAttribute('aria-label','Meridian Gray: a one-minute film about connecting your business');v.src='/assets/video/mg-reel-480.mp4';
+ var b=document.createElement('button');b.type='button';b.className='hrm-snd';b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Turn sound on');
+ b.innerHTML='<svg class="i-muted" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 6l4 4m0-4l-4 4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg><svg class="i-sound" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 5.5a3.5 3.5 0 010 5M12.3 3.8a6 6 0 010 8.4" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>';
+ b.addEventListener('click',function(){v.muted=!v.muted;b.setAttribute('aria-pressed',v.muted?'false':'true');b.setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off');if(v.paused){var q=v.play();if(q&&q.catch)q.catch(function(){})}});
+ w.appendChild(v);w.appendChild(b);f.replaceChild(w,mb);
+ var p=v.play();if(p&&p.catch)p.catch(function(){});
+ if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0].isIntersecting){var q=v.play();if(q&&q.catch)q.catch(function(){})}else v.pause()},{threshold:.2}).observe(w)}
+ document.addEventListener('visibilitychange',function(){if(document.hidden)v.pause()});
+}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();start()}},{rootMargin:'200px'});io.observe(f)}else start();
+})();</script>
+
+
 
 
 <!-- ===== 2a. THE HIDDEN COST OF DISCONNECTED SYSTEMS (book-flip strip) ===== -->
