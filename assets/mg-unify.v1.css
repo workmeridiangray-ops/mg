@@ -112,3 +112,9 @@ html body footer.nf#contact:not(#_) .nf-top .nf-pill{color:#fff!important;border
 html body footer.nf#contact:not(#_) .nf-top .nf-pill:hover,html body footer.nf#contact:not(#_) .nf-top .nf-pill:focus-visible{background:#fff!important;color:#111!important;border-color:#fff!important}
 /* breadcrumbs removed site-wide (structured data kept) */
 html body div.mg-cb:not(#_),html body nav.ab-crumb:not(#_),html body nav.ihb-crumb:not(#_),html body nav.pb-crumb:not(#_){display:none!important}
+/* phones: hide decorative blog background behind text; keep footer text clear of the WhatsApp button */
+@media (max-width:700px){
+html body .mg-bg:not(#_){display:none!important}
+html body footer.nf .nf-colo:not(#_){padding-right:84px!important}
+html body footer.nf .nf-colo:not(#_) .nf-legal,html body footer.nf .nf-colo:not(#_) .nf-legal a{font-size:12px!important}
+}
