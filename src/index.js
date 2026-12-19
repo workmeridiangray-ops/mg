@@ -56,6 +56,14 @@ const WORKERS_DEV_HOST = "mg.work-meridiangray.workers.dev";
 
 // Old Hinglish blog addresses, now rewritten in English at new addresses (Dec 2026).
 const RENAMED = new Map([
+	// Main pages renamed to their MG names (Dec 2026).
+	["/about", "/mg-story"],
+	["/what-we-offer", "/mg-business-solutions"],
+	["/services", "/mg-capabilities"],
+	["/what-weve-done", "/mg-projects"],
+	["/what-we-think", "/mg-insights"],
+	["/where-to-find-us", "/mg-contact"],
+	["/where-you-stand", "/mg-health-check"],
 	["/wholesale-distribution", "/wholesale"],
 	// Duplicate blog posts (Dec 2026): each copy now redirects to its main post.
 	["/blog-client-portal-for-invoices-projects-and-support", "/blog-designing-a-customer-portal-people-actually-log-into"],

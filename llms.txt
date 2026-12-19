@@ -10,8 +10,8 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - Industries: manufacturing, logistics and 3PL, construction and real estate, wholesale and distribution, e-commerce and D2C, education and training; plus coaches and consultants outside India.
 - Based in: Office 215, Center Point, 21 Hemanta Basu Sarani, B.B.D. Bagh, Kolkata 700001, West Bengal, India (opposite The LaLiT Great Eastern). Coordinates: 22.56886, 88.34915.
 - Serves: India, plus clients in the United States, United Kingdom, Germany, the UAE, Canada, Australia, Ireland and the EU.
-- Free tool: the 5-minute Business Health Check at https://www.meridiangray.in/where-you-stand scores sales, operations, systems and marketing and names the three fixes to make first.
-- Contact: info@meridiangray.in · +91-79729-21514 · https://www.meridiangray.in/where-to-find-us
+- Free tool: the 5-minute Business Health Check at https://www.meridiangray.in/mg-health-check scores sales, operations, systems and marketing and names the three fixes to make first.
+- Contact: info@meridiangray.in · +91-79729-21514 · https://www.meridiangray.in/mg-contact
 - Profiles: https://www.linkedin.com/company/meridiangray/ · https://www.instagram.com/meridiangray.in/ · https://www.threads.com/@meridiangray.in
 
 ## Core Pages
@@ -24,12 +24,12 @@ Meridian Gray runs a free 5-minute Business Health Check that scores a company's
 - [Software for coaches and consultants](https://www.meridiangray.in/software-for-coaches-and-consultants)
 
 - [Home](https://www.meridiangray.in/): Connect your sales, operations and marketing into one system. Meridian Gray designs, builds and automates business systems. Take the 5-minute health check.
-- [What We Do](https://www.meridiangray.in/services): Research, design, development, automation and marketing, delivered as one connected system for your business. See how Meridian Gray works and what we build.
-- [What We Think (Insights/Blog index)](https://www.meridiangray.in/what-we-think): Practical guides, frameworks and reports on enquiries, automation, search visibility and connected systems, written from the work we do with growing businesses.
-- [What We've Done (Case Studies & Portfolio)](https://www.meridiangray.in/what-weve-done): Case studies from Printingz, TechAssures, AECCORE and Buraq AI: before-and-after results, live products and the systems we built for growing businesses.
-- [Business Health Check (free diagnostic tool)](https://www.meridiangray.in/where-you-stand): Find out what is really holding your business back. A 5-minute health check built for your industry, with a clear score and the three fixes to make first.
-- [Who We Are](https://www.meridiangray.in/about): Meet the two founders behind Meridian Gray: business thinking and design combined to build systems that work in the real world. Our story, approach and values.
-- [Contact](https://www.meridiangray.in/where-to-find-us): Tell us what is slowing your business down. Email, call or WhatsApp Meridian Gray, send a 2-minute brief, or visit us at Center Point, B.B.D. Bagh, Kolkata.
+- [What We Do](https://www.meridiangray.in/mg-capabilities): Research, design, development, automation and marketing, delivered as one connected system for your business. See how Meridian Gray works and what we build.
+- [What We Think (Insights/Blog index)](https://www.meridiangray.in/mg-insights): Practical guides, frameworks and reports on enquiries, automation, search visibility and connected systems, written from the work we do with growing businesses.
+- [What We've Done (Case Studies & Portfolio)](https://www.meridiangray.in/mg-projects): Case studies from Printingz, TechAssures, AECCORE and Buraq AI: before-and-after results, live products and the systems we built for growing businesses.
+- [Business Health Check (free diagnostic tool)](https://www.meridiangray.in/mg-health-check): Find out what is really holding your business back. A 5-minute health check built for your industry, with a clear score and the three fixes to make first.
+- [Who We Are](https://www.meridiangray.in/mg-story): Meet the two founders behind Meridian Gray: business thinking and design combined to build systems that work in the real world. Our story, approach and values.
+- [Contact](https://www.meridiangray.in/mg-contact): Tell us what is slowing your business down. Email, call or WhatsApp Meridian Gray, send a 2-minute brief, or visit us at Center Point, B.B.D. Bagh, Kolkata.
 
 - [Website development, software and digital marketing in Kolkata](https://www.meridiangray.in/website-development-company-kolkata)
 - [Website development, digital marketing and automation for Pune businesses](https://www.meridiangray.in/website-development-company-pune)
