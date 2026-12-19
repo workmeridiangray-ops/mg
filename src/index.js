@@ -54,7 +54,7 @@ export default {
 const CANONICAL_HOST = "www.meridiangray.in";
 const WORKERS_DEV_HOST = "mg.work-meridiangray.workers.dev";
 
-// Old addresses that now live elsewhere.
+// Old Hinglish blog addresses, now rewritten in English at new addresses (Dec 2026).
 const RENAMED = new Map([
 	["/wholesale-distribution", "/wholesale"],
 	// Duplicate blog posts (Dec 2026): each copy now redirects to its main post.
@@ -92,6 +92,30 @@ const RENAMED = new Map([
 	["/blog-what-a-clinic-really-needs-from-management-software", "/blog-website-and-booking-system-for-diagnostic-labs-and-clinics"],
 	["/blog-what-to-digitise-first-in-a-small-business", "/blog-why-most-digital-transformation-projects-solve-the-wrong-pro"],
 	["/blog-whatsapp-automation-flows-for-orders-payments-support", "/blog-whatsapp-automation-for-business-what-to-automate-first"],
+	// Hinglish posts rewritten in English (Dec 2026).
+	["/blog-apne-business-ka-free-health-check-kaise-karein", "/blog-how-to-run-a-free-health-check-on-your-business"],
+	["/blog-apne-business-ka-system-kaise-banaye-bina-sab-kuch-ek-saath-", "/blog-how-to-build-a-business-system-without-changing-everything-at-once"],
+	["/blog-apne-business-ke-liye-sahi-crm-software-kaise-chunein", "/blog-how-to-choose-the-right-crm-software-for-your-business"],
+	["/blog-app-banwane-mein-kitna-kharcha-aata-hai", "/blog-how-much-does-it-cost-to-build-an-app"],
+	["/blog-brand-kaise-banayein-chhote-business-ke-liye", "/blog-how-to-build-a-brand-for-a-small-business"],
+	["/blog-business-ke-liye-erp-kab-zaroori-hota-hai", "/blog-when-does-a-business-need-an-erp"],
+	["/blog-chhote-business-ke-liye-website-kya-zaroori-hai-kya-nahi", "/blog-small-business-website-what-you-need-and-what-you-dont"],
+	["/blog-digital-marketing-agency-kaise-chunein", "/blog-how-to-choose-a-digital-marketing-agency"],
+	["/blog-distributor-aur-dealer-ke-liye-app-kyun-zaroori-hai", "/blog-why-distributors-and-dealers-need-an-app"],
+	["/blog-domain-aur-hosting-kya-hota-hai", "/blog-what-are-domain-and-hosting"],
+	["/blog-facebook-aur-instagram-ads-se-leads-kaise-layein", "/blog-how-to-get-leads-from-facebook-and-instagram-ads"],
+	["/blog-google-ads-kaise-chalayein-shuruaat-ke-liye-guide", "/blog-how-to-run-google-ads-a-beginners-guide"],
+	["/blog-google-business-profile-kaise-banayein-aur-rank-karein", "/blog-how-to-create-and-rank-a-google-business-profile"],
+	["/blog-gst-invoice-software-manually-banane-se-automation-tak", "/blog-gst-invoice-software-from-manual-invoicing-to-automation"],
+	["/blog-local-seo-apne-shehar-mein-google-par-upar-kaise-aayein", "/blog-local-seo-how-to-rank-on-google-in-your-city"],
+	["/blog-meesho-aur-flipkart-par-sale-kaise-badhayein", "/blog-how-to-increase-sales-on-meesho-and-flipkart"],
+	["/blog-performance-marketing-kya-hai", "/blog-performance-marketing-explained-simply"],
+	["/blog-seo-kya-hai-chhote-business-ke-liye", "/blog-what-is-seo-a-simple-guide-for-small-businesses"],
+	["/blog-shopify-par-online-store-kaise-shuru-karein", "/blog-how-to-start-an-online-store-on-shopify"],
+	["/blog-stock-management-software-kyun-chahiye-sirf-excel-se-kaam-ky", "/blog-why-you-need-stock-management-software-not-just-excel"],
+	["/blog-website-banwane-mein-kitna-kharcha-aata-hai", "/blog-how-much-does-it-cost-to-build-a-website"],
+	["/blog-whatsapp-business-api-kya-hai", "/blog-what-is-the-whatsapp-business-api-and-when-do-you-need-it"],
+	["/blog-whatsapp-se-order-automation-chat-se-system-tak", "/blog-whatsapp-order-automation-from-chat-to-system"],
 ]);
 
 function canonicalRedirect(request) {
