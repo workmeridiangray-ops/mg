@@ -1911,6 +1911,29 @@ html body #fit.fk2:not(#_) .zv-body{display:grid;grid-template-columns:92px 1fr;
 html body #fit.fk2:not(#_) .zv-th{background:#F6F7FA;border-right:1px solid #E5E8F1;padding:14px 12px;display:flex;flex-direction:column;gap:10px;align-items:center}html body #fit.fk2:not(#_) .zv-th .t{width:64px;height:84px;background:#fff;border:1px solid #E5E8F1;padding:8px 6px;display:flex;flex-direction:column;gap:5px}html body #fit.fk2:not(#_) .zv-th .t.on{border:2px solid #244BDB}html body #fit.fk2:not(#_) .zv-th .t i{height:4px;background:#DDE3F5}html body #fit.fk2:not(#_) .zv-th .t i:first-child{width:60%;background:#244BDB}html body #fit.fk2:not(#_) .zv-th small{font-size:11px;color:#8A8F9B;margin-top:auto}
 html body #fit.fk2:not(#_) .zv-pg{padding:22px 24px;display:flex;flex-direction:column;gap:14px}html body #fit.fk2:not(#_) .zv-pg h4{margin:0;font-size:19px;font-weight:600}html body #fit.fk2:not(#_) .zv-pg .row{display:grid;grid-template-columns:100px 1fr;gap:14px;align-items:center}html body #fit.fk2:not(#_) .zv-pg .row b{font-size:14px}html body #fit.fk2:not(#_) .zv-pg .mut{font-size:12.5px!important;color:#5B606B!important;line-height:1.5!important;margin-top:4px!important}
 @media (max-width:860px){html body #fit.fk2:not(#_) .zv-body{grid-template-columns:1fr}html body #fit.fk2:not(#_) .zv-th{display:none}}</style>
+<style id="mg-reel-css">
+html body #hero .hb-reel{position:absolute;left:0;top:50%;width:100%;height:auto;aspect-ratio:16/9;max-height:100%;transform:translateY(-50%);object-fit:contain;opacity:0;transition:opacity .7s ease;z-index:1;display:block}
+html body #hero .hero-blue.is-on .hb-reel{opacity:1}
+html body #hero .hb-ctl{position:absolute;left:24px;bottom:24px;z-index:2;display:flex;gap:8px}
+html body #hero .hb-ctl button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(10,23,88,.55);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+html body #hero .hb-ctl button:hover{background:rgba(10,23,88,.8)}
+html body #hero .hb-ctl button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+html body #hero .hb-ctl svg{width:16px;height:16px}
+html body #hero .hb-pp .i-pause,html body #hero .hb-pp[aria-pressed="true"] .i-play{display:none}
+html body #hero .hb-pp[aria-pressed="true"] .i-pause{display:block}
+html body #hero .hb-snd .i-sound,html body #hero .hb-snd[aria-pressed="true"] .i-muted{display:none}
+html body #hero .hb-snd[aria-pressed="true"] .i-sound{display:block}
+html body #hero .hero-reel-m{display:none}
+@media (max-width:860px){
+html body #hero .hero-reel-m{display:block;margin:20px 0 0;grid-column:1/-1;position:relative;z-index:3}
+html body #hero .hrm-play,html body #hero .hero-reel-m video{display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:12px;overflow:hidden;background:#1C3FD6;position:relative;cursor:pointer}
+html body #hero .hrm-play img{width:100%;height:100%;object-fit:cover;display:block}
+html body #hero .hrm-ico{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#244BDB;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(10,23,88,.35)}
+html body #hero .hrm-ico svg{width:20px;height:20px;margin-left:3px}
+html body #hero .hrm-cap{position:absolute;left:12px;bottom:10px;font:600 13px/1.2 'Plus Jakarta Sans',sans-serif;color:#111;background:rgba(255,255,255,.92);padding:6px 10px;border-radius:6px}
+html body #hero .hrm-play:focus-visible{outline:3px solid #244BDB;outline-offset:3px}
+}
+</style>
 </head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"></div><script>document.getElementById("loader").innerHTML="<div class=\"lrow lmono\"><span>// system.loading<\/span><span>Manual v1.0 · 2026<\/span><\/div><div class=\"lmark\"><span class=\"lmg\"><b>Meridian <em>Gray<\/em><i>.<\/i><\/b><small>Connected by Technology<\/small><\/span><\/div><div class=\"lrow\"><div class=\"num\"><span id=\"ld\">0<\/span><small>%<\/small><\/div><div class=\"lmono stages\" style=\"text-align:right\"><span>[ design ]<\/span><span>[ develop ]<\/span><span>[ deliver ]<\/span><\/div><\/div><i class=\"lbar\"><\/i>"</script>
@@ -1983,8 +2006,8 @@ html body #hero .hb-orbit{transform-origin:430px 420px;animation:hbSpin 60s line
 <section class="hero-track" id="hero" aria-labelledby="h1">
  <div class="hero wrap">
   <canvas class="pl-field" aria-hidden="true"></canvas>
-  <div class="hero-blue" aria-hidden="true">
-    <svg class="hb-art" viewBox="0 0 900 800" preserveAspectRatio="xMidYMid slice">
+  <div class="hero-blue">
+    <svg aria-hidden="true" class="hb-art" viewBox="0 0 900 800" preserveAspectRatio="xMidYMid slice">
       <defs>
         <radialGradient id="hbG1" cx="30%" cy="25%" r="70%"><stop offset="0" stop-color="#5B7CFF" stop-opacity=".55"/><stop offset="1" stop-color="#5B7CFF" stop-opacity="0"/></radialGradient>
         <radialGradient id="hbG2" cx="80%" cy="85%" r="60%"><stop offset="0" stop-color="#0A1758" stop-opacity=".9"/><stop offset="1" stop-color="#0A1758" stop-opacity="0"/></radialGradient>
@@ -2004,6 +2027,8 @@ html body #hero .hb-orbit{transform-origin:430px 420px;animation:hbSpin 60s line
       <rect x="380" y="370" width="100" height="100" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".5"/>
       <text x="430" y="428" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="26" letter-spacing="-.5">MG</text>
     </svg>
+    <video class="hb-reel" data-src="/assets/video/mg-reel-720.mp4" muted loop playsinline preload="none" aria-label="Meridian Gray: a one-minute film about connecting your business" tabindex="-1"></video>
+    <div class="hb-ctl" role="group" aria-label="Video controls"><button type="button" class="hb-pp" aria-pressed="false" aria-label="Play video"><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 3h2.5v10H4.5zM9 3h2.5v10H9z" fill="currentColor"/></svg></button><button type="button" class="hb-snd" aria-pressed="false" aria-label="Turn sound on"><svg class="i-muted" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 6l4 4m0-4l-4 4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg><svg class="i-sound" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 5.5a3.5 3.5 0 010 5M12.3 3.8a6 6 0 010 8.4" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></button></div>
   </div>
   <div class="hs-copy">
     <div class="pl-steps hs-rail" role="tablist" aria-label="Story steps">
@@ -2034,11 +2059,34 @@ html body #hero .hb-orbit{transform-origin:430px 420px;animation:hbSpin 60s line
     <p class="hs-note">One example of what connecting looks like. Scroll to follow the story.</p>
     </div>
   </div>
+  <figure class="hero-reel-m"><button type="button" class="hrm-play" aria-label="Play the one-minute Meridian Gray film, with sound"><img src="/assets/video/mg-reel-poster-m.jpg" alt="" width="854" height="480" loading="lazy" decoding="async"><span class="hrm-ico"><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z" fill="currentColor"/></svg></span><span class="hrm-cap">Watch the 1-minute film</span></button></figure>
   <div class="hero-chaos" id="heroChaos" aria-hidden="true"><div class="hw"><svg id="hwMap" viewBox="0 0 1360 700" aria-hidden="true"></svg></div>
     <div class="plant"><svg class="pl-svg"></svg></div>
   </div>
  </div>
 </section>
+<script id="mg-reel-js">(function(){
+var panel=document.querySelector('#hero .hero-blue'),v=panel&&panel.querySelector('.hb-reel');
+if(v){
+ var pp=panel.querySelector('.hb-pp'),snd=panel.querySelector('.hb-snd'),userPaused=false,inView=true;
+ var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var sd=navigator.connection&&navigator.connection.saveData;
+ var wide=function(){return !window.matchMedia||matchMedia('(min-width: 861px)').matches};
+ function load(){if(!v.getAttribute('src')){v.src=v.getAttribute('data-src');v.load();}}
+ function go(){load();var p=v.play();if(p&&p.catch)p.catch(function(){});}
+ function sync(){var on=!v.paused;pp.setAttribute('aria-pressed',on?'true':'false');pp.setAttribute('aria-label',on?'Pause video':'Play video');snd.setAttribute('aria-pressed',v.muted?'false':'true');snd.setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off');}
+ v.addEventListener('playing',function(){panel.classList.add('is-on');sync();});
+ v.addEventListener('pause',sync);v.addEventListener('volumechange',sync);
+ pp.addEventListener('click',function(){if(v.paused){userPaused=false;go();}else{userPaused=true;v.pause();}});
+ snd.addEventListener('click',function(){v.muted=!v.muted;if(v.paused){userPaused=false;go();}sync();});
+ if('IntersectionObserver' in window){new IntersectionObserver(function(e){inView=e[0].isIntersecting;if(!v.getAttribute('src'))return;if(!inView&&!v.paused)v.pause();else if(inView&&v.paused&&!userPaused&&v.muted)go();}).observe(panel);}
+ function auto(){if(wide()&&!rm&&!sd&&inView)go();}
+ if(document.readyState==='complete')setTimeout(auto,600);else window.addEventListener('load',function(){setTimeout(auto,600);});
+}
+var mb=document.querySelector('#hero .hrm-play');
+if(mb){mb.addEventListener('click',function(){var f=mb.parentNode,m=document.createElement('video');m.src='/assets/video/mg-reel-480.mp4';m.controls=true;m.playsInline=true;m.setAttribute('playsinline','');m.setAttribute('poster','/assets/video/mg-reel-poster-m.jpg');m.setAttribute('aria-label','Meridian Gray: a one-minute film about connecting your business');f.replaceChild(m,mb);var p=m.play();if(p&&p.catch)p.catch(function(){});m.focus();});}
+})();</script>
+
 
 <!-- ===== 2a. THE HIDDEN COST OF DISCONNECTED SYSTEMS (book-flip strip) ===== -->
 <section class="bk" id="hidden-cost" aria-labelledby="bkH">
