@@ -1934,22 +1934,6 @@ html body #hero .hrm-cap{position:absolute;left:12px;bottom:10px;font:600 13px/1
 html body #hero .hrm-play:focus-visible{outline:3px solid #244BDB;outline-offset:3px}
 }
 </style>
-<style id="mg-reel-fit-css">
-@media (min-width:861px){
-html body #hero .hero-blue.mg-fit{background:none!important;right:auto!important;bottom:auto!important;overflow:hidden;box-shadow:0 0 0 1px #E4E6EA}
-html body #hero .hero-blue.mg-fit .hb-art{display:none!important}
-html body #hero .hero-blue.mg-fit .hb-reel{top:0!important;left:0!important;width:100%!important;height:100%!important;max-height:none!important;aspect-ratio:auto!important;transform:none!important;object-fit:cover!important;background:#1C3FD6}
-html body #hero .hero-blue.mg-fit .hb-ctl{left:16px!important;bottom:16px!important}
-html body #hero .hs-copy.mg-fit>*{zoom:var(--mgz,1)}
-}
-
-@media (min-width:861px){
-html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo::before{background:#111!important}
-html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo .wm{color:#111!important}
-html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo .wm span,html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo .tag{color:#5B606B!important}
-html:not(.locked) body:not(#_):has(#hero .hero-blue.mg-fit) .site-head:not(.scrolled):not(#_) .logo .wm i{color:#244BDB!important}
-}
-</style>
 <style id="mg-reel-m-auto-css">
 @media (max-width:860px){
 html body #hero .hero-reel-m .hrm-auto{position:relative;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px #E4E6EA;background:#1C3FD6;aspect-ratio:16/9}
@@ -1959,6 +1943,24 @@ html body #hero .hero-reel-m .hrm-snd svg{width:16px;height:16px}
 html body #hero .hero-reel-m .hrm-snd .i-sound,html body #hero .hero-reel-m .hrm-snd[aria-pressed="true"] .i-muted{display:none}
 html body #hero .hero-reel-m .hrm-snd[aria-pressed="true"] .i-sound{display:block}
 }
+</style>
+<style id="mg-reel-full-css">
+@media (min-width:861px){
+html body #hero.hero-track:not(#_){height:100vh!important;height:100svh!important;border-bottom:0!important}
+html body #hero.hero-track:not(#_)>.hero:not(#_){position:sticky!important;top:0!important;height:100vh!important;height:100svh!important;min-height:0!important;max-width:none!important;padding:0!important;margin:0!important}
+html body #hero.hero-track:not(#_) .hs-copy{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;border:0!important;box-shadow:none!important;white-space:nowrap!important}
+html body #hero.hero-track:not(#_) .hero-blue{position:absolute!important;inset:0!important;width:auto!important;height:auto!important;right:0!important;background:#1C3FD6!important;box-shadow:none!important}
+html body #hero.hero-track:not(#_) .hero-blue .hb-art{display:none!important}
+html body #hero.hero-track:not(#_) .hero-blue .hb-reel{top:0!important;left:0!important;width:100%!important;height:100%!important;max-height:none!important;aspect-ratio:auto!important;transform:none!important;object-fit:cover!important}
+html body #hero.hero-track:not(#_) .hero-blue::after{content:"";position:absolute;left:0;right:0;top:0;height:140px;background:linear-gradient(rgba(11,10,12,.35),rgba(11,10,12,0));pointer-events:none;z-index:1}
+html body #hero.hero-track:not(#_) .hb-ctl{left:max(var(--gut,24px),24px)!important;bottom:28px!important}
+}
+</style>
+<style id="mg-punch-css">
+html body main .mg-punch:not(#_):not(#_2):not(#_4):not(#_5){padding:clamp(56px,7vw,110px) 0;border-bottom:1px solid #E5E8F1;background:#fff;text-align:center;overflow:hidden}
+html body main .mg-punch:not(#_):not(#_2):not(#_4):not(#_5) h2:not(#_3){margin:0!important;white-space:nowrap;font-size:var(--pf)!important;line-height:1.1!important;font-weight:500!important;letter-spacing:-.035em!important;color:#111!important;text-align:center!important}
+html body main .mg-punch:not(#_):not(#_2):not(#_4):not(#_5) h2:not(#_3) em:not(#_7){font-style:normal;color:#244BDB!important;font-size:inherit!important;line-height:inherit!important;font-weight:inherit!important;letter-spacing:inherit!important}
+@media (max-width:700px){html body main .mg-punch:not(#_):not(#_2):not(#_4):not(#_5) h2:not(#_3){white-space:normal;font-size:clamp(28px,8vw,36px)!important;line-height:1.15!important;text-wrap:balance}}
 </style>
 </head>
 <body>
@@ -2112,27 +2114,6 @@ if(v){
 var mb=document.querySelector('#hero .hrm-play');
 if(mb){mb.addEventListener('click',function(){var f=mb.parentNode,m=document.createElement('video');m.src='/assets/video/mg-reel-480.mp4';m.controls=true;m.playsInline=true;m.setAttribute('playsinline','');m.setAttribute('poster','/assets/video/mg-reel-poster-m.jpg');m.setAttribute('aria-label','Meridian Gray: a one-minute film about connecting your business');f.replaceChild(m,mb);var p=m.play();if(p&&p.catch)p.catch(function(){});m.focus();});}
 })();</script>
-<script id="mg-reel-fit-js">(function(){
-var hero=document.querySelector('#hero .hero'),card=hero&&hero.querySelector('.hs-copy'),box=hero&&hero.querySelector('.hero-blue');if(!card||!box)return;
-var mq=window.matchMedia('(min-width: 861px)'),raf=0;
-function clear(){box.classList.remove('mg-fit');card.classList.remove('mg-fit');['left','top','width','height'].forEach(function(k){box.style.removeProperty(k)});card.style.removeProperty('height');card.style.removeProperty('--mgz')}
-function fit(){raf=0;clear();if(!mq.matches)return;
- card.classList.add('mg-fit');card.style.setProperty('--mgz','1');
- var hr=hero.getBoundingClientRect(),cr=card.getBoundingClientRect();
- var gut=Math.max(16,Math.round(hr.right-cr.right)),gap=Math.round(Math.min(56,Math.max(24,gut*.8)));
- var colW=Math.round(cr.left-hr.left-gut-gap);if(colW<240)return;
- var H=colW*9/16,nat=cr.height,z=1;
- while(nat>H+2&&z>.8){z=Math.round((z-.02)*100)/100;card.style.setProperty('--mgz',z.toFixed(2));nat=card.getBoundingClientRect().height}
- var maxH=hr.height-2*Math.max(24,gut*.6);H=Math.min(Math.max(H,nat),Math.max(nat,maxH));
- card.style.height=Math.round(H)+'px';
- cr=card.getBoundingClientRect();
- box.classList.add('mg-fit');box.style.left=gut+'px';box.style.top=Math.round(cr.top-hr.top)+'px';box.style.width=colW+'px';box.style.height=Math.round(cr.height)+'px';
-}
-function q(){if(!raf)raf=requestAnimationFrame(fit)}
-window.addEventListener('resize',q);if(mq.addEventListener)mq.addEventListener('change',q);
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(q);
-window.addEventListener('load',q);q();
-})();</script>
 <script id="mg-reel-m-auto">(function(){
 var mb=document.querySelector('#hero .hrm-play');if(!mb||!window.matchMedia)return;
 if(!matchMedia('(max-width: 860px)').matches)return;
@@ -2159,6 +2140,7 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e)
 
 
 <!-- ===== 2a. THE HIDDEN COST OF DISCONNECTED SYSTEMS (book-flip strip) ===== -->
+<section class="mg-punch" aria-labelledby="mgPunchH"><div class="wrap"><h2 id="mgPunchH" style="--pf:min(4.4vw,64px)">From Disconnected <em>to Connected.</em></h2></div></section>
 <section class="bk" id="hidden-cost" aria-labelledby="bkH">
  <div class="bk-stick wrap">
   <div class="bk-head">
