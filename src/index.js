@@ -155,6 +155,24 @@ function canonicalRedirect(request) {
 	});
 }
 
+// Pages use inline scripts, so 'unsafe-inline' stays; everything else is limited to services the site uses.
+const CSP = [
+	"default-src 'self'",
+	"base-uri 'self'",
+	"object-src 'none'",
+	"frame-ancestors 'self'",
+	"form-action 'self'",
+	"script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://*.clarity.ms https://challenges.cloudflare.com",
+	"style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+	"font-src 'self' data: https://fonts.gstatic.com",
+	"img-src 'self' data: blob: https:",
+	"media-src 'self' data: blob: https:",
+	"connect-src 'self' https://meridiangray-backend.work-meridiangray.workers.dev https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com https://challenges.cloudflare.com",
+	"frame-src 'self' https:",
+	"worker-src 'self' blob:",
+	"upgrade-insecure-requests",
+].join("; ");
+
 function withSecurityHeaders(response, currentPath = "", currentHost = "") {
 	const res = new Response(response.body, response);
 	// Declare the encoding at the HTTP level so crawlers never have to guess.
@@ -166,6 +184,12 @@ function withSecurityHeaders(response, currentPath = "", currentHost = "") {
 	if (res.status === 200 && /\/assets\/[\w-]+\.[0-9a-f]{8}\.(css|js)$/.test(currentPath)) {
 		res.headers.set("Cache-Control", "public, max-age=31536000, immutable");
 	}
+	// Fonts never change; pictures and films are kept for a week. Give a changed file a new name.
+	if (res.status === 200 || res.status === 206) {
+		if (/^\/assets\/fonts\/.+\.woff2$/.test(currentPath)) res.headers.set("Cache-Control", "public, max-age=31536000, immutable");
+		else if (/^\/assets\/.+\.(png|jpe?g|webp|avif|svg|gif|mp4)$/i.test(currentPath)) res.headers.set("Cache-Control", "public, max-age=604800");
+	}
+	if (/^text\/html/i.test(type)) res.headers.set("Content-Security-Policy", CSP);
 	res.headers.set("Strict-Transport-Security", "max-age=31536000");
 	res.headers.set("X-Content-Type-Options", "nosniff");
 	res.headers.set("X-Frame-Options", "SAMEORIGIN");
