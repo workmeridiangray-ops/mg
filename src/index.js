@@ -37,7 +37,7 @@ const BYPASS_PATHS = new Set([
 export default {
 	async fetch(request, env) {
 		const { pathname: path, hostname: host } = new URL(request.url);
-		const redirect = canonicalRedirect(request);
+		const redirect = demoRedirect(request) || canonicalRedirect(request);
 		if (redirect) return withSecurityHeaders(redirect, path, host);
 		return withSecurityHeaders(await handleRequest(request, env), path, host);
 	},
@@ -124,7 +124,73 @@ const RENAMED = new Map([
 	["/blog-website-banwane-mein-kitna-kharcha-aata-hai", "/blog-how-much-does-it-cost-to-build-a-website"],
 	["/blog-whatsapp-business-api-kya-hai", "/blog-what-is-the-whatsapp-business-api-and-when-do-you-need-it"],
 	["/blog-whatsapp-se-order-automation-chat-se-system-tak", "/blog-whatsapp-order-automation-from-chat-to-system"],
+	// Short, dated and duplicate posts merged into their fuller guides (22 Dec 2026).
+	["/blog-agency-vs-freelancer-which-should-you-hire-in-2027", "/blog-freelancer-vs-agency-vs-in-house-team-for-your-website"],
+	["/blog-ai-search-and-seo-in-2027-how-to-stay-visible", "/blog-seo-aeo-and-geo-being-found-when-ai-gives-the-answer"],
+	["/blog-b2b-website-checklist-for-manufacturers-in-2027", "/blog-what-makes-a-b2b-website-actually-generate-enquiries"],
+	["/blog-d2c-brand-launch-checklist-for-2027", "/blog-how-to-plan-a-product-launch-for-a-d2c-brand"],
+	["/blog-digital-marketing-budget-guide-for-2027", "/blog-digital-marketing-trends-for-2027"],
+	["/blog-google-business-profile-guide-for-2027", "/blog-how-to-create-and-rank-a-google-business-profile"],
+	["/blog-how-much-does-a-website-cost-in-india-in-2027", "/blog-website-development-cost-in-india-what-you-are-paying-for"],
+	["/blog-how-much-does-an-e-commerce-website-cost-in-2027", "/blog-shopify-vs-woocommerce-vs-custom-ecommerce-in-india"],
+	["/blog-how-much-does-seo-cost-in-india-in-2027", "/blog-how-much-does-seo-cost-in-india-what-to-pay-for"],
+	["/blog-how-much-does-seo-cost-in-india-in-2028", "/blog-how-much-does-seo-cost-in-india-what-to-pay-for"],
+	["/blog-how-small-businesses-can-use-ai-in-2027", "/blog-where-ai-actually-helps-a-small-business-today-and-where-it-"],
+	["/blog-how-to-automate-customer-support-in-2027", "/blog-ai-chatbots-for-websites-and-whatsapp-what-works"],
+	["/blog-how-to-choose-a-web-design-agency-in-2027", "/blog-how-to-choose-a-website-development-company-in-india"],
+	["/blog-in-house-team-vs-agency-in-2027-whats-right-for-your-busines", "/blog-digital-marketing-agency-vs-in-house-team-for-indian-smbs"],
+	["/blog-local-seo-checklist-for-2027", "/blog-local-seo-how-to-rank-on-google-in-your-city"],
+	["/blog-questions-to-ask-before-hiring-a-marketing-agency-in-2027", "/blog-how-to-choose-a-digital-marketing-agency"],
+	["/blog-seo-trends-to-watch-in-2027", "/blog-ai-overviews-and-ai-mode-what-they-mean-for-business-websites"],
+	["/blog-shopify-vs-woocommerce-in-2027-which-is-right-for-your-store", "/blog-shopify-vs-woocommerce-vs-custom-ecommerce-in-india"],
+	["/blog-website-trends-for-indian-businesses-in-2027", "/blog-website-redesign-checklist-when-to-redesign-and-when-to-fix"],
+	["/blog-whatsapp-automation-for-business-in-2027", "/blog-whatsapp-automation-for-business-what-to-automate-first"],
+	["/blog-wordpress-vs-webflow-in-2027", "/blog-wix-vs-squarespace-vs-webflow-vs-wordpress"],
+	["/blog-best-payment-gateways-in-india-in-2028-how-to-choose", "/blog-choosing-a-payment-gateway-in-india-for-your-website"],
+	["/blog-digital-marketing-trends-for-2028", "/blog-digital-marketing-trends-for-2027"],
+	["/blog-zepto-vs-blinkit-vs-swiggy-instamart-where-should-your-brand", "/blog-blinkit-vs-zepto-vs-swiggy-instamart-where-should-your-brand"],
+	["/blog-why-beauty-brands-outsource-nykaa-account-management-to-us", "/marketplace-services"],
+	["/blog-why-brands-choose-us-to-manage-their-jiomart-presence", "/marketplace-services"],
+	["/blog-why-brands-hire-us-to-manage-their-swiggy-instamart-account-", "/marketplace-services"],
+	["/blog-why-fashion-brands-outsource-ajio-account-management-to-us", "/marketplace-services"],
+	["/blog-why-fashion-brands-outsource-myntra-account-management-to-us", "/marketplace-services"],
+	["/blog-why-growing-brands-outsource-amazon-account-management-to-us", "/marketplace-services"],
+	["/blog-why-manufacturers-outsource-meesho-catalog-order-management-", "/marketplace-services"],
+	["/blog-why-outsourcing-your-zomato-account-management-saves-restaur", "/marketplace-services"],
 ]);
+
+// Short, branded links to the product demos, which are hosted on Framer. Temporary (302)
+// so the demos can move to our own domain later by editing only this list.
+const DEMOS = new Map([
+	["/demo/benchmark", "https://cheerful-photos-252646.framer.app/benchmark"],
+	["/demo/caredesk", "https://cheerful-photos-252646.framer.app/caredesk"],
+	["/demo/clause", "https://cheerful-photos-252646.framer.app/clause"],
+	["/demo/dealflow", "https://cheerful-photos-252646.framer.app/dealflow"],
+	["/demo/helm", "https://cheerful-photos-252646.framer.app/helm"],
+	["/demo/ledgerline", "https://cheerful-photos-252646.framer.app/ledgerline"],
+	["/demo/lens", "https://cheerful-photos-252646.framer.app/lens"],
+	["/demo/milestone", "https://cheerful-photos-252646.framer.app/milestone"],
+	["/demo/northstar", "https://cheerful-photos-252646.framer.app/northstar"],
+	["/demo/opsboard", "https://cheerful-photos-252646.framer.app/opsboard"],
+	["/demo/peoplecore", "https://cheerful-photos-252646.framer.app/peoplecore"],
+	["/demo/premises", "https://cheerful-photos-252646.framer.app/premises"],
+	["/demo/signal", "https://cheerful-photos-252646.framer.app/signal"],
+	["/demo/sourceright", "https://cheerful-photos-252646.framer.app/sourceright"],
+	["/demo/stackwatch", "https://cheerful-photos-252646.framer.app/stackwatch"],
+	["/demo/finance", "https://mgp2.framer.website/"],
+	["/demo/business-apps", "https://mgp6.framer.website/"],
+	["/demo/school", "https://mgp1.framer.website/"],
+	["/demo/hospital", "https://mgp5.framer.website/"],
+	["/demo/publishing", "https://mgp7.framer.website/"],
+	["/demo/printing-store", "https://mgp4.framer.website/"],
+	["/demo/print-shop", "https://mgp3.framer.website/"],
+]);
+
+function demoRedirect(request) {
+	const path = new URL(request.url).pathname.replace(/\/+$/, "");
+	if (!DEMOS.has(path)) return null;
+	return new Response(null, { status: 302, headers: { Location: DEMOS.get(path), "X-Robots-Tag": "noindex" } });
+}
 
 function canonicalRedirect(request) {
 	if (request.method !== "GET" && request.method !== "HEAD") return null;
