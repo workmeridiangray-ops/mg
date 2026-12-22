@@ -49,6 +49,8 @@
     return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(p) })
       .then(function (r) {
         if (window.turnstile && wid !== null) { try { window.turnstile.reset(wid); } catch (e) {} }
+        // Count a lead in Google Analytics only when the backend confirms it was received.
+        if (r.ok) { try { window.gtag('event', 'generate_lead', { lead_source: 'enquiry_form', page_path: location.pathname }); } catch (e) {} }
         return r;
       });
   };

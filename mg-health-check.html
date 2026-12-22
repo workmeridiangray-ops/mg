@@ -3691,6 +3691,8 @@ var S={step:1,ind:null,type:null,custom:'',view:null,info:{},qi:0,ans:{},mods:[]
 try{var raw=localStorage.getItem('mg-finder-v18');if(raw){var p=JSON.parse(raw);if(p&amp;&amp;typeof p==='object')S=Object.assign(S,p);}}catch(e){}
 if(S.ind&amp;&amp;!IND.some(function(i){return i.id===S.ind;})){S.ind=null;S.type=null;S.step=1;}
 function persist(){try{localStorage.setItem('mg-finder-v18',JSON.stringify(S));}catch(e){}}
+/* Tell Google Analytics on the main page; this tool runs inside a frame. */
+function track(name,data){try{parent.gtag('event',name,data);}catch(e){}}
 var HEALTHCHECK_ENDPOINT='https://meridiangray-backend.work-meridiangray.workers.dev/api/health-check';
 function buildAnswersText(){
   var lines=[];
@@ -3707,7 +3709,7 @@ function submitBooking(){
     date:B.date,time:B.time,mode:B.mode||'video',notes:B.notes||'',
     sector:(ind()||{}).id||'',business_type:(typ()||{}).id||'',
     score_overall:overall(),info:S.info||{},report_token:S.reportToken||''
-  })}).then(function(r){S._bookFailed=!r.ok;persist();render();}).catch(function(){S._bookFailed=true;persist();render();});
+  })}).then(function(r){if(r.ok)track('book_call',{page_path:'/mg-health-check'});S._bookFailed=!r.ok;persist();render();}).catch(function(){S._bookFailed=true;persist();render();});
 }
 function submitHealthCheck(){
   if(S._submitted)return;S._submitted=true;persist();
@@ -3723,7 +3725,7 @@ function submitHealthCheck(){
       answers:S.ans||{},
       answers_text:buildAnswersText(),
       scores:scores
-    })}).then(function(r){return r.ok?r.json():null;}).then(function(data){if(data&amp;&amp;data.report_token){S.reportToken=data.report_token;persist();}}).catch(function(){});
+    })}).then(function(r){if(r.ok)track('generate_lead',{lead_source:'health_check',page_path:'/mg-health-check'});return r.ok?r.json():null;}).then(function(data){if(data&amp;&amp;data.report_token){S.reportToken=data.report_token;persist();}}).catch(function(){});
   }catch(e){}
 }
 var REPORTSTATUS_ENDPOINT='https://meridiangray-backend.work-meridiangray.workers.dev/api/report-status';
