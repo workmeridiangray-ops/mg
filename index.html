@@ -1959,6 +1959,35 @@ html body #hero.hero-track:not(#_) .hero-blue .hb-reel{top:0!important;left:0!im
 html body #hero.hero-track:not(#_) .hb-ctl{left:max(var(--gut,24px),24px)!important;bottom:28px!important}
 }
 </style>
+<style id="mg-hero-headline-css">
+/* Desktop: headline and buttons visible from the first second, whole film uncropped beside them */
+@media (min-width:861px){
+html body #hero.hero-track:not(#_):not(#_2) .hero-blue{display:block!important}
+html body #hero.hero-track:not(#_):not(#_2) .hero-blue .hb-reel{top:50%!important;left:auto!important;right:max(var(--gut,24px),24px)!important;width:min(50vw,calc(100% - 520px))!important;height:auto!important;aspect-ratio:16/9!important;transform:translateY(-46%)!important;object-fit:contain!important;box-shadow:0 0 0 1px rgba(255,255,255,.28),0 30px 60px -30px rgba(0,0,0,.5)!important}
+html body #hero.hero-track:not(#_):not(#_2) .hb-ctl{left:auto!important;right:max(var(--gut,24px),24px)!important;bottom:28px!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-copy{top:50%!important;left:max(var(--gut,24px),24px)!important;right:auto!important;bottom:auto!important;transform:translateY(-46%)!important;width:min(38vw,600px)!important;max-width:none!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;margin:0!important;padding:0!important;overflow:visible!important;clip:auto!important;clip-path:none!important;white-space:normal!important;background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;display:block!important;z-index:5!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-rail,html body #hero.hero-track:not(#_):not(#_2) .hs-note,html body #hero.hero-track:not(#_):not(#_2) .pcap:not([data-k="0"]),html body #hero.hero-track:not(#_):not(#_2) .pcap>ul{display:none!important}
+html body #hero.hero-track:not(#_):not(#_2) .pcap[data-k="0"]{display:block!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important}
+html body #hero.hero-track:not(#_):not(#_2) .pcap[data-k="0"]>*{opacity:1!important;transform:none!important}
+html body #hero.hero-track:not(#_):not(#_2) .pcap .eyebrow{color:rgba(255,255,255,.85)!important}
+html body #hero.hero-track:not(#_):not(#_2) .pcap h1,html body #hero.hero-track:not(#_):not(#_2) .pcap h1 *{font-size:clamp(34px,3.7vw,58px)!important;line-height:1.06!important;color:#fff!important}
+html body #hero.hero-track:not(#_):not(#_2) .pcap h1{margin:16px 0 0!important}
+html body #hero.hero-track:not(#_):not(#_2) .pcap .hs-lead{display:block!important;margin:20px 0 0!important;max-width:46ch;font-size:clamp(15px,1.15vw,18px)!important;line-height:1.55!important;color:rgba(255,255,255,.88)!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-card-foot{margin:28px 0 0!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-copy .ctas{display:flex!important;flex-wrap:wrap!important;gap:12px!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-copy .ctas .btn{flex:0 0 auto!important;min-height:48px!important;padding:0 22px!important;font-size:14px!important;white-space:nowrap!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-copy .ctas .btn-solid{background:#fff!important;border-color:#fff!important;color:#1C3FD6!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-copy .ctas .btn-line{background:transparent!important;border-color:rgba(255,255,255,.7)!important;color:#fff!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-copy .ctas .btn:hover{background:#111!important;border-color:#111!important;color:#fff!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-copy .ctas .btn:focus-visible{outline:3px solid #fff!important;outline-offset:3px!important}
+}
+@media (min-width:861px) and (max-height:800px){
+html body #hero.hero-track:not(#_):not(#_2) .hs-copy{top:calc(var(--hh,66px) + 26px)!important;transform:none!important}
+html body #hero.hero-track:not(#_):not(#_2) .pcap h1,html body #hero.hero-track:not(#_):not(#_2) .pcap h1 *{font-size:clamp(28px,3.3vw,46px)!important}
+html body #hero.hero-track:not(#_):not(#_2) .pcap .hs-lead{margin-top:14px!important}
+html body #hero.hero-track:not(#_):not(#_2) .hs-card-foot{margin-top:20px!important}
+}
+</style>
 <style id="mg-punch-css">
 html body main .mg-punch:not(#_):not(#_2):not(#_4):not(#_5){padding:clamp(56px,7vw,110px) 0;border-bottom:1px solid #E5E8F1;background:#fff;text-align:center;overflow:hidden}
 html body main .mg-punch:not(#_):not(#_2):not(#_4):not(#_5) h2:not(#_3){margin:0!important;white-space:nowrap;font-size:var(--pf)!important;line-height:1.1!important;font-weight:500!important;letter-spacing:-.035em!important;color:#111!important;text-align:center!important}
